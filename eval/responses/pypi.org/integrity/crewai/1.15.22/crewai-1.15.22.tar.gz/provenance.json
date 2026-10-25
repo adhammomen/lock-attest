@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for crewai-1.15.22.tar.gz"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/crewai/1.15.22/crewai-1.15.22.tar.gz/provenance"
+}

@@ -1,0 +1,172 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Sebasti\u00e1n Ram\u00edrez <tiangolo@gmail.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: AsyncIO",
+    "Framework :: FastAPI",
+    "Framework :: Pydantic",
+    "Framework :: Pydantic :: 2",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "MIT",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "fastapi",
+   "package_url": "https://pypi.org/project/fastapi/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/fastapi/",
+   "project_urls": {
+    "Changelog": "https://fastapi.tiangolo.com/release-notes/",
+    "Documentation": "https://fastapi.tiangolo.com/",
+    "Homepage": "https://github.com/fastapi/fastapi",
+    "Issues": "https://github.com/fastapi/fastapi/issues",
+    "Repository": "https://github.com/fastapi/fastapi"
+   },
+   "provides_extra": [
+    "standard",
+    "standard-no-fastapi-cloud-cli",
+    "all"
+   ],
+   "release_url": "https://pypi.org/project/fastapi/0.141.1/",
+   "requires_dist": [
+    "starlette>=0.46.0",
+    "pydantic>=2.9.0",
+    "typing-extensions>=4.8.0",
+    "typing-inspection>=0.4.2",
+    "annotated-doc>=0.0.2",
+    "fastapi-cli[standard]>=0.0.32; extra == \"standard\"",
+    "fastar>=0.9.0; extra == \"standard\"",
+    "httpx<1.0.0,>=0.23.0; extra == \"standard\"",
+    "jinja2>=3.1.5; extra == \"standard\"",
+    "python-multipart>=0.0.18; extra == \"standard\"",
+    "email-validator>=2.0.0; extra == \"standard\"",
+    "uvicorn[standard]>=0.12.0; extra == \"standard\"",
+    "pydantic-settings>=2.0.0; extra == \"standard\"",
+    "pydantic-extra-types>=2.0.0; extra == \"standard\"",
+    "fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.32; extra == \"standard-no-fastapi-cloud-cli\"",
+    "httpx<1.0.0,>=0.23.0; extra == \"standard-no-fastapi-cloud-cli\"",
+    "jinja2>=3.1.5; extra == \"standard-no-fastapi-cloud-cli\"",
+    "python-multipart>=0.0.18; extra == \"standard-no-fastapi-cloud-cli\"",
+    "email-validator>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+    "uvicorn[standard]>=0.12.0; extra == \"standard-no-fastapi-cloud-cli\"",
+    "pydantic-settings>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+    "pydantic-extra-types>=2.0.0; extra == \"standard-no-fastapi-cloud-cli\"",
+    "fastapi-cli[standard]>=0.0.32; extra == \"all\"",
+    "httpx<1.0.0,>=0.23.0; extra == \"all\"",
+    "jinja2>=3.1.5; extra == \"all\"",
+    "python-multipart>=0.0.18; extra == \"all\"",
+    "itsdangerous>=1.1.0; extra == \"all\"",
+    "pyyaml>=5.3.1; extra == \"all\"",
+    "email-validator>=2.0.0; extra == \"all\"",
+    "uvicorn[standard]>=0.12.0; extra == \"all\"",
+    "pydantic-settings>=2.0.0; extra == \"all\"",
+    "pydantic-extra-types>=2.0.0; extra == \"all\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+   "version": "0.141.1",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 39495828,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "tiangolo"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "1010c29547b4026bdb3cd1c406e0570b9d79bb448b5a61fa4d5bb5a5eb0b752c"
+    },
+    "digests": {
+     "blake2b_256": "cb0310388a42375ee7e4ac9b94eb2c5c569c8b5795e377e701c9ac3ad63de890",
+     "md5": "a7044cbaff44ded36adf9e06eca7158a",
+     "sha256": "bfb91aa2d334c61cb35ba9a116fc123b3d3df31640b801cf57a7a78ec3f603b3"
+    },
+    "filename": "fastapi-0.141.1-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "a7044cbaff44ded36adf9e06eca7158a",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 131954,
+    "upload_time": "2026-07-29T17:18:04",
+    "upload_time_iso_8601": "2026-07-29T17:18:04.364385Z",
+    "url": "https://files.pythonhosted.org/packages/cb/03/10388a42375ee7e4ac9b94eb2c5c569c8b5795e377e701c9ac3ad63de890/fastapi-0.141.1-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "8a0291e3416a8fdd715abb903a952a6bec7cdd8d14eed55d415fc8595524c319",
+     "md5": "efb43a61bb2ddd679b1901c5b244ceb0",
+     "sha256": "e8822fc40db1e1858054d7a949a888695bc9bdce70139178e33bd2871a453ca1"
+    },
+    "filename": "fastapi-0.141.1.tar.gz",
+    "has_sig": false,
+    "md5_digest": "efb43a61bb2ddd679b1901c5b244ceb0",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 425799,
+    "upload_time": "2026-07-29T17:18:05",
+    "upload_time_iso_8601": "2026-07-29T17:18:05.568608Z",
+    "url": "https://files.pythonhosted.org/packages/8a/02/91e3416a8fdd715abb903a952a6bec7cdd8d14eed55d415fc8595524c319/fastapi-0.141.1.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/fastapi/0.141.1/json"
+}

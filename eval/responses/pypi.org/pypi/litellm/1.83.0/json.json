@@ -1,0 +1,173 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "BerriAI",
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.9"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": "MIT",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "litellm",
+   "package_url": "https://pypi.org/project/litellm/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/litellm/",
+   "project_urls": {
+    "Documentation": "https://docs.litellm.ai",
+    "Homepage": "https://litellm.ai",
+    "Repository": "https://github.com/BerriAI/litellm",
+    "documentation": "https://docs.litellm.ai",
+    "repository": "https://github.com/BerriAI/litellm"
+   },
+   "provides_extra": [
+    "caching",
+    "extra-proxy",
+    "google",
+    "grpc",
+    "mlflow",
+    "proxy",
+    "semantic-router",
+    "utils"
+   ],
+   "release_url": "https://pypi.org/project/litellm/1.83.0/",
+   "requires_dist": [
+    "PyJWT<3.0.0,>=2.12.0; python_version >= \"3.9\" and extra == \"proxy\"",
+    "a2a-sdk<0.4.0,>=0.3.22; python_version >= \"3.10\" and extra == \"extra-proxy\"",
+    "aiohttp>=3.10",
+    "apscheduler<4.0.0,>=3.10.4; extra == \"proxy\"",
+    "azure-identity<2.0.0,>=1.15.0; python_version >= \"3.9\" and (extra == \"proxy\" or extra == \"extra-proxy\")",
+    "azure-keyvault-secrets<5.0.0,>=4.8.0; extra == \"extra-proxy\"",
+    "azure-storage-blob<13.0.0,>=12.25.1; extra == \"proxy\"",
+    "backoff; extra == \"proxy\"",
+    "boto3<2.0.0,>=1.40.76; extra == \"proxy\"",
+    "click",
+    "cryptography; extra == \"proxy\"",
+    "diskcache<6.0.0,>=5.6.1; extra == \"caching\"",
+    "fastapi>=0.120.1; extra == \"proxy\"",
+    "fastapi-sso<0.17.0,>=0.16.0; extra == \"proxy\"",
+    "fastuuid>=0.13.0",
+    "google-cloud-aiplatform>=1.38.0; extra == \"google\"",
+    "google-cloud-iam<3.0.0,>=2.19.1; extra == \"extra-proxy\"",
+    "google-cloud-kms<3.0.0,>=2.21.3; extra == \"extra-proxy\"",
+    "grpcio!=1.68.*,!=1.69.*,!=1.70.*,!=1.71.0,!=1.71.1,!=1.72.0,!=1.72.1,!=1.73.0,>=1.62.3; python_version < \"3.14\" and extra == \"grpc\"",
+    "grpcio>=1.75.0; python_version >= \"3.14\" and extra == \"grpc\"",
+    "gunicorn<24.0.0,>=23.0.0; extra == \"proxy\"",
+    "httpx>=0.23.0",
+    "importlib-metadata>=6.8.0",
+    "jinja2<4.0.0,>=3.1.2",
+    "jsonschema<5.0.0,>=4.23.0",
+    "litellm-enterprise==0.1.35; extra == \"proxy\"",
+    "litellm-proxy-extras<0.5.0,>=0.4.62; extra == \"proxy\"",
+    "mcp<2.0.0,>=1.25.0; python_version >= \"3.10\" and extra == \"proxy\"",
+    "mlflow>3.1.4; python_version >= \"3.10\" and extra == \"mlflow\"",
+    "numpydoc; extra == \"utils\"",
+    "openai>=2.8.0",
+    "orjson<4.0.0,>=3.9.7; extra == \"proxy\"",
+    "polars<2.0.0,>=1.31.0; python_version >= \"3.10\" and extra == \"proxy\"",
+    "prisma<0.12.0,>=0.11.0; extra == \"extra-proxy\"",
+    "pydantic<3.0.0,>=2.5.0",
+    "pynacl<2.0.0,>=1.5.0; extra == \"proxy\"",
+    "pyroscope-io<0.9,>=0.8; sys_platform != \"win32\" and extra == \"proxy\"",
+    "python-dotenv>=0.2.0",
+    "python-multipart>=0.0.20; extra == \"proxy\"",
+    "pyyaml<7.0.0,>=6.0.1; extra == \"proxy\"",
+    "redisvl<0.5.0,>=0.4.1; (python_version >= \"3.9\" and python_version < \"3.14\") and extra == \"extra-proxy\"",
+    "resend>=0.8.0; extra == \"extra-proxy\"",
+    "rich<14.0.0,>=13.7.1; extra == \"proxy\"",
+    "rq; extra == \"proxy\"",
+    "semantic-router>=0.1.12; (python_version >= \"3.9\" and python_version < \"3.14\") and extra == \"semantic-router\"",
+    "soundfile<0.13.0,>=0.12.1; extra == \"proxy\"",
+    "tiktoken>=0.7.0",
+    "tokenizers",
+    "uvicorn<1.0.0,>=0.32.1; extra == \"proxy\"",
+    "uvloop<0.22.0,>=0.21.0; sys_platform != \"win32\" and extra == \"proxy\"",
+    "websockets<16.0.0,>=15.0.1; extra == \"proxy\""
+   ],
+   "requires_python": "<4.0,>=3.9",
+   "summary": "Library to easily interface with LLM API providers",
+   "version": "1.83.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 41440723,
+  "ownership": {
+   "organization": "LiteLLM",
+   "roles": []
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "e33bfb7a17202dc1e17aa995e3204b4856d903e5bd7a10b6fbd747fbe6140ac4"
+    },
+    "digests": {
+     "blake2b_256": "192ca670cc050fcd6f45c6199eb99e259c73aea92edba8d5c2fc1b3686d36217",
+     "md5": "6f01c1e0bc231ecdb937eb4388f38232",
+     "sha256": "88c536d339248f3987571493015784671ba3f193a328e1ea6780dbebaa2094a8"
+    },
+    "filename": "litellm-1.83.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "6f01c1e0bc231ecdb937eb4388f38232",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": "<4.0,>=3.9",
+    "size": 15610306,
+    "upload_time": "2026-03-31T05:08:21",
+    "upload_time_iso_8601": "2026-03-31T05:08:21.987889Z",
+    "url": "https://files.pythonhosted.org/packages/19/2c/a670cc050fcd6f45c6199eb99e259c73aea92edba8d5c2fc1b3686d36217/litellm-1.83.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "22926ce9737554994ca8e536e5f4f6a87cc7c4774b656c9eb9add071caf7d54b",
+     "md5": "093c5c08fb9ddcd3b17d67518ba66d2b",
+     "sha256": "860bebc76c4bb27b4cf90b4a77acd66dba25aced37e3db98750de8a1766bfb7a"
+    },
+    "filename": "litellm-1.83.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "093c5c08fb9ddcd3b17d67518ba66d2b",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": "<4.0,>=3.9",
+    "size": 17333062,
+    "upload_time": "2026-03-31T05:08:25",
+    "upload_time_iso_8601": "2026-03-31T05:08:25.331449Z",
+    "url": "https://files.pythonhosted.org/packages/22/92/6ce9737554994ca8e536e5f4f6a87cc7c4774b656c9eb9add071caf7d54b/litellm-1.83.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/litellm/1.83.0/json"
+}

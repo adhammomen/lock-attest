@@ -1,0 +1,2 @@
+# A litellm release around the March 2026 incident, checked by eval/study.py.
+litellm==1.82.5

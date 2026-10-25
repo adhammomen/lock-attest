@@ -1,0 +1,3 @@
+# A major lock-version this tool does not know: the spec says a tool MUST error (bad input).
+lock-version = "2.0"
+created-by = "hand-written fixture"

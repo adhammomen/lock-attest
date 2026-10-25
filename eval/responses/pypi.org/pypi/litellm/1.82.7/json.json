@@ -1,0 +1,9 @@
+{
+ "accept": "application/json",
+ "json": {
+  "message": "Not Found"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/pypi/litellm/1.82.7/json"
+}

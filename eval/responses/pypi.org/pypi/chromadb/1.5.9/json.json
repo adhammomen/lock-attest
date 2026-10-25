@@ -1,0 +1,231 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Jeff Huber <jeff@trychroma.com>, Anton Troynikov <anton@trychroma.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3"
+   ],
+   "description_content_type": "text/markdown; charset=UTF-8; variant=GFM",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "chromadb",
+   "package_url": "https://pypi.org/project/chromadb/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/chromadb/",
+   "project_urls": {
+    "Bug Tracker": "https://github.com/chroma-core/chroma/issues",
+    "Homepage": "https://github.com/chroma-core/chroma"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/chromadb/1.5.9/",
+   "requires_dist": [
+    "build>=1.0.3",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "pybase64>=1.4.1",
+    "uvicorn[standard]>=0.18.3",
+    "numpy>=1.22.5",
+    "typing-extensions>=4.5.0",
+    "onnxruntime>=1.14.1",
+    "opentelemetry-api>=1.2.0",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.2.0",
+    "opentelemetry-sdk>=1.2.0",
+    "tokenizers>=0.13.2",
+    "pypika>=0.48.9",
+    "tqdm>=4.65.0",
+    "overrides>=7.3.1",
+    "importlib-resources",
+    "graphlib-backport>=1.0.3; python_full_version < \"3.9\"",
+    "grpcio>=1.58.0",
+    "bcrypt>=4.0.1",
+    "typer>=0.9.0",
+    "kubernetes>=28.1.0",
+    "tenacity>=8.2.3",
+    "pyyaml>=6.0.0",
+    "mmh3>=4.0.1",
+    "orjson>=3.9.12",
+    "httpx>=0.27.0",
+    "rich>=10.11.0",
+    "jsonschema>=4.19.0",
+    "chroma-hnswlib==0.7.6; extra == \"dev\"",
+    "fastapi>=0.115.9; extra == \"dev\"",
+    "opentelemetry-instrumentation-fastapi>=0.41b0; extra == \"dev\""
+   ],
+   "requires_python": ">=3.9",
+   "summary": "Chroma.",
+   "version": "1.5.9",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 36740902,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "jeff_chroma"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f96872e3bd8de4a3a980589aa34249ab8bbf37c3f7cca5a8eeefe1eac25718f4"
+    },
+    "digests": {
+     "blake2b_256": "dd5b3cced915244f43ed14b53fe9f63a37f05f865064f4e4fe7d9448d3f2a352",
+     "md5": "99ac0a5213a4d6fc61190ab926585549",
+     "sha256": "60701011b5e6409647fa40d12c7c5a66b2b0bfcf33a52db2ad53a30a2abc4957"
+    },
+    "filename": "chromadb-1.5.9-cp39-abi3-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "99ac0a5213a4d6fc61190ab926585549",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 22564540,
+    "upload_time": "2026-05-05T05:54:48",
+    "upload_time_iso_8601": "2026-05-05T05:54:48.906852Z",
+    "url": "https://files.pythonhosted.org/packages/dd/5b/3cced915244f43ed14b53fe9f63a37f05f865064f4e4fe7d9448d3f2a352/chromadb-1.5.9-cp39-abi3-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f96872e3bd8de4a3a980589aa34249ab8bbf37c3f7cca5a8eeefe1eac25718f4"
+    },
+    "digests": {
+     "blake2b_256": "344cadcef1f4e82a2ef69ccd3711d55fc289193d54c4c0ff7a0292a3631db46f",
+     "md5": "282a740592562ac66d8ba1b7ea375d90",
+     "sha256": "814b9c95617377f6501e5757d63dfddb554a283a7739c87b9fa573850174e6f3"
+    },
+    "filename": "chromadb-1.5.9-cp39-abi3-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "282a740592562ac66d8ba1b7ea375d90",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 21699698,
+    "upload_time": "2026-05-05T05:54:45",
+    "upload_time_iso_8601": "2026-05-05T05:54:45.078177Z",
+    "url": "https://files.pythonhosted.org/packages/34/4c/adcef1f4e82a2ef69ccd3711d55fc289193d54c4c0ff7a0292a3631db46f/chromadb-1.5.9-cp39-abi3-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f96872e3bd8de4a3a980589aa34249ab8bbf37c3f7cca5a8eeefe1eac25718f4"
+    },
+    "digests": {
+     "blake2b_256": "384e937bc4d2e6f8ab9664ec79931fbbd69efff47e513ec2924b071e4b0ff774",
+     "md5": "959dfaf0eedfbd96fa2b45495850a152",
+     "sha256": "9192d111bd662241625867962333d99369a00769a50f8b2f58cb388731274d7e"
+    },
+    "filename": "chromadb-1.5.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "959dfaf0eedfbd96fa2b45495850a152",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 22680924,
+    "upload_time": "2026-05-05T05:54:36",
+    "upload_time_iso_8601": "2026-05-05T05:54:36.250931Z",
+    "url": "https://files.pythonhosted.org/packages/38/4e/937bc4d2e6f8ab9664ec79931fbbd69efff47e513ec2924b071e4b0ff774/chromadb-1.5.9-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f96872e3bd8de4a3a980589aa34249ab8bbf37c3f7cca5a8eeefe1eac25718f4"
+    },
+    "digests": {
+     "blake2b_256": "e6ec0c42039e80b9acc534f67b73b7a42471948042859b3a64867b50a4a77fa3",
+     "md5": "7880c3d57577a4b119a22cf1fd29a8e0",
+     "sha256": "cc09b3df76e5a5cb386aed2715a2eea152e3949f9e1ba93c7119505377749929"
+    },
+    "filename": "chromadb-1.5.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "7880c3d57577a4b119a22cf1fd29a8e0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 23316203,
+    "upload_time": "2026-05-05T05:54:41",
+    "upload_time_iso_8601": "2026-05-05T05:54:41.157648Z",
+    "url": "https://files.pythonhosted.org/packages/e6/ec/0c42039e80b9acc534f67b73b7a42471948042859b3a64867b50a4a77fa3/chromadb-1.5.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cf1b09258a80e8d340aafb67b74de82127db28be6f23fc2df6b2c2d8645b6ec8"
+    },
+    "digests": {
+     "blake2b_256": "ebce0f7be6e5d0feafa2cda54b12e6542afeea7dea89d2d411e14da90f8abb96",
+     "md5": "c53b38f0f42cc55b99f3a8846a3b0f30",
+     "sha256": "4fd0b560e56761b7f3cb4d5c6205fd5f20814484b4a3e4e9af9038c2b428fc6c"
+    },
+    "filename": "chromadb-1.5.9-cp39-abi3-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "c53b38f0f42cc55b99f3a8846a3b0f30",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 23542454,
+    "upload_time": "2026-05-05T05:54:54",
+    "upload_time_iso_8601": "2026-05-05T05:54:54.942211Z",
+    "url": "https://files.pythonhosted.org/packages/eb/ce/0f7be6e5d0feafa2cda54b12e6542afeea7dea89d2d411e14da90f8abb96/chromadb-1.5.9-cp39-abi3-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "92d15e33b26985f0c7046a0be1cee2158ada1748ee700d2545057fde1468d74d",
+     "md5": "7041c256e127a9f5c8ca1ddf90f55636",
+     "sha256": "5c20e62a455c28bacac927f26116a73fd8e1799e0d908be8e8a4f02197a54731"
+    },
+    "filename": "chromadb-1.5.9.tar.gz",
+    "has_sig": false,
+    "md5_digest": "7041c256e127a9f5c8ca1ddf90f55636",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.9",
+    "size": 2595635,
+    "upload_time": "2026-05-05T05:54:51",
+    "upload_time_iso_8601": "2026-05-05T05:54:51.713927Z",
+    "url": "https://files.pythonhosted.org/packages/92/d1/5e33b26985f0c7046a0be1cee2158ada1748ee700d2545057fde1468d74d/chromadb-1.5.9.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/chromadb/1.5.9/json"
+}

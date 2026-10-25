@@ -1,0 +1,1107 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX",
+    "Operating System :: Unix",
+    "Programming Language :: C",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development"
+   ],
+   "description_content_type": "text/x-rst",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "BSD-3-Clause",
+   "license_files": [
+    "COPYING"
+   ],
+   "maintainer": null,
+   "maintainer_email": "scikit-learn developers <scikit-learn@python.org>",
+   "name": "scikit-learn",
+   "package_url": "https://pypi.org/project/scikit-learn/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/scikit-learn/",
+   "project_urls": {
+    "download": "https://pypi.org/project/scikit-learn/#files",
+    "homepage": "https://scikit-learn.org",
+    "release notes": "https://scikit-learn.org/stable/whats_new",
+    "source": "https://github.com/scikit-learn/scikit-learn",
+    "tracker": "https://github.com/scikit-learn/scikit-learn/issues"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/scikit-learn/1.9.1/",
+   "requires_dist": [
+    "numpy>=1.24.1",
+    "scipy>=1.10.0",
+    "joblib>=1.4.0",
+    "narwhals>=2.0.1",
+    "threadpoolctl>=3.5.0"
+   ],
+   "requires_python": ">=3.11",
+   "summary": "A set of python modules for machine learning and data mining",
+   "version": "1.9.1",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 40941451,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "GaelVaroquaux"
+    },
+    {
+     "role": "Owner",
+     "user": "adrin"
+    },
+    {
+     "role": "Owner",
+     "user": "glemaitre"
+    },
+    {
+     "role": "Owner",
+     "user": "jeremiedbb"
+    },
+    {
+     "role": "Owner",
+     "user": "jnothman"
+    },
+    {
+     "role": "Owner",
+     "user": "lesteve"
+    },
+    {
+     "role": "Owner",
+     "user": "ogrisel"
+    },
+    {
+     "role": "Owner",
+     "user": "t3kcit"
+    },
+    {
+     "role": "Owner",
+     "user": "thomasjpfan"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "79671904bf57ab9ea77b5ba3899178bcb35ff8d814fc38ef6d1283bcddeaf04a",
+     "md5": "d90a412c235e25c243a929d77e6ced88",
+     "sha256": "326c188f92084bf58664229f4578eeab6176313b37cd5dfc85abd92b94130c58"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-macosx_10_9_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "d90a412c235e25c243a929d77e6ced88",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 8823771,
+    "upload_time": "2026-09-10T18:32:29",
+    "upload_time_iso_8601": "2026-09-10T18:32:29.891551Z",
+    "url": "https://files.pythonhosted.org/packages/79/67/1904bf57ab9ea77b5ba3899178bcb35ff8d814fc38ef6d1283bcddeaf04a/scikit_learn-1.9.1-cp311-cp311-macosx_10_9_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "2331dc50d8780ac647bed9417f10a8b15ae3cf990ad7edb4f4b468f35030f8c5",
+     "md5": "c5fe5ab1cd9c3460d3981c2a6419224c",
+     "sha256": "b48b2b5b41d9c5fbafef5f37b042f61110df3318ad2a45baf57287ea5b9ba5a2"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "c5fe5ab1cd9c3460d3981c2a6419224c",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 8290892,
+    "upload_time": "2026-09-10T18:32:32",
+    "upload_time_iso_8601": "2026-09-10T18:32:32.441070Z",
+    "url": "https://files.pythonhosted.org/packages/23/31/dc50d8780ac647bed9417f10a8b15ae3cf990ad7edb4f4b468f35030f8c5/scikit_learn-1.9.1-cp311-cp311-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "a1aaa7a61517eaaa8acbf6061d255a625034e4afa277caff47e829574cc21d1c",
+     "md5": "284ac0203a2bcded8855afcdbd77812e",
+     "sha256": "4298fcc01b3d8fa9768d36894e99cce0747b3b2dd73bfd80779e393769d0afab"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "284ac0203a2bcded8855afcdbd77812e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 9026402,
+    "upload_time": "2026-09-10T18:32:34",
+    "upload_time_iso_8601": "2026-09-10T18:32:34.482505Z",
+    "url": "https://files.pythonhosted.org/packages/a1/aa/a7a61517eaaa8acbf6061d255a625034e4afa277caff47e829574cc21d1c/scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "6946f8b95a7a16fd13b458401d5e85a63d88ecb3679f3649812d5fdbea4c8357",
+     "md5": "d4fa8a6088ef6309ad17b584de81c486",
+     "sha256": "52a0703bbc07ad27f560fa63fa68e4c54dd735bfbbf65b4dd3c225dc7547b6df"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "d4fa8a6088ef6309ad17b584de81c486",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 9315422,
+    "upload_time": "2026-09-10T18:32:36",
+    "upload_time_iso_8601": "2026-09-10T18:32:36.581445Z",
+    "url": "https://files.pythonhosted.org/packages/69/46/f8b95a7a16fd13b458401d5e85a63d88ecb3679f3649812d5fdbea4c8357/scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "298a8d1e888fe3d0dd4e2a1f3356dad703eed569aaf673e222b6f647005ad30f",
+     "md5": "a523c952f32484e786f1aa6e98b34d7e",
+     "sha256": "220fa18152852a5ce29c49e1eaba9d44ec44631cd2e5cf65f5a40eafa5ab3412"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "a523c952f32484e786f1aa6e98b34d7e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 8329877,
+    "upload_time": "2026-09-10T18:32:38",
+    "upload_time_iso_8601": "2026-09-10T18:32:38.729614Z",
+    "url": "https://files.pythonhosted.org/packages/29/8a/8d1e888fe3d0dd4e2a1f3356dad703eed569aaf673e222b6f647005ad30f/scikit_learn-1.9.1-cp311-cp311-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "97448f43f8de3e025c505efbd88b9264008f39490fbaf15a5ca8dbd8dae0cb74",
+     "md5": "b531b8f8da8218b7684a42593259b853",
+     "sha256": "8218cb8938d3031e0d23842838425490c229ecf3e99f666776e09d12ed902352"
+    },
+    "filename": "scikit_learn-1.9.1-cp311-cp311-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "b531b8f8da8218b7684a42593259b853",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 7954229,
+    "upload_time": "2026-09-10T18:32:40",
+    "upload_time_iso_8601": "2026-09-10T18:32:40.661990Z",
+    "url": "https://files.pythonhosted.org/packages/97/44/8f43f8de3e025c505efbd88b9264008f39490fbaf15a5ca8dbd8dae0cb74/scikit_learn-1.9.1-cp311-cp311-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "dfa725f0a43d2fde306e8ef45f45121192f687b79beaf4bae8c21607c46c5e63",
+     "md5": "08553e8dd934ed198ea9fbaa6928908e",
+     "sha256": "0c0f8b5d09b44101cea2767f300680bada1ea27f976fe4b48b83950a4f55a49a"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-macosx_10_13_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "08553e8dd934ed198ea9fbaa6928908e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 8775209,
+    "upload_time": "2026-09-10T18:32:42",
+    "upload_time_iso_8601": "2026-09-10T18:32:42.804554Z",
+    "url": "https://files.pythonhosted.org/packages/df/a7/25f0a43d2fde306e8ef45f45121192f687b79beaf4bae8c21607c46c5e63/scikit_learn-1.9.1-cp312-cp312-macosx_10_13_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "60ea57e57539ce175d774fc291ed091b0a6d756854b92cd92554c6bb4d0ae498",
+     "md5": "85755f9a1761ca22878197f8d71746ad",
+     "sha256": "8c14ce41d561f7749f990b41d6703fe02c4669fbc485e598e069e0a1967b488e"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "85755f9a1761ca22878197f8d71746ad",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 8295541,
+    "upload_time": "2026-09-10T18:32:45",
+    "upload_time_iso_8601": "2026-09-10T18:32:45.069841Z",
+    "url": "https://files.pythonhosted.org/packages/60/ea/57e57539ce175d774fc291ed091b0a6d756854b92cd92554c6bb4d0ae498/scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "782b5721a174406bfba49bce20ae997b3b64cf355c3f623a2638284ab6a82156",
+     "md5": "27814a9cfeefb9373102a7df8fd95b6f",
+     "sha256": "e4c20a6c017d820faa7ac8c783e3d0c6a9a2e297bf9f55332ca17cdf7fd4d04d"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "27814a9cfeefb9373102a7df8fd95b6f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 8871592,
+    "upload_time": "2026-09-10T18:32:46",
+    "upload_time_iso_8601": "2026-09-10T18:32:46.999869Z",
+    "url": "https://files.pythonhosted.org/packages/78/2b/5721a174406bfba49bce20ae997b3b64cf355c3f623a2638284ab6a82156/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "8e57a50162f3d29feb979ab6347c6debda506dfb525bcff3c50dd17606651c7e",
+     "md5": "70d96dd9c3053fa458f09e7a44e6e653",
+     "sha256": "e5d7b18a5b9dca241a74695f3275fa4c895a9dadc72b3d8df5fa9d1083c9b83e"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "70d96dd9c3053fa458f09e7a44e6e653",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 9166043,
+    "upload_time": "2026-09-10T18:32:49",
+    "upload_time_iso_8601": "2026-09-10T18:32:49.343566Z",
+    "url": "https://files.pythonhosted.org/packages/8e/57/a50162f3d29feb979ab6347c6debda506dfb525bcff3c50dd17606651c7e/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "728d27c054166bac671770d1ea0ef7716134fe8119c0df224a58c89fd735a61c",
+     "md5": "23ba144162a1f5cdb4f1753bc48a71b8",
+     "sha256": "4b59abb30618121cc46b45972d6bf53a7128b4df4cd346c6ca6f4d5f9031e49c"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "23ba144162a1f5cdb4f1753bc48a71b8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 8262238,
+    "upload_time": "2026-09-10T18:32:51",
+    "upload_time_iso_8601": "2026-09-10T18:32:51.679233Z",
+    "url": "https://files.pythonhosted.org/packages/72/8d/27c054166bac671770d1ea0ef7716134fe8119c0df224a58c89fd735a61c/scikit_learn-1.9.1-cp312-cp312-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9dd6493086006ea0c68ad62c40a8dece1961b61bf503f45400f133d47f56e5be",
+     "md5": "2189e91bdcf4e9c2bbb353ea7792de80",
+     "sha256": "d5945a2908be62350e2978344e62b56c1552c2ca4f844ebf6277c94944d647dd"
+    },
+    "filename": "scikit_learn-1.9.1-cp312-cp312-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "2189e91bdcf4e9c2bbb353ea7792de80",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 7902102,
+    "upload_time": "2026-09-10T18:32:53",
+    "upload_time_iso_8601": "2026-09-10T18:32:53.670126Z",
+    "url": "https://files.pythonhosted.org/packages/9d/d6/493086006ea0c68ad62c40a8dece1961b61bf503f45400f133d47f56e5be/scikit_learn-1.9.1-cp312-cp312-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "bb8db60d5e7354ff0ff5cc9400e60273696589d87a30b8b2235886a76d80d062",
+     "md5": "1933c716dfbcc836ff09f1c6013250c2",
+     "sha256": "2c2b312fd8c02951a364fa120ea08c1cec10d863466bf1701b013152d7537835"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-macosx_10_13_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "1933c716dfbcc836ff09f1c6013250c2",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 8739300,
+    "upload_time": "2026-09-10T18:32:55",
+    "upload_time_iso_8601": "2026-09-10T18:32:55.483196Z",
+    "url": "https://files.pythonhosted.org/packages/bb/8d/b60d5e7354ff0ff5cc9400e60273696589d87a30b8b2235886a76d80d062/scikit_learn-1.9.1-cp313-cp313-macosx_10_13_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "2f813c6392c03665d2899457a76e535a9a6f597dddddf3220fd2e1d790da88c5",
+     "md5": "0d958c03e7aefd1a95e0c91c5f1b8614",
+     "sha256": "61cd968ab831a76d0ecbaf0347ab2270268716da28f94fd022497e3d6f205f13"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "0d958c03e7aefd1a95e0c91c5f1b8614",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 8262364,
+    "upload_time": "2026-09-10T18:32:57",
+    "upload_time_iso_8601": "2026-09-10T18:32:57.966545Z",
+    "url": "https://files.pythonhosted.org/packages/2f/81/3c6392c03665d2899457a76e535a9a6f597dddddf3220fd2e1d790da88c5/scikit_learn-1.9.1-cp313-cp313-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "0f35a15b8653499692879821301d48059376d6e68e8b65cd0f22d19b6ee83cd9",
+     "md5": "cd4677bd8a59bfaf06ff360439228280",
+     "sha256": "5990f9c69e431bfaddcde1a6d7c5355243e026bc9b9e560c13893b90dab53fb4"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "cd4677bd8a59bfaf06ff360439228280",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 8823698,
+    "upload_time": "2026-09-10T18:33:00",
+    "upload_time_iso_8601": "2026-09-10T18:33:00.632330Z",
+    "url": "https://files.pythonhosted.org/packages/0f/35/a15b8653499692879821301d48059376d6e68e8b65cd0f22d19b6ee83cd9/scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "23e5688703d357e5393f708d98eb189fd415ae69e39f6de03c6bd4005aef6118",
+     "md5": "3368b18afd3e768841ca7163a1cd7c38",
+     "sha256": "55e79d6e9b0923f1a978179822bd43d7f5543f45e970a00fe861f43486380aba"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "3368b18afd3e768841ca7163a1cd7c38",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 9121732,
+    "upload_time": "2026-09-10T18:33:02",
+    "upload_time_iso_8601": "2026-09-10T18:33:02.825630Z",
+    "url": "https://files.pythonhosted.org/packages/23/e5/688703d357e5393f708d98eb189fd415ae69e39f6de03c6bd4005aef6118/scikit_learn-1.9.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9645a10add34c08184d373be9384660c75758128ca881ed27b503b6f6a742478",
+     "md5": "8ff3737e9c6945fa7210709d6f3abcc1",
+     "sha256": "2070f271e5375dc42c6bb93b461ab1c0aa5841d4009267e0cfd95a39dca94a43"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "8ff3737e9c6945fa7210709d6f3abcc1",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 8237244,
+    "upload_time": "2026-09-10T18:33:05",
+    "upload_time_iso_8601": "2026-09-10T18:33:05.260824Z",
+    "url": "https://files.pythonhosted.org/packages/96/45/a10add34c08184d373be9384660c75758128ca881ed27b503b6f6a742478/scikit_learn-1.9.1-cp313-cp313-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9e087a89bcdadd1fff0d464d01056417b646c9abcbc54f7297a0a1203bba5ebb",
+     "md5": "682c5616b759051e8f5cb754e5da9470",
+     "sha256": "613f0a783ca05aa844a4e1ac42d48425058f2c52be73f40f8cd98b7cd111acd6"
+    },
+    "filename": "scikit_learn-1.9.1-cp313-cp313-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "682c5616b759051e8f5cb754e5da9470",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 7875398,
+    "upload_time": "2026-09-10T18:33:07",
+    "upload_time_iso_8601": "2026-09-10T18:33:07.506552Z",
+    "url": "https://files.pythonhosted.org/packages/9e/08/7a89bcdadd1fff0d464d01056417b646c9abcbc54f7297a0a1203bba5ebb/scikit_learn-1.9.1-cp313-cp313-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "64e3b58e45082dcf3dcf0eb1192ee03545ec43d8c98441dfe20e88afca8442ce",
+     "md5": "44c5393b439419e83759d7d6a87a5c1d",
+     "sha256": "d5d117952769b563067656784e03c75a2d8235a7a05cf7fffa78a311e75aac08"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "44c5393b439419e83759d7d6a87a5c1d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8747414,
+    "upload_time": "2026-09-10T18:33:10",
+    "upload_time_iso_8601": "2026-09-10T18:33:10.698335Z",
+    "url": "https://files.pythonhosted.org/packages/64/e3/b58e45082dcf3dcf0eb1192ee03545ec43d8c98441dfe20e88afca8442ce/scikit_learn-1.9.1-cp314-cp314-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9bedd68115577c8b42b0442ebd8180945d4008880a33176094640e00b585128e",
+     "md5": "f3e5bbc6fdd8f8a8fd4ace61a971f87b",
+     "sha256": "8893bc6331f60f18d4ac75e12ed356e2dcf6a564bf767918b5b7ca54c8c8be49"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "f3e5bbc6fdd8f8a8fd4ace61a971f87b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8279175,
+    "upload_time": "2026-09-10T18:33:12",
+    "upload_time_iso_8601": "2026-09-10T18:33:12.846292Z",
+    "url": "https://files.pythonhosted.org/packages/9b/ed/d68115577c8b42b0442ebd8180945d4008880a33176094640e00b585128e/scikit_learn-1.9.1-cp314-cp314-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "c46c06c7eb61a438e389cbf3f7210897069bec5a883dbe03c189ae792781e11a",
+     "md5": "4caae12e0c3873370d1f082ef30c51e3",
+     "sha256": "b5492cf2df5226691c32611de8734bcf42148c6547ae53c7f4e6b847793addc0"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "4caae12e0c3873370d1f082ef30c51e3",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8881706,
+    "upload_time": "2026-09-10T18:33:14",
+    "upload_time_iso_8601": "2026-09-10T18:33:14.741094Z",
+    "url": "https://files.pythonhosted.org/packages/c4/6c/06c7eb61a438e389cbf3f7210897069bec5a883dbe03c189ae792781e11a/scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "864e0bab75490ca4b85fad8388739c7ebc71d9db553f8c69e39943ee8db0aaae",
+     "md5": "422b5d8ddd660309ee9c9a43de43cd47",
+     "sha256": "993d332ff80e62efae9e39603b7e872297c418d780f01a01855269a3489c950f"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "422b5d8ddd660309ee9c9a43de43cd47",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 9152030,
+    "upload_time": "2026-09-10T18:33:17",
+    "upload_time_iso_8601": "2026-09-10T18:33:17.436161Z",
+    "url": "https://files.pythonhosted.org/packages/86/4e/0bab75490ca4b85fad8388739c7ebc71d9db553f8c69e39943ee8db0aaae/scikit_learn-1.9.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "666e6befb2d5961490d18d9dbc16a5df37aa121d08bc9893316a6a363977a903",
+     "md5": "0f875eca020da0780859b01f14a8dc32",
+     "sha256": "7b5cad1624de8b75e5b9ccb7b0ce1ff1d01306340a3efc56d5529c5ba92392eb"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "0f875eca020da0780859b01f14a8dc32",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 9066066,
+    "upload_time": "2026-09-10T18:33:24",
+    "upload_time_iso_8601": "2026-09-10T18:33:24.396607Z",
+    "url": "https://files.pythonhosted.org/packages/66/6e/6befb2d5961490d18d9dbc16a5df37aa121d08bc9893316a6a363977a903/scikit_learn-1.9.1-cp314-cp314t-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "cb1811271f2f7db337db01f598e358721b1e83989407131272e5dd64214c28a8",
+     "md5": "ba760b0d60d74bf77b594f8b1462a172",
+     "sha256": "d137ce8a6142029fb5c35bd82f470c40cd9e760e5e2f7694b362c497c4ab3fa2"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "ba760b0d60d74bf77b594f8b1462a172",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8647654,
+    "upload_time": "2026-09-10T18:33:26",
+    "upload_time_iso_8601": "2026-09-10T18:33:26.649920Z",
+    "url": "https://files.pythonhosted.org/packages/cb/18/11271f2f7db337db01f598e358721b1e83989407131272e5dd64214c28a8/scikit_learn-1.9.1-cp314-cp314t-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "e7049c15d201e1b6a2e81b8215865df7646c5a360f560831769c8dc92ac1ab9a",
+     "md5": "7eec2f1bc6bdbc8066943658d11bb162",
+     "sha256": "66f852f7325b5070bc28329005aca76055a2def78faac039548ae889aeaa45a6"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "7eec2f1bc6bdbc8066943658d11bb162",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8889070,
+    "upload_time": "2026-09-10T18:33:28",
+    "upload_time_iso_8601": "2026-09-10T18:33:28.950287Z",
+    "url": "https://files.pythonhosted.org/packages/e7/04/9c15d201e1b6a2e81b8215865df7646c5a360f560831769c8dc92ac1ab9a/scikit_learn-1.9.1-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "1a5a4cb6c85160af4a639e87a3b7bf8b1c25cfc3b504c5af710ca416a6dcfc5f",
+     "md5": "e570ab2775c4ac5bcf70438c1ab1e241",
+     "sha256": "748bcb0a4cc04aec470652c9e5ec68450948e867387e7dfade647107ade68d25"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "e570ab2775c4ac5bcf70438c1ab1e241",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 9131227,
+    "upload_time": "2026-09-10T18:33:31",
+    "upload_time_iso_8601": "2026-09-10T18:33:31.008928Z",
+    "url": "https://files.pythonhosted.org/packages/1a/5a/4cb6c85160af4a639e87a3b7bf8b1c25cfc3b504c5af710ca416a6dcfc5f/scikit_learn-1.9.1-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "000e361440972ae3d19b90ea88a84791138a51de0e8432a770ba741b2c8d9ced",
+     "md5": "339f76810c3076144ca68377c3c96746",
+     "sha256": "38cd925e893e5539be704d5edc64dbe081aacdab6b89d8c2977c1f6a7a453ce5"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "339f76810c3076144ca68377c3c96746",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8683001,
+    "upload_time": "2026-09-10T18:33:33",
+    "upload_time_iso_8601": "2026-09-10T18:33:33.188845Z",
+    "url": "https://files.pythonhosted.org/packages/00/0e/361440972ae3d19b90ea88a84791138a51de0e8432a770ba741b2c8d9ced/scikit_learn-1.9.1-cp314-cp314t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "e28fa9f405c5c0e2df6f343a871b40c97fb32969e3ccc38e3033dd118f3c261e",
+     "md5": "9b0f100ecedf5c10f7d994d6e6dfd791",
+     "sha256": "b01e5b01735d38474127ca3f49319b592506225a87793b27559816b5c75cea39"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314t-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "9b0f100ecedf5c10f7d994d6e6dfd791",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8257996,
+    "upload_time": "2026-09-10T18:33:35",
+    "upload_time_iso_8601": "2026-09-10T18:33:35.343436Z",
+    "url": "https://files.pythonhosted.org/packages/e2/8f/a9f405c5c0e2df6f343a871b40c97fb32969e3ccc38e3033dd118f3c261e/scikit_learn-1.9.1-cp314-cp314t-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9a1331c6f8ba1b7eecef9dd9558576c752d2ec5785fd0e456bb9fc59305be23f",
+     "md5": "61507504c02e56dcff971e8fca840762",
+     "sha256": "ca9051447455dae341d4d591eece7deb2d8e3d1020298fc87a81fc51e4da8f53"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "61507504c02e56dcff971e8fca840762",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8377024,
+    "upload_time": "2026-09-10T18:33:19",
+    "upload_time_iso_8601": "2026-09-10T18:33:19.941038Z",
+    "url": "https://files.pythonhosted.org/packages/9a/13/31c6f8ba1b7eecef9dd9558576c752d2ec5785fd0e456bb9fc59305be23f/scikit_learn-1.9.1-cp314-cp314-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "62e66d3cb8a45f5228f915acd66b819dd6b8232ccbe24532f51d278e3991df31",
+     "md5": "c30359906cf3d9e621b8c8bbeb088a41",
+     "sha256": "90de6573f733a9fb79476ff1371af52a397d41c8b35f9146e20923db010d67b6"
+    },
+    "filename": "scikit_learn-1.9.1-cp314-cp314-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "c30359906cf3d9e621b8c8bbeb088a41",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 8014196,
+    "upload_time": "2026-09-10T18:33:22",
+    "upload_time_iso_8601": "2026-09-10T18:33:22.126257Z",
+    "url": "https://files.pythonhosted.org/packages/62/e6/6d3cb8a45f5228f915acd66b819dd6b8232ccbe24532f51d278e3991df31/scikit_learn-1.9.1-cp314-cp314-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "e5c574a83ea39cef7cd07f53e06cc1cf51e79f35df74f81db956835d59ec34b1",
+     "md5": "8b14d8977fa6a0ddc7d3644745a79bdf",
+     "sha256": "8dec64f31a6e0ec826aca6c1b39a51e16d946e400d4c0904316f3ca72ccfb825"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "8b14d8977fa6a0ddc7d3644745a79bdf",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8747991,
+    "upload_time": "2026-09-10T18:33:37",
+    "upload_time_iso_8601": "2026-09-10T18:33:37.400644Z",
+    "url": "https://files.pythonhosted.org/packages/e5/c5/74a83ea39cef7cd07f53e06cc1cf51e79f35df74f81db956835d59ec34b1/scikit_learn-1.9.1-cp315-cp315-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "64c9cc93e8a7fe204e43d70e96e5eb89871643be20025eea05eb4fdaf19afe39",
+     "md5": "b57704165e9cd7402fbdb61aeddd12c2",
+     "sha256": "e1b468241f4a7a9a7a0d6479ad3cc47681cc151a4046c530f2777c3d68f08942"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "b57704165e9cd7402fbdb61aeddd12c2",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8279340,
+    "upload_time": "2026-09-10T18:33:39",
+    "upload_time_iso_8601": "2026-09-10T18:33:39.705279Z",
+    "url": "https://files.pythonhosted.org/packages/64/c9/cc93e8a7fe204e43d70e96e5eb89871643be20025eea05eb4fdaf19afe39/scikit_learn-1.9.1-cp315-cp315-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "a2610c6080f0d356fb966053009e7f25e9bff6cf74b0b16195ccf0c3757d1ae8",
+     "md5": "838e262af8f7de4f9958188635cbb13b",
+     "sha256": "8ca869d0080a5723cde2d5a8b54a2da1ff7e68735a9e9adb3da1243183a0fa01"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "838e262af8f7de4f9958188635cbb13b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8881917,
+    "upload_time": "2026-09-10T18:33:41",
+    "upload_time_iso_8601": "2026-09-10T18:33:41.912316Z",
+    "url": "https://files.pythonhosted.org/packages/a2/61/0c6080f0d356fb966053009e7f25e9bff6cf74b0b16195ccf0c3757d1ae8/scikit_learn-1.9.1-cp315-cp315-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "47bb98a31f10fffbd39edcc2f8bf4119b29652248bb110b7d45c84e68aa293ab",
+     "md5": "bcdecdd9d02327ed79c14f2f72fdd35e",
+     "sha256": "6754b7cabfc3df0b1f7b38f7a344f559bbae9d82f0ac5e3d48cccbd19fdcefdf"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "bcdecdd9d02327ed79c14f2f72fdd35e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 9152805,
+    "upload_time": "2026-09-10T18:33:44",
+    "upload_time_iso_8601": "2026-09-10T18:33:44.230872Z",
+    "url": "https://files.pythonhosted.org/packages/47/bb/98a31f10fffbd39edcc2f8bf4119b29652248bb110b7d45c84e68aa293ab/scikit_learn-1.9.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "0e35150383a42d83ec4c7b39f9c50bd68408ecf04c19fc30ea5198fa42e67d9c",
+     "md5": "deb516aa8ff4ee1e8b0746d6d217d6dc",
+     "sha256": "48fefd8eb42bd4eec3e2d348149368ccd6d71987e20c30706a56a24eb86a6e73"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "deb516aa8ff4ee1e8b0746d6d217d6dc",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 9059953,
+    "upload_time": "2026-09-10T18:33:50",
+    "upload_time_iso_8601": "2026-09-10T18:33:50.951181Z",
+    "url": "https://files.pythonhosted.org/packages/0e/35/150383a42d83ec4c7b39f9c50bd68408ecf04c19fc30ea5198fa42e67d9c/scikit_learn-1.9.1-cp315-cp315t-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "9fddaa0d738808540f7eaacfab93e01982db8ef1c1c7473ef0ad38193e6aebd1",
+     "md5": "fb7986263b259401979b3b8ffb131df1",
+     "sha256": "09f4d73049cd63575157f6b1060e06a8c83a4bd3488dbfaeedf35ccba7aad712"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-macosx_12_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "fb7986263b259401979b3b8ffb131df1",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8646602,
+    "upload_time": "2026-09-10T18:33:53",
+    "upload_time_iso_8601": "2026-09-10T18:33:53.230594Z",
+    "url": "https://files.pythonhosted.org/packages/9f/dd/aa0d738808540f7eaacfab93e01982db8ef1c1c7473ef0ad38193e6aebd1/scikit_learn-1.9.1-cp315-cp315t-macosx_12_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "7ecc687ae4214c2f598906c3b9fa5f86fbaf834b35e20360625528ff1b713f06",
+     "md5": "d892e162b4b4b450d9ac805385aaba03",
+     "sha256": "b3da53831534214322d9cb240fa6f390b36cf69eba727a6d4bd3238677630d70"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "d892e162b4b4b450d9ac805385aaba03",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8880366,
+    "upload_time": "2026-09-10T18:33:55",
+    "upload_time_iso_8601": "2026-09-10T18:33:55.764493Z",
+    "url": "https://files.pythonhosted.org/packages/7e/cc/687ae4214c2f598906c3b9fa5f86fbaf834b35e20360625528ff1b713f06/scikit_learn-1.9.1-cp315-cp315t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "c20382215cb78ad1c513a4498777571fb28444621ad26ef636287551767b7732",
+     "md5": "a7d0225f7a0dfd3336b2b3ba82850b8d",
+     "sha256": "caae15634feceafa2612566b109a3082d3293167fac388eedaf77bff66b51983"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "a7d0225f7a0dfd3336b2b3ba82850b8d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 9129640,
+    "upload_time": "2026-09-10T18:33:58",
+    "upload_time_iso_8601": "2026-09-10T18:33:58.186149Z",
+    "url": "https://files.pythonhosted.org/packages/c2/03/82215cb78ad1c513a4498777571fb28444621ad26ef636287551767b7732/scikit_learn-1.9.1-cp315-cp315t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "d4904b7af4efd7909a4a0524a9f18457e4eb2eb60616eff2c7627eda8e3cdceb",
+     "md5": "8b65746221943ac817fcd6df3ac71649",
+     "sha256": "ffbcbbbb44202fbe9bc64bced25a145759adb9ef010b3d37a8064958ac13df2a"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "8b65746221943ac817fcd6df3ac71649",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8678083,
+    "upload_time": "2026-09-10T18:34:00",
+    "upload_time_iso_8601": "2026-09-10T18:34:00.354657Z",
+    "url": "https://files.pythonhosted.org/packages/d4/90/4b7af4efd7909a4a0524a9f18457e4eb2eb60616eff2c7627eda8e3cdceb/scikit_learn-1.9.1-cp315-cp315t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "3127068e484d4b83004302e0d9cfc1faca69bcc010d76fbb66a642446095af1b",
+     "md5": "a37bdece045c552fe402ae9cb6a785b2",
+     "sha256": "800dd22dd87fe97dcea484c24e85dd93cf1734d86bd74e668ad18f7967f4d1b5"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315t-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "a37bdece045c552fe402ae9cb6a785b2",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8259434,
+    "upload_time": "2026-09-10T18:34:02",
+    "upload_time_iso_8601": "2026-09-10T18:34:02.678524Z",
+    "url": "https://files.pythonhosted.org/packages/31/27/068e484d4b83004302e0d9cfc1faca69bcc010d76fbb66a642446095af1b/scikit_learn-1.9.1-cp315-cp315t-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "f648858ceff52213cfd97c0a069362071756bcb70b9fac9771b38d87c4cf7f17",
+     "md5": "207339c9b478f32ef84d9f5f0c45192b",
+     "sha256": "52cfdb1fed3a34362dbc0bd96f2e761a66fd5724d6901629f5a558f1f3bd9849"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "207339c9b478f32ef84d9f5f0c45192b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8376719,
+    "upload_time": "2026-09-10T18:33:46",
+    "upload_time_iso_8601": "2026-09-10T18:33:46.492759Z",
+    "url": "https://files.pythonhosted.org/packages/f6/48/858ceff52213cfd97c0a069362071756bcb70b9fac9771b38d87c4cf7f17/scikit_learn-1.9.1-cp315-cp315-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    "digests": {
+     "blake2b_256": "2a1e5337a871bdea53effbd154b61429df048f2665653251de74a3bd8a6dea9e",
+     "md5": "6df992de85814a7b6fdd518ffe1f4d6a",
+     "sha256": "ae6571a4828c6f5019bcd2b4125e5b18c0af3dbc9c99726c891f45f41335ec8e"
+    },
+    "filename": "scikit_learn-1.9.1-cp315-cp315-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "6df992de85814a7b6fdd518ffe1f4d6a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 8014341,
+    "upload_time": "2026-09-10T18:33:48",
+    "upload_time_iso_8601": "2026-09-10T18:33:48.762856Z",
+    "url": "https://files.pythonhosted.org/packages/2a/1e/5337a871bdea53effbd154b61429df048f2665653251de74a3bd8a6dea9e/scikit_learn-1.9.1-cp315-cp315-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "d2ebeaf5e07fcc0da7149b0e084f24e54edd7441b9a89ce7e034032ae97fe3a0",
+     "md5": "682a7e19a342a71b941618cb59f48dd3",
+     "sha256": "629cada3e33e2b9bf376cdc7614a47a4140b8aedc1d836579e359736fbd82977"
+    },
+    "filename": "scikit_learn-1.9.1.tar.gz",
+    "has_sig": false,
+    "md5_digest": "682a7e19a342a71b941618cb59f48dd3",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.11",
+    "size": 7786908,
+    "upload_time": "2026-09-10T18:34:04",
+    "upload_time_iso_8601": "2026-09-10T18:34:04.679234Z",
+    "url": "https://files.pythonhosted.org/packages/d2/eb/eaf5e07fcc0da7149b0e084f24e54edd7441b9a89ce7e034032ae97fe3a0/scikit_learn-1.9.1.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/scikit-learn/1.9.1/json"
+}

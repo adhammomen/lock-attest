@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for dspy-3.4.0.tar.gz"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/dspy/3.4.0/dspy-3.4.0.tar.gz/provenance"
+}

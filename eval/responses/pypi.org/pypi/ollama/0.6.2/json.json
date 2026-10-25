@@ -1,0 +1,109 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "hello@ollama.com",
+   "bugtrack_url": null,
+   "classifiers": [],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "MIT",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "ollama",
+   "package_url": "https://pypi.org/project/ollama/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/ollama/",
+   "project_urls": {
+    "homepage": "https://ollama.com",
+    "issues": "https://github.com/ollama/ollama-python/issues",
+    "repository": "https://github.com/ollama/ollama-python"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/ollama/0.6.2/",
+   "requires_dist": [
+    "httpx>=0.27",
+    "pydantic>=2.9"
+   ],
+   "requires_python": ">=3.8",
+   "summary": "The official Python client for Ollama.",
+   "version": "0.6.2",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 36591553,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "jmorganca"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "c7772e4c4ff041695bf2b7f240bd077a2ab2246c9c53318ad4ee2484f742ab1f"
+    },
+    "digests": {
+     "blake2b_256": "c4abd6722beeb2d10f7a3b9ff49375708904fde18f82b5609a0bc4aeb5996a4d",
+     "md5": "4c8f57c24b0d67f671d84a80e01fbcc7",
+     "sha256": "3ad7daab28e5a973445c36a73882a3ef698c2ebb00e21e308652741577509f7d"
+    },
+    "filename": "ollama-0.6.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "4c8f57c24b0d67f671d84a80e01fbcc7",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 15115,
+    "upload_time": "2026-04-29T21:21:13",
+    "upload_time_iso_8601": "2026-04-29T21:21:13.794041Z",
+    "url": "https://files.pythonhosted.org/packages/c4/ab/d6722beeb2d10f7a3b9ff49375708904fde18f82b5609a0bc4aeb5996a4d/ollama-0.6.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "fc725f12423b6b39ca8430fbe56f77fcf4ef60f63067c7c4a2e30e200ed9ec16",
+     "md5": "d3cace01e4c45f57560b4ac483d8888b",
+     "sha256": "936d55daa684f474364c098611c933626f8d6c7d67065c5b7ae0c477b508b07f"
+    },
+    "filename": "ollama-0.6.2.tar.gz",
+    "has_sig": false,
+    "md5_digest": "d3cace01e4c45f57560b4ac483d8888b",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.8",
+    "size": 53145,
+    "upload_time": "2026-04-29T21:21:15",
+    "upload_time_iso_8601": "2026-04-29T21:21:15.018622Z",
+    "url": "https://files.pythonhosted.org/packages/fc/72/5f12423b6b39ca8430fbe56f77fcf4ef60f63067c7c4a2e30e200ed9ec16/ollama-0.6.2.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/ollama/0.6.2/json"
+}

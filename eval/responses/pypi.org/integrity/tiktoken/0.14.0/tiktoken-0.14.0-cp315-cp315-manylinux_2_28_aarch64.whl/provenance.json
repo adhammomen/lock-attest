@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for tiktoken-0.14.0-cp315-cp315-manylinux_2_28_aarch64.whl"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/tiktoken/0.14.0/tiktoken-0.14.0-cp315-cp315-manylinux_2_28_aarch64.whl/provenance"
+}

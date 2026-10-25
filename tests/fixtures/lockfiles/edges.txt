@@ -1,0 +1,25 @@
+# One requirement per rule of DESIGN.md §2.1 for requirements.txt.
+--require-hashes
+--only-binary :all:
+
+# Continuations, an extra, a marker and an inline comment; the duplicate hash is counted once.
+Sample_Project[extra]==4.0.0 ; python_version >= "3.8" \
+    --hash=sha256:C23E447EA90D796D1E645C35C4B2DE125040ADD12A845825546F91C93F391B6B \
+    --hash sha256:0ace7980f82c5815ede4cd7bf9f6693684cec2ae47b9b7ade9add533b8627c6b \
+    --hash=sha256:c23e447ea90d796d1e645c35c4b2de125040add12a845825546f91c93f391b6b  # both files
+
+# Only a sha512 hash: unverifiable/unchecked-hash (PyPI publishes no sha512 to compare with).
+peppercorn===0.6 --hash=sha512:bbbb
+
+# pip accepts a file matching any one --hash, so each is its own entry: the sha256 goes on to
+# PyPI, the sha512 and the label that is not exactly "sha256" are unchecked.
+pair==1.0 --hash=sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa --hash=sha512:dddd --hash=SHA256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+# Not an exact pin: unverifiable/not-pinned.
+certifi>=2026.7.22 --hash=sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775
+wildcard==1.*
+
+# Not from an index: unverifiable/not-from-index.
+direct @ https://example.invalid/direct-1.0-py3-none-any.whl
+-e ./local-package
+./vendor/local_wheel-1.0-py3-none-any.whl

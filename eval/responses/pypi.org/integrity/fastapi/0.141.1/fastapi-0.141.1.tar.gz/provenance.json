@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for fastapi-0.141.1.tar.gz"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/fastapi/0.141.1/fastapi-0.141.1.tar.gz/provenance"
+}

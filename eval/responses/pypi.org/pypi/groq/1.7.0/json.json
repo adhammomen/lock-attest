@@ -1,0 +1,129 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Groq <support@groq.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: OS Independent",
+    "Operating System :: POSIX",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": "Apache-2.0",
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "groq",
+   "package_url": "https://pypi.org/project/groq/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/groq/",
+   "project_urls": {
+    "Homepage": "https://github.com/groq/groq-python",
+    "Repository": "https://github.com/groq/groq-python"
+   },
+   "provides_extra": [
+    "aiohttp"
+   ],
+   "release_url": "https://pypi.org/project/groq/1.7.0/",
+   "requires_dist": [
+    "anyio<5,>=3.5.0",
+    "distro<2,>=1.7.0",
+    "httpx<1,>=0.23.0",
+    "pydantic<3,>=1.9.0",
+    "sniffio",
+    "typing-extensions<5,>=4.14",
+    "aiohttp; extra == \"aiohttp\"",
+    "httpx-aiohttp>=0.1.9; extra == \"aiohttp\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "The official Python library for the groq API",
+   "version": "1.7.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 40394444,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "groq"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": "",
+    "core-metadata": {
+     "sha256": "8c908ed2f24fd53d5eddffcf3a464cd79c781571a12453968aa57dad80580018"
+    },
+    "digests": {
+     "blake2b_256": "3ff6c3d8ea3194d7d7d8292edd4dbb4b6832d29c2eab04887dda4a742e83902c",
+     "md5": "70e2c51ef6eda6e4fd00be621eba16c5",
+     "sha256": "cb1518f823423d4e52445859eb7d2918a927794cec12f8d5e50d9161e3690fc8"
+    },
+    "filename": "groq-1.7.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "70e2c51ef6eda6e4fd00be621eba16c5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 143797,
+    "upload_time": "2026-08-26T02:36:18",
+    "upload_time_iso_8601": "2026-08-26T02:36:18.497590Z",
+    "url": "https://files.pythonhosted.org/packages/3f/f6/c3d8ea3194d7d7d8292edd4dbb4b6832d29c2eab04887dda4a742e83902c/groq-1.7.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": "",
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "0cc120cb719bc21aa22df185c4aa60abc17680d7067d41fe0ca3fda98b75822b",
+     "md5": "53d970ec43d01d7e9c878ec6cf05aa19",
+     "sha256": "d582dbb3f071b92ca339baba83af9f57ba6f46a51c34b04565d7cb9badb2785b"
+    },
+    "filename": "groq-1.7.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "53d970ec43d01d7e9c878ec6cf05aa19",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 158918,
+    "upload_time": "2026-08-26T02:36:19",
+    "upload_time_iso_8601": "2026-08-26T02:36:19.734824Z",
+    "url": "https://files.pythonhosted.org/packages/0c/c1/20cb719bc21aa22df185c4aa60abc17680d7067d41fe0ca3fda98b75822b/groq-1.7.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/groq/1.7.0/json"
+}

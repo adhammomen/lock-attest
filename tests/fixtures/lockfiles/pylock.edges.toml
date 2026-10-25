@@ -1,0 +1,94 @@
+# One package per rule of DESIGN.md §2.1 for pylock.toml.
+lock-version = "1.0"
+created-by = "hand-written fixture"
+future-top-level-key = "ignored with a warning"
+
+# Non-index sources: one unverifiable/not-from-index entry each.
+[[packages]]
+name = "from-git"
+[packages.vcs]
+type = "git"
+url = "https://github.com/pypa/sampleproject.git"
+commit-id = "621e4974ca25ce531773def586ba3ed8e736b3fc"
+
+[[packages]]
+name = "from-dir"
+[packages.directory]
+path = "./vendor/from-dir"
+
+[[packages]]
+name = "from-archive"
+[packages.archive]
+url = "https://example.invalid/from-archive-1.0.tar.gz"
+hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" }
+
+# Only sha512: unverifiable/unchecked-hash (a PEP 740 subject digest is SHA-256, and PyPI
+# publishes no sha512 to compare with).
+[[packages]]
+name = "Sample_Project"
+version = "4.0.0"
+index = "https://pypi.org/simple"
+sdist = { url = "https://files.pythonhosted.org/packages/48/8c/c18d25735962870ccb6d1cd2ac7bde40008a332211055e260cb7ec4c6bab/sampleproject-4.0.0.tar.gz", hashes = { sha512 = "bbbb" } }
+future-package-key = "ignored with a warning"
+
+# Index says PyPI but the URL is elsewhere: the lock contradicts itself.
+[[packages]]
+name = "certifi"
+version = "2026.7.22"
+index = "https://pypi.org/simple"
+wheels = [{ url = "https://mirror.example.invalid/certifi-2026.7.22-py3-none-any.whl", hashes = { sha256 = "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775" } }]
+
+# No index key, but a PyPI file URL: accepted. An explicit `name` must agree with the URL.
+# Carries the lock's own attestation identity (checked in the identity step).
+[[packages]]
+name = "peppercorn"
+version = "0.6"
+[[packages.wheels]]
+name = "peppercorn-0.6-py3-none-any.whl"
+url = "https://files.pythonhosted.org/packages/14/84/d8d9c3f17bda2b6f49406982546d6f6bc0fa188a43d4e3ba9169a457ee04/peppercorn-0.6-py3-none-any.whl"
+hashes = { sha256 = "46125CAD688A9CF3B08E463BCB797891EE73ECE93602A8EA6F14E40D1042D454" }
+[[packages.attestation-identities]]
+kind = "GitHub"
+repository = "Pylons/peppercorn"
+workflow = "release.yml"
+
+# No version: the release cannot be looked up, so unverifiable/not-pinned.
+[[packages]]
+name = "no-version"
+wheels = [{ url = "https://files.pythonhosted.org/packages/00/00/no_version-1.0-py3-none-any.whl", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" } }]
+
+# The rest bind every hash the lock lists (DESIGN.md §2). A key that is not exactly "sha256":
+# installers may not read it, so the digest is unchecked, never folded into sha256.
+[[packages]]
+name = "upper-key"
+version = "1.0"
+index = "https://pypi.org/simple"
+wheels = [{ url = "https://files.pythonhosted.org/packages/00/00/upper_key-1.0-py3-none-any.whl", hashes = { SHA256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" } }]
+
+# Two labels that differ only in case: the lock does not say which bytes it installs.
+[[packages]]
+name = "case-twins"
+version = "1.0"
+index = "https://pypi.org/simple"
+wheels = [{ url = "https://files.pythonhosted.org/packages/00/00/case_twins-1.0-py3-none-any.whl", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", SHA256 = "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" } }]
+
+# sha256 plus sha512: goes on to PyPI, and the sha512 is reported as unchecked afterwards.
+[[packages]]
+name = "two-algorithms"
+version = "1.0"
+index = "https://pypi.org/simple"
+wheels = [{ url = "https://files.pythonhosted.org/packages/00/00/two_algorithms-1.0-py3-none-any.whl", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", sha512 = "cccc" } }]
+
+# A local path under the PyPI index: the installer reads the path, not PyPI.
+[[packages]]
+name = "local-path"
+version = "1.0"
+index = "https://pypi.org/simple"
+wheels = [{ path = "./vendor/local_path-1.0-py3-none-any.whl", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" } }]
+
+# `name` says one file, the URL fetches another.
+[[packages]]
+name = "name-conflict"
+version = "1.0"
+index = "https://pypi.org/simple"
+wheels = [{ name = "name_conflict-1.0-py3-none-any.whl", url = "https://files.pythonhosted.org/packages/00/00/other-9.9.tar.gz", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" } }]

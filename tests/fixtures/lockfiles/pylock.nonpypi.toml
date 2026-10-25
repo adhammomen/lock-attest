@@ -1,0 +1,15 @@
+# A package from a non-PyPI index (the PyTorch CPU index): unverifiable/unsupported-index.
+lock-version = "1.0"
+created-by = "hand-written fixture"
+
+[[packages]]
+name = "torch"
+version = "2.8.0+cpu"
+index = "https://download.pytorch.org/whl/cpu"
+wheels = [{ url = "https://download.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl", hashes = { sha256 = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" } }]
+
+[[packages]]
+name = "sampleproject"
+version = "4.0.0"
+index = "https://pypi.org/simple/"
+wheels = [{ url = "https://files.pythonhosted.org/packages/d7/73/c16e5f3f0d37c60947e70865c255a58dc408780a6474de0523afd0ec553a/sampleproject-4.0.0-py3-none-any.whl", hashes = { sha256 = "c23e447ea90d796d1e645c35c4b2de125040add12a845825546f91c93f391b6b" } }]

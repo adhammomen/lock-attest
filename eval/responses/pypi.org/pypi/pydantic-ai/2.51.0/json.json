@@ -1,0 +1,188 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Douwe Maan <douwe@pydantic.dev>, David Sanchez <david.sanchez@pydantic.dev>, Aditya Vardhan <aditya@pydantic.dev>, David Montague <david@pydantic.dev>, Marcelo Trylesinski <marcelotryle@gmail.com>, Alex Hall <alex@pydantic.dev>, Samuel Colvin <samuel@pydantic.dev>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Framework :: Pydantic",
+    "Framework :: Pydantic :: 2",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "MIT",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "pydantic-ai",
+   "package_url": "https://pypi.org/project/pydantic-ai/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/pydantic-ai/",
+   "project_urls": {
+    "Changelog": "https://github.com/pydantic/pydantic-ai/releases",
+    "Documentation": "https://pydantic.dev/docs/ai/",
+    "Homepage": "https://pydantic.dev/docs/ai/",
+    "Source": "https://github.com/pydantic/pydantic-ai"
+   },
+   "provides_extra": [
+    "ag-ui",
+    "bedrock",
+    "bedrock-mantle",
+    "cohere",
+    "dbos",
+    "duckduckgo",
+    "exa",
+    "examples",
+    "google-realtime",
+    "groq",
+    "huggingface",
+    "mcp-tasks",
+    "mistral",
+    "openai-realtime",
+    "openrouter",
+    "prefect",
+    "realtime",
+    "retries",
+    "sentence-transformers",
+    "spec",
+    "tavily",
+    "temporal",
+    "typesafe",
+    "ui",
+    "voyageai",
+    "web-fetch",
+    "xai",
+    "xai-realtime"
+   ],
+   "release_url": "https://pypi.org/project/pydantic-ai/2.51.0/",
+   "requires_dist": [
+    "pydantic-ai-slim[anthropic,cli,evals,google,logfire,mcp,openai,web]==2.51.0",
+    "pydantic-ai-slim[ag-ui]==2.51.0; extra == \"ag-ui\"",
+    "pydantic-ai-slim[bedrock]==2.51.0; extra == \"bedrock\"",
+    "pydantic-ai-slim[bedrock-mantle]==2.51.0; extra == \"bedrock-mantle\"",
+    "pydantic-ai-slim[cohere]==2.51.0; extra == \"cohere\"",
+    "pydantic-ai-slim[dbos]==2.51.0; extra == \"dbos\"",
+    "pydantic-ai-slim[duckduckgo]==2.51.0; extra == \"duckduckgo\"",
+    "pydantic-ai-slim[exa]==2.51.0; extra == \"exa\"",
+    "pydantic-ai-examples==2.51.0; extra == \"examples\"",
+    "pydantic-ai-slim[google-realtime]==2.51.0; extra == \"google-realtime\"",
+    "pydantic-ai-slim[groq]==2.51.0; extra == \"groq\"",
+    "pydantic-ai-slim[huggingface]==2.51.0; extra == \"huggingface\"",
+    "pydantic-ai-slim[mcp-tasks]==2.51.0; extra == \"mcp-tasks\"",
+    "pydantic-ai-slim[mistral]==2.51.0; extra == \"mistral\"",
+    "pydantic-ai-slim[openai-realtime]==2.51.0; extra == \"openai-realtime\"",
+    "pydantic-ai-slim[openrouter]==2.51.0; extra == \"openrouter\"",
+    "pydantic-ai-slim[prefect]==2.51.0; extra == \"prefect\"",
+    "pydantic-ai-slim[realtime]==2.51.0; extra == \"realtime\"",
+    "pydantic-ai-slim[retries]==2.51.0; extra == \"retries\"",
+    "pydantic-ai-slim[sentence-transformers]==2.51.0; extra == \"sentence-transformers\"",
+    "pydantic-ai-slim[spec]==2.51.0; extra == \"spec\"",
+    "pydantic-ai-slim[tavily]==2.51.0; extra == \"tavily\"",
+    "pydantic-ai-slim[temporal]==2.51.0; extra == \"temporal\"",
+    "pydantic-ai-slim[typesafe]==2.51.0; extra == \"typesafe\"",
+    "pydantic-ai-slim[ui]==2.51.0; extra == \"ui\"",
+    "pydantic-ai-slim[voyageai]==2.51.0; extra == \"voyageai\"",
+    "pydantic-ai-slim[web-fetch]==2.51.0; extra == \"web-fetch\"",
+    "pydantic-ai-slim[xai]==2.51.0; extra == \"xai\"",
+    "pydantic-ai-slim[xai-realtime]==2.51.0; extra == \"xai-realtime\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "AI Agent Framework, the Pydantic way",
+   "version": "2.51.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 41471930,
+  "ownership": {
+   "organization": "pydantic",
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "dmontagu"
+    },
+    {
+     "role": "Owner",
+     "user": "samuelcolvin"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f75d2410b74e35cef1af7762d9f1a29a45a39679521dc8932d0a7ebf6460c4f8"
+    },
+    "digests": {
+     "blake2b_256": "60a3e078d6d72fc6a4a6fee396df30a7fbf803abb620b6fdc0fa8a9b4098a0d0",
+     "md5": "09c986a0500afc698ba60a3abaf7f5c5",
+     "sha256": "e8deceef57739d424710872df842bfd9ac8eac097b6facd5e72be80689574a91"
+    },
+    "filename": "pydantic_ai-2.51.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "09c986a0500afc698ba60a3abaf7f5c5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 9779,
+    "upload_time": "2026-09-25T23:32:17",
+    "upload_time_iso_8601": "2026-09-25T23:32:17.554286Z",
+    "url": "https://files.pythonhosted.org/packages/60/a3/e078d6d72fc6a4a6fee396df30a7fbf803abb620b6fdc0fa8a9b4098a0d0/pydantic_ai-2.51.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "c2da542ebb5cdb3bbf1e5954ae12b80b237c894c51f9626b0247fe1622ed887d",
+     "md5": "2010557e90215d3f193be2a7c2e68537",
+     "sha256": "f605b9728dddbf61606da0666aeead421269d3ef2a7663c3a93776532d3df04a"
+    },
+    "filename": "pydantic_ai-2.51.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "2010557e90215d3f193be2a7c2e68537",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 25686,
+    "upload_time": "2026-09-25T23:32:25",
+    "upload_time_iso_8601": "2026-09-25T23:32:25.880626Z",
+    "url": "https://files.pythonhosted.org/packages/c2/da/542ebb5cdb3bbf1e5954ae12b80b237c894c51f9626b0247fe1622ed887d/pydantic_ai-2.51.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/pydantic-ai/2.51.0/json"
+}

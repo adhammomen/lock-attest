@@ -1,0 +1,4 @@
+# --extra-index-url: pip may take any file from either index, so every entry is
+# unverifiable/unsupported-index, even though the hashes are real PyPI ones.
+--extra-index-url https://pypi.internal.example.invalid/simple
+sampleproject==4.0.0 --hash=sha256:c23e447ea90d796d1e645c35c4b2de125040add12a845825546f91c93f391b6b

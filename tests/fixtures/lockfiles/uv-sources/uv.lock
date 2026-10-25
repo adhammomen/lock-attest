@@ -1,0 +1,35 @@
+# Every non-registry uv source, and a registry file without a hash.
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "app"
+version = "0.1.0"
+source = { editable = "." }
+
+[[package]]
+name = "from-git"
+version = "4.0.0"
+source = { git = "https://github.com/pypa/sampleproject?rev=main#621e4974ca25ce531773def586ba3ed8e736b3fc" }
+
+[[package]]
+name = "from-path"
+version = "1.0"
+source = { path = "dist/from_path-1.0-py3-none-any.whl" }
+wheels = [{ filename = "from_path-1.0-py3-none-any.whl", hash = "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" }]
+
+[[package]]
+name = "from-url"
+version = "1.0"
+source = { url = "https://example.invalid/from_url-1.0.tar.gz" }
+sdist = { hash = "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" }
+
+[[package]]
+name = "sampleproject"
+version = "4.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/8c/c18d25735962870ccb6d1cd2ac7bde40008a332211055e260cb7ec4c6bab/sampleproject-4.0.0.tar.gz", size = 5760 }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d7/73/c16e5f3f0d37c60947e70865c255a58dc408780a6474de0523afd0ec553a/sampleproject-4.0.0-py3-none-any.whl", hash = "sha256:c23e447ea90d796d1e645c35c4b2de125040add12a845825546f91c93f391b6b", size = 4661 },
+]

@@ -1,0 +1,12 @@
+# A registry that is not PyPI: unverifiable/unsupported-index.
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "internal-lib"
+version = "1.2.3"
+source = { registry = "https://pypi.internal.example.invalid/simple" }
+wheels = [
+    { url = "https://pypi.internal.example.invalid/packages/internal_lib-1.2.3-py3-none-any.whl", hash = "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", size = 1000 },
+]

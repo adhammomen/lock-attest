@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for langchain-1.4.2.tar.gz"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/langchain/1.4.2/langchain-1.4.2.tar.gz/provenance"
+}

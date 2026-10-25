@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for safetensors-0.8.0-cp310-abi3-musllinux_1_2_aarch64.whl"
+ },
+ "retrieved": "2026-09-27",
+ "status": 404,
+ "url": "https://pypi.org/integrity/safetensors/0.8.0/safetensors-0.8.0-cp310-abi3-musllinux_1_2_aarch64.whl/provenance"
+}

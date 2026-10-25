@@ -1,0 +1,174 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Omar Khattab <okhattab@stanford.edu>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": [
+    "License-File"
+   ],
+   "home_page": null,
+   "keywords": null,
+   "license": "MIT License\n        \n        Copyright (c) 2023 Stanford Future Data Systems\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all\n        copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n        SOFTWARE.\n        ",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "dspy",
+   "package_url": "https://pypi.org/project/dspy/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/dspy/",
+   "project_urls": {
+    "homepage": "https://github.com/stanfordnlp/dspy"
+   },
+   "provides_extra": [
+    "anthropic",
+    "typesafe",
+    "weaviate",
+    "mcp",
+    "deno",
+    "langchain",
+    "optuna",
+    "numpy",
+    "litellm",
+    "dev",
+    "test-extras"
+   ],
+   "release_url": "https://pypi.org/project/dspy/3.4.0/",
+   "requires_dist": [
+    "openai>=1.66.2",
+    "regex>=2023.10.3",
+    "orjson>=3.9.0",
+    "tqdm>=4.66.1",
+    "requests>=2.31.0",
+    "pydantic>=2.11.0",
+    "litellm>=1.65.8",
+    "diskcache>=5.6.0",
+    "json-repair>=0.54.2",
+    "tenacity>=8.2.3",
+    "anyio",
+    "cachetools>=5.5.0",
+    "cloudpickle>=3.1.2",
+    "gepa[dspy]==0.1.4",
+    "anthropic<1.0.0,>=0.18.0; extra == \"anthropic\"",
+    "typesafe-sdk<1.0.0,>=0.6.0; extra == \"typesafe\"",
+    "weaviate-client<4.22.0,>=4.5.4; extra == \"weaviate\"",
+    "mcp; python_version >= \"3.10\" and extra == \"mcp\"",
+    "deno<3.0.0,>=2.4.5; extra == \"deno\"",
+    "langchain_core>=0.3.0; extra == \"langchain\"",
+    "optuna>=3.4.0; extra == \"optuna\"",
+    "numpy>=1.26.0; extra == \"numpy\"",
+    "litellm>=1.65.8; extra == \"litellm\"",
+    "pytest>=6.2.5; extra == \"dev\"",
+    "pytest-mock>=3.12.0; extra == \"dev\"",
+    "pytest-asyncio>=0.26.0; extra == \"dev\"",
+    "pytest-xdist>=3.5.0; extra == \"dev\"",
+    "ruff>=0.3.0; extra == \"dev\"",
+    "pre-commit>=3.7.0; extra == \"dev\"",
+    "pillow>=10.1.0; extra == \"dev\"",
+    "datamodel_code_generator>=0.26.3; extra == \"dev\"",
+    "build>=1.0.3; extra == \"dev\"",
+    "numpy>=1.26.0; extra == \"dev\"",
+    "fastapi<0.140.7; (sys_platform != \"win32\" and python_version < \"3.14\") and extra == \"dev\"",
+    "litellm>=1.65.8; (sys_platform == \"win32\" or python_version == \"3.14\") and extra == \"dev\"",
+    "litellm[proxy]>=1.65.8; (sys_platform != \"win32\" and python_version < \"3.14\") and extra == \"dev\"",
+    "mcp; python_version >= \"3.10\" and extra == \"test-extras\"",
+    "datasets>=2.14.6; extra == \"test-extras\"",
+    "pandas>=2.1.1; extra == \"test-extras\"",
+    "optuna>=3.4.0; extra == \"test-extras\"",
+    "langchain_core>=0.3.0; extra == \"test-extras\"",
+    "numpy>=1.26.0; extra == \"test-extras\""
+   ],
+   "requires_python": "<3.15,>=3.10",
+   "summary": "DSPy",
+   "version": "3.4.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 41437777,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "isaacbmiller"
+    },
+    {
+     "role": "Owner",
+     "user": "okhattab"
+    },
+    {
+     "role": "Maintainer",
+     "user": "hmoazam"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "66484f637dc58f8512cde489f34629384d54637bdce615bb180aa2df2b840e64"
+    },
+    "digests": {
+     "blake2b_256": "179631628d4231b5dd7edbe9eaf5c975d1055f4b79b337062a1f957dca6dd931",
+     "md5": "aa8bad66f216535e3506bf2b17144346",
+     "sha256": "36de329ecdaf18e31977e26c61b587caa470a34f574f2fe6cb7f4c82bcbf97cc"
+    },
+    "filename": "dspy-3.4.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "aa8bad66f216535e3506bf2b17144346",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": "<3.15,>=3.10",
+    "size": 987510,
+    "upload_time": "2026-09-25T04:04:23",
+    "upload_time_iso_8601": "2026-09-25T04:04:23.915786Z",
+    "url": "https://files.pythonhosted.org/packages/17/96/31628d4231b5dd7edbe9eaf5c975d1055f4b79b337062a1f957dca6dd931/dspy-3.4.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "d21b5b1964b0f1299aaca2b98300d73d972046ab70edb53c47674d6ace3c1bf1",
+     "md5": "8726c4653af86b961bd489189d6a222b",
+     "sha256": "4dea089c6bd1f8d314e1095e7f64b4b4ff64bb8a09549efee026c0a609f08c16"
+    },
+    "filename": "dspy-3.4.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "8726c4653af86b961bd489189d6a222b",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": "<3.15,>=3.10",
+    "size": 887770,
+    "upload_time": "2026-09-25T04:04:25",
+    "upload_time_iso_8601": "2026-09-25T04:04:25.439115Z",
+    "url": "https://files.pythonhosted.org/packages/d2/1b/5b1964b0f1299aaca2b98300d73d972046ab70edb53c47674d6ace3c1bf1/dspy-3.4.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/dspy/3.4.0/json"
+}

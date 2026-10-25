@@ -1,0 +1,5 @@
+[project]
+name = "demo"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = ["sampleproject==4.0.0", "certifi==2026.7.22"]

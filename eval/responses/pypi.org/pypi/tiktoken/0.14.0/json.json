@@ -1,0 +1,1540 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "Shantanu Jain",
+   "author_email": "shantanu@openai.com",
+   "bugtrack_url": null,
+   "classifiers": [],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": [
+    "License-File"
+   ],
+   "home_page": null,
+   "keywords": null,
+   "license": "MIT License\n        \n        Copyright (c) 2022 OpenAI, Shantanu Jain\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all\n        copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n        SOFTWARE.\n        ",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "tiktoken",
+   "package_url": "https://pypi.org/project/tiktoken/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/tiktoken/",
+   "project_urls": {
+    "changelog": "https://github.com/openai/tiktoken/blob/main/CHANGELOG.md",
+    "homepage": "https://github.com/openai/tiktoken",
+    "repository": "https://github.com/openai/tiktoken"
+   },
+   "provides_extra": [
+    "blobfile"
+   ],
+   "release_url": "https://pypi.org/project/tiktoken/0.14.0/",
+   "requires_dist": [
+    "regex",
+    "requests",
+    "blobfile>=3; extra == \"blobfile\""
+   ],
+   "requires_python": ">=3.9",
+   "summary": "tiktoken is a fast BPE tokeniser for use with OpenAI's models",
+   "version": "0.14.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 40115598,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "hauntsaninja"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "5e82d60a7a5d7bff7b4641d556ea68ea5914ea6edc3774a12eb1c0d444701382",
+     "md5": "855a61711fd47eef8453d8eccaa36455",
+     "sha256": "3b12e54f8bec91433e41aff65d8d1f209a4f678081163747079806e5361f6c91"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "855a61711fd47eef8453d8eccaa36455",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1095817,
+    "upload_time": "2026-08-17T19:48:31",
+    "upload_time_iso_8601": "2026-08-17T19:48:31.788018Z",
+    "url": "https://files.pythonhosted.org/packages/5e/82/d60a7a5d7bff7b4641d556ea68ea5914ea6edc3774a12eb1c0d444701382/tiktoken-0.14.0-cp310-cp310-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "18e2d39ae33d3dc30a0c229ff0cb683df961ebb5e7b8691feb2d08b3ee6ac327",
+     "md5": "c475af05a94e0f7a4141de3b185a95c9",
+     "sha256": "94f77b60a8ab23580db19ae822744c9716c1720020d2179ca5605112d12326f1"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "c475af05a94e0f7a4141de3b185a95c9",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1043064,
+    "upload_time": "2026-08-17T19:48:33",
+    "upload_time_iso_8601": "2026-08-17T19:48:33.138572Z",
+    "url": "https://files.pythonhosted.org/packages/18/e2/d39ae33d3dc30a0c229ff0cb683df961ebb5e7b8691feb2d08b3ee6ac327/tiktoken-0.14.0-cp310-cp310-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "3de98e18cbee0c3ae8321c7e9696bef6090a24eed99a4a75a4c4a7f5115e5a2f",
+     "md5": "87bc350757822116cf16a2d81808c0ca",
+     "sha256": "f3d6cf93fbe2e7117eb7bedca684216fbe328a41f0843ce34245451d8eb2df1c"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "87bc350757822116cf16a2d81808c0ca",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1190381,
+    "upload_time": "2026-08-17T19:48:34",
+    "upload_time_iso_8601": "2026-08-17T19:48:34.386030Z",
+    "url": "https://files.pythonhosted.org/packages/3d/e9/8e18cbee0c3ae8321c7e9696bef6090a24eed99a4a75a4c4a7f5115e5a2f/tiktoken-0.14.0-cp310-cp310-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "afc8051e7b72a816ff50eb34a1c7c5b185cd2429ffdf59a497baea35b2b6b2dd",
+     "md5": "c9f76c9e3caddc50f902b34d8d50801d",
+     "sha256": "18a1b651c4b032004bf7b4f1713391a54b2a341a52c6e8a2b59acae9d16e13c7"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "c9f76c9e3caddc50f902b34d8d50801d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1206869,
+    "upload_time": "2026-08-17T19:48:35",
+    "upload_time_iso_8601": "2026-08-17T19:48:35.581291Z",
+    "url": "https://files.pythonhosted.org/packages/af/c8/051e7b72a816ff50eb34a1c7c5b185cd2429ffdf59a497baea35b2b6b2dd/tiktoken-0.14.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "c3b37795db206adb6a57d6137fe48ef2cca6b9707e90b86ee8244671592ddc33",
+     "md5": "cc221b19cb4c06b12ec6f9dc02ba6c59",
+     "sha256": "4d8d91d68353bd167fdf26467e5ff9e56aaa5f87d6410c0238608629e4dc0d33"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "cc221b19cb4c06b12ec6f9dc02ba6c59",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1255197,
+    "upload_time": "2026-08-17T19:48:36",
+    "upload_time_iso_8601": "2026-08-17T19:48:36.832230Z",
+    "url": "https://files.pythonhosted.org/packages/c3/b3/7795db206adb6a57d6137fe48ef2cca6b9707e90b86ee8244671592ddc33/tiktoken-0.14.0-cp310-cp310-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "c8395234783af6b81af645ccdf9438f2f02af472f14e91d876ca2079af641841",
+     "md5": "a8f402343cd8eb550f920346615275d5",
+     "sha256": "10f31e63e40313f2e518d87f7086cfa44e45f64cc14d8ae14103b41220c30a14"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "a8f402343cd8eb550f920346615275d5",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 1319329,
+    "upload_time": "2026-08-17T19:48:37",
+    "upload_time_iso_8601": "2026-08-17T19:48:37.944025Z",
+    "url": "https://files.pythonhosted.org/packages/c8/39/5234783af6b81af645ccdf9438f2f02af472f14e91d876ca2079af641841/tiktoken-0.14.0-cp310-cp310-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "88cff2d955c8c5c6c67cc86ba6fb132c47c710465ebe6a6dcec1c3b6e250660e",
+     "md5": "73903f98e88d90ed5938f6b987e89ca5",
+     "sha256": "c6cb9896a82b9ee44e15ba0b5c8044072f2e4d48acaa704c8d3feeef5ad9487c"
+    },
+    "filename": "tiktoken-0.14.0-cp310-cp310-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "73903f98e88d90ed5938f6b987e89ca5",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.9",
+    "size": 944146,
+    "upload_time": "2026-08-17T19:48:39",
+    "upload_time_iso_8601": "2026-08-17T19:48:39.011314Z",
+    "url": "https://files.pythonhosted.org/packages/88/cf/f2d955c8c5c6c67cc86ba6fb132c47c710465ebe6a6dcec1c3b6e250660e/tiktoken-0.14.0-cp310-cp310-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "8fc59d848b7f408241171e1f843deb8bfa626086452bc9c78beee500829583e3",
+     "md5": "a72e17117d1c71956b0af00fc40b100d",
+     "sha256": "c2edf09b381fafbc014ae8e018ed25087abb9a3dafa8465a0ea63c6558c47a79"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "a72e17117d1c71956b0af00fc40b100d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1094971,
+    "upload_time": "2026-08-17T19:48:40",
+    "upload_time_iso_8601": "2026-08-17T19:48:40.347494Z",
+    "url": "https://files.pythonhosted.org/packages/8f/c5/9d848b7f408241171e1f843deb8bfa626086452bc9c78beee500829583e3/tiktoken-0.14.0-cp311-cp311-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "2da9d94302340304328961d6f0c35ca4e60617fbb57a5cf667e2ed1692cb9e57",
+     "md5": "e02ce28c076e53f2e586078218cd29d3",
+     "sha256": "cd8ca1305c1c902fe42c486165f2e4808d9997625c98ffb05b9e0366d99d3948"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "e02ce28c076e53f2e586078218cd29d3",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1042916,
+    "upload_time": "2026-08-17T19:48:41",
+    "upload_time_iso_8601": "2026-08-17T19:48:41.541942Z",
+    "url": "https://files.pythonhosted.org/packages/2d/a9/d94302340304328961d6f0c35ca4e60617fbb57a5cf667e2ed1692cb9e57/tiktoken-0.14.0-cp311-cp311-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "c8b631da98ee871383509cae2ba96a9ddef1965e3c4f8cb6dc7bcda3379398db",
+     "md5": "1218cad7e32cd788e7d153ed3dc071b4",
+     "sha256": "1f83081065ee5833d35b49e9180f3d8d15622a603dd1c435da0da6cc12b3662f"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "1218cad7e32cd788e7d153ed3dc071b4",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1188650,
+    "upload_time": "2026-08-17T19:48:42",
+    "upload_time_iso_8601": "2026-08-17T19:48:42.729973Z",
+    "url": "https://files.pythonhosted.org/packages/c8/b6/31da98ee871383509cae2ba96a9ddef1965e3c4f8cb6dc7bcda3379398db/tiktoken-0.14.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "24658c5dddd7cb67f6571d154a58d7c6e2f07da54bf84c49b6a1839965b7c35e",
+     "md5": "5150a0df8dc39307ca85ee0ca712ce72",
+     "sha256": "f5e7665f6624e052e5e7f6a36919ab69279decdc976d7b16b4fa15e1897d0513"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "5150a0df8dc39307ca85ee0ca712ce72",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1206378,
+    "upload_time": "2026-08-17T19:48:44",
+    "upload_time_iso_8601": "2026-08-17T19:48:44.013054Z",
+    "url": "https://files.pythonhosted.org/packages/24/65/8c5dddd7cb67f6571d154a58d7c6e2f07da54bf84c49b6a1839965b7c35e/tiktoken-0.14.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "d104522ec59d30dd9a2f3ab837011cd4fc5d1178dc4a2fa07c9fa4b90af6ba9d",
+     "md5": "afcb7bc4efb491f07a8661bb8af0e15f",
+     "sha256": "144a3fc369f92b7d548995217c5d6e84038d3572157a0f6f34080d65291d0f78"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "afcb7bc4efb491f07a8661bb8af0e15f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1253694,
+    "upload_time": "2026-08-17T19:48:45",
+    "upload_time_iso_8601": "2026-08-17T19:48:45.597808Z",
+    "url": "https://files.pythonhosted.org/packages/d1/04/522ec59d30dd9a2f3ab837011cd4fc5d1178dc4a2fa07c9fa4b90af6ba9d/tiktoken-0.14.0-cp311-cp311-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "69849019e272bad188a1c61ecf44f25a9ba2368744644e3ac1f3d6516f3c9e80",
+     "md5": "e11a6542b5decbd72ae6e39431be379e",
+     "sha256": "151d37a150c8f3dfc5f4345597b10e101876bd1bd13494e0185af6b508758d2e"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "e11a6542b5decbd72ae6e39431be379e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 1317873,
+    "upload_time": "2026-08-17T19:48:46",
+    "upload_time_iso_8601": "2026-08-17T19:48:46.792874Z",
+    "url": "https://files.pythonhosted.org/packages/69/84/9019e272bad188a1c61ecf44f25a9ba2368744644e3ac1f3d6516f3c9e80/tiktoken-0.14.0-cp311-cp311-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "247ffff1217240343c0c11b5938b98aeae0e3a266cacfac25f86f91cdcd748f0",
+     "md5": "5b7f374cbebfc98a83b3644e3080afa9",
+     "sha256": "c77d4a3e1deb2707819df92046b89aad1ac81d27e07616b797cbff3f62c037da"
+    },
+    "filename": "tiktoken-0.14.0-cp311-cp311-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "5b7f374cbebfc98a83b3644e3080afa9",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 944395,
+    "upload_time": "2026-08-17T19:48:48",
+    "upload_time_iso_8601": "2026-08-17T19:48:48.028631Z",
+    "url": "https://files.pythonhosted.org/packages/24/7f/fff1217240343c0c11b5938b98aeae0e3a266cacfac25f86f91cdcd748f0/tiktoken-0.14.0-cp311-cp311-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "8cdae273746b9d24a63c776bc60fba914351573ad9c575b52601eb5e60632564",
+     "md5": "b218148b857bd0566d17ab0486f1a68f",
+     "sha256": "8e947aefe98ef74cce94923f90e48c98fe34eb1ec0a6bfdfadfc5a96359bfc36"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-macosx_10_13_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "b218148b857bd0566d17ab0486f1a68f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1094408,
+    "upload_time": "2026-08-17T19:48:49",
+    "upload_time_iso_8601": "2026-08-17T19:48:49.269552Z",
+    "url": "https://files.pythonhosted.org/packages/8c/da/e273746b9d24a63c776bc60fba914351573ad9c575b52601eb5e60632564/tiktoken-0.14.0-cp312-cp312-macosx_10_13_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "699ffe6b1aca23331aa5271df5a4bd07bf68a7059254d47faee1b8272592a777",
+     "md5": "c8cb725fdede8fe9c1f7d766bf91e401",
+     "sha256": "d6cebe67765569df3dafac8474e4eccf5c19d24140492567a5e58a11445732a4"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "c8cb725fdede8fe9c1f7d766bf91e401",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1038499,
+    "upload_time": "2026-08-17T19:48:50",
+    "upload_time_iso_8601": "2026-08-17T19:48:50.666347Z",
+    "url": "https://files.pythonhosted.org/packages/69/9f/fe6b1aca23331aa5271df5a4bd07bf68a7059254d47faee1b8272592a777/tiktoken-0.14.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "0b35e9f47647c9e163bd1de30fe1a491669b7248cfc67b7404c35c009a701e1a",
+     "md5": "222118e83bbd8b036baf4eaa6c144747",
+     "sha256": "7db45b98e94adf4173a5cd7422b150999a7ee11ff847783a14f6e1b80cc38cb6"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "222118e83bbd8b036baf4eaa6c144747",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1186355,
+    "upload_time": "2026-08-17T19:48:51",
+    "upload_time_iso_8601": "2026-08-17T19:48:51.930214Z",
+    "url": "https://files.pythonhosted.org/packages/0b/35/e9f47647c9e163bd1de30fe1a491669b7248cfc67b7404c35c009a701e1a/tiktoken-0.14.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "51119976ad86980a00cdef05e730a0127a2578a1bc6d11644d8d47246de2eb26",
+     "md5": "65642ee8a9652402288cbcbaf8fa5c4e",
+     "sha256": "7896eea257fe497a2b7134474d909156c6744ce8da35bce88011a960e008aa0d"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "65642ee8a9652402288cbcbaf8fa5c4e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1204197,
+    "upload_time": "2026-08-17T19:48:53",
+    "upload_time_iso_8601": "2026-08-17T19:48:53.180522Z",
+    "url": "https://files.pythonhosted.org/packages/51/11/9976ad86980a00cdef05e730a0127a2578a1bc6d11644d8d47246de2eb26/tiktoken-0.14.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "d49c7035b0bcfaa68d1ee4803fc5be5214ad865669b05bd20e7105ae8a18afc6",
+     "md5": "6acd7039b094369ff788106fab96a7b2",
+     "sha256": "b950248272f1b303dc32986396e2dccfa10cf6d1e83ec8f0bba1776660305482"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "6acd7039b094369ff788106fab96a7b2",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1250635,
+    "upload_time": "2026-08-17T19:48:54",
+    "upload_time_iso_8601": "2026-08-17T19:48:54.392489Z",
+    "url": "https://files.pythonhosted.org/packages/d4/9c/7035b0bcfaa68d1ee4803fc5be5214ad865669b05bd20e7105ae8a18afc6/tiktoken-0.14.0-cp312-cp312-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "bc1d69cabf18bed7f4366da076735816abce0d4db3fae491ae338a6612128777",
+     "md5": "542555f49e72a8af4b3920dcec1f907a",
+     "sha256": "3de75343041a1c57333b1e707ac8a9769738241d7d6a55d39e12cf84548337c6"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "542555f49e72a8af4b3920dcec1f907a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 1316085,
+    "upload_time": "2026-08-17T19:48:55",
+    "upload_time_iso_8601": "2026-08-17T19:48:55.525760Z",
+    "url": "https://files.pythonhosted.org/packages/bc/1d/69cabf18bed7f4366da076735816abce0d4db3fae491ae338a6612128777/tiktoken-0.14.0-cp312-cp312-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "bdbda2e884fb1402cba5be08836590320012b2d8ada0e2eef9911a64df4bcd2d",
+     "md5": "1a45e912f2109f0d137d985737bd3238",
+     "sha256": "087538c080e5ff421abd3a0785ed63c5111d06af98e6cd0d374dbe5969147ca3"
+    },
+    "filename": "tiktoken-0.14.0-cp312-cp312-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "1a45e912f2109f0d137d985737bd3238",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.9",
+    "size": 941208,
+    "upload_time": "2026-08-17T19:48:56",
+    "upload_time_iso_8601": "2026-08-17T19:48:56.938851Z",
+    "url": "https://files.pythonhosted.org/packages/bd/bd/a2e884fb1402cba5be08836590320012b2d8ada0e2eef9911a64df4bcd2d/tiktoken-0.14.0-cp312-cp312-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "5053ee1453623bf65f019328721ccb6587846d2c5b7b82f34e73ca09101f072e",
+     "md5": "faffbece52de159ec60e25b860f11655",
+     "sha256": "e9c5fe393aab56469f04e432ff851216d3def3436cf5f07e442a240164bf500f"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-macosx_10_13_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "faffbece52de159ec60e25b860f11655",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1094198,
+    "upload_time": "2026-08-17T19:48:57",
+    "upload_time_iso_8601": "2026-08-17T19:48:57.955072Z",
+    "url": "https://files.pythonhosted.org/packages/50/53/ee1453623bf65f019328721ccb6587846d2c5b7b82f34e73ca09101f072e/tiktoken-0.14.0-cp313-cp313-macosx_10_13_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "ad5f6448cfe278c3664ba9ec5b5ac08344341f7dc3d42888476e215a14eda2be",
+     "md5": "7f1a30183622b74b087250ea96895894",
+     "sha256": "cbe2cc3bba939bcdaf103e03df9d5039d33887080b315624be28ec69059e5f94"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "7f1a30183622b74b087250ea96895894",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1038820,
+    "upload_time": "2026-08-17T19:48:59",
+    "upload_time_iso_8601": "2026-08-17T19:48:59.015768Z",
+    "url": "https://files.pythonhosted.org/packages/ad/5f/6448cfe278c3664ba9ec5b5ac08344341f7dc3d42888476e215a14eda2be/tiktoken-0.14.0-cp313-cp313-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "693bd67eac1bcce9dee3abe23aff5e3ded3116bbebaf67b80a0811c06d3806fc",
+     "md5": "5c66a6532f45640937f792fdc52225aa",
+     "sha256": "2157f52e4b4d7ac5ecc7457b3716834706e7ef9a46f5144029bfeb7cf71f4e06"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "5c66a6532f45640937f792fdc52225aa",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1186175,
+    "upload_time": "2026-08-17T19:49:00",
+    "upload_time_iso_8601": "2026-08-17T19:49:00.068729Z",
+    "url": "https://files.pythonhosted.org/packages/69/3b/d67eac1bcce9dee3abe23aff5e3ded3116bbebaf67b80a0811c06d3806fc/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "3762cae690d9783146b0f81f564ada0f8f611de68178c0c9c7e1e969f0516b48",
+     "md5": "d55a649f1c76d191dcd847a876d5e8d2",
+     "sha256": "26e60f6a956ee171ab728b37b8439905d7ea1db435c30f9822f291e9861c861d"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "d55a649f1c76d191dcd847a876d5e8d2",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1203884,
+    "upload_time": "2026-08-17T19:49:01",
+    "upload_time_iso_8601": "2026-08-17T19:49:01.163174Z",
+    "url": "https://files.pythonhosted.org/packages/37/62/cae690d9783146b0f81f564ada0f8f611de68178c0c9c7e1e969f0516b48/tiktoken-0.14.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "b91e633e30237b94e383cf814145499079f3bb9cdd4aeafc1bc42e01b0f810a6",
+     "md5": "df7fd0da2b48fc8316f84437c648c754",
+     "sha256": "380873f330b741c4435574f37edb20813d04603ace2d53e0a63560e1fec83010"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "df7fd0da2b48fc8316f84437c648c754",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1250980,
+    "upload_time": "2026-08-17T19:49:02",
+    "upload_time_iso_8601": "2026-08-17T19:49:02.274511Z",
+    "url": "https://files.pythonhosted.org/packages/b9/1e/633e30237b94e383cf814145499079f3bb9cdd4aeafc1bc42e01b0f810a6/tiktoken-0.14.0-cp313-cp313-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "cb564c12f07b812f84206f38d723eb1ebfdd34bad9309b5dbc0bee6bbcff4cbf",
+     "md5": "7581f26bd0f335a37e90bbbe5229756c",
+     "sha256": "3fd7c14b1cb45b486c39fc9b3443bb341f3e2fc7e6f31247f3435a5836651632"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "7581f26bd0f335a37e90bbbe5229756c",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 1315434,
+    "upload_time": "2026-08-17T19:49:03",
+    "upload_time_iso_8601": "2026-08-17T19:49:03.434764Z",
+    "url": "https://files.pythonhosted.org/packages/cb/56/4c12f07b812f84206f38d723eb1ebfdd34bad9309b5dbc0bee6bbcff4cbf/tiktoken-0.14.0-cp313-cp313-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "c9e0c65603f0c44811def666d3fbf611bf2af3b5e1ef613e06c19411419830b3",
+     "md5": "91166e694c889b5712f1cbf8cdeeb5ba",
+     "sha256": "90a762670c7f968184723769a06ed51f5cf5ce5dcd1e30164f25c72d85c2d1f1"
+    },
+    "filename": "tiktoken-0.14.0-cp313-cp313-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "91166e694c889b5712f1cbf8cdeeb5ba",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.9",
+    "size": 940883,
+    "upload_time": "2026-08-17T19:49:04",
+    "upload_time_iso_8601": "2026-08-17T19:49:04.583070Z",
+    "url": "https://files.pythonhosted.org/packages/c9/e0/c65603f0c44811def666d3fbf611bf2af3b5e1ef613e06c19411419830b3/tiktoken-0.14.0-cp313-cp313-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "59b01cf129f4af8fc513931f931023def596b7c4bfc77026513cd9d851da9e88",
+     "md5": "24f450ef92c9eafb89e7898304cca5f8",
+     "sha256": "e067f4cbcc5d036e8aff7fe7a6b530a8f4de2e4616ad9005a24a1879e24e6450"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "24f450ef92c9eafb89e7898304cca5f8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1096273,
+    "upload_time": "2026-08-17T19:49:05",
+    "upload_time_iso_8601": "2026-08-17T19:49:05.807706Z",
+    "url": "https://files.pythonhosted.org/packages/59/b0/1cf129f4af8fc513931f931023def596b7c4bfc77026513cd9d851da9e88/tiktoken-0.14.0-cp314-cp314-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "62852ae74575e321148484147e10b53c3b1717c59ebaa9edb4fe18b1f5c055f8",
+     "md5": "6f26b9d9deae7d7709c49347943d89e8",
+     "sha256": "f2af4a336ea56d6c14f27741a0e1d8294a35dd0b038bcf990d232ebb54eb994b"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "6f26b9d9deae7d7709c49347943d89e8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1040269,
+    "upload_time": "2026-08-17T19:49:06",
+    "upload_time_iso_8601": "2026-08-17T19:49:06.943977Z",
+    "url": "https://files.pythonhosted.org/packages/62/85/2ae74575e321148484147e10b53c3b1717c59ebaa9edb4fe18b1f5c055f8/tiktoken-0.14.0-cp314-cp314-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "892992a1120a12e4bcf2d5464350d1a91b68a433d63ce656bb7f806c27aec09c",
+     "md5": "fdb717dc507fcac2444719cdffee4803",
+     "sha256": "f702e0aeeb6506e57687e881c59e844ebe8f0a6a097ddafe20e3ab25f387be4e"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "fdb717dc507fcac2444719cdffee4803",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1186101,
+    "upload_time": "2026-08-17T19:49:08",
+    "upload_time_iso_8601": "2026-08-17T19:49:08.102912Z",
+    "url": "https://files.pythonhosted.org/packages/89/29/92a1120a12e4bcf2d5464350d1a91b68a433d63ce656bb7f806c27aec09c/tiktoken-0.14.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "5b7d144af98dc5ad68108451a82e2f5a17f80e2663f5115058b8dfd215c1ad02",
+     "md5": "6b8978f3fbfd04979511cc35c63c53ef",
+     "sha256": "e3442bbb2f0c588cec876061e37ae67b455b9df9978b003c8fe30e45f2ef5b42"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "6b8978f3fbfd04979511cc35c63c53ef",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1204457,
+    "upload_time": "2026-08-17T19:49:09",
+    "upload_time_iso_8601": "2026-08-17T19:49:09.280632Z",
+    "url": "https://files.pythonhosted.org/packages/5b/7d/144af98dc5ad68108451a82e2f5a17f80e2663f5115058b8dfd215c1ad02/tiktoken-0.14.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "e61fbe7cb06ab2108f612f3e92e7b76cf391e192db0db37a984616f0cc32aafc",
+     "md5": "0812c23fef72366869168e22ff2725a8",
+     "sha256": "979c1524f753b662b0f3cd261b135afe6659cce33caaa7a5ea00dd1756b3055c"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "0812c23fef72366869168e22ff2725a8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1251716,
+    "upload_time": "2026-08-17T19:49:10",
+    "upload_time_iso_8601": "2026-08-17T19:49:10.509790Z",
+    "url": "https://files.pythonhosted.org/packages/e6/1f/be7cb06ab2108f612f3e92e7b76cf391e192db0db37a984616f0cc32aafc/tiktoken-0.14.0-cp314-cp314-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "ab6b81f158d0f90adb826cd704069c2129a046cb784a2a09861009519fc41cf4",
+     "md5": "91072459ca764d6271278a98c6655645",
+     "sha256": "2cc19ac87b41c9493c9778ff5847f0c8bbcf5bd0ec6b87ce06c1c802adc8a771"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "91072459ca764d6271278a98c6655645",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1315432,
+    "upload_time": "2026-08-17T19:49:11",
+    "upload_time_iso_8601": "2026-08-17T19:49:11.844480Z",
+    "url": "https://files.pythonhosted.org/packages/ab/6b/81f158d0f90adb826cd704069c2129a046cb784a2a09861009519fc41cf4/tiktoken-0.14.0-cp314-cp314-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "68c97756717408d3d0dfea3f046c9466144b28afde39ff69d5808f2475dcd7f5",
+     "md5": "6aad546736024f479cab9fb963faf46d",
+     "sha256": "6eb94895c45f26bb8f5546e5fd8a069efcf6e3f108ea9d5cbe3bf6f7f3983438"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "6aad546736024f479cab9fb963faf46d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1096261,
+    "upload_time": "2026-08-17T19:49:14",
+    "upload_time_iso_8601": "2026-08-17T19:49:14.351514Z",
+    "url": "https://files.pythonhosted.org/packages/68/c9/7756717408d3d0dfea3f046c9466144b28afde39ff69d5808f2475dcd7f5/tiktoken-0.14.0-cp314-cp314t-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "792946ad8061f57bd9f8b2ea0aa82bf574e0f2aa040b0857a1582adba9957899",
+     "md5": "a8de2a3f2275f9b02b2023e695815540",
+     "sha256": "86951a971c53979ec857bd8c4a32dc227ab0fd33f6c12a3bd62d3fbf5f0bfcaa"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "a8de2a3f2275f9b02b2023e695815540",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1040183,
+    "upload_time": "2026-08-17T19:49:15",
+    "upload_time_iso_8601": "2026-08-17T19:49:15.707365Z",
+    "url": "https://files.pythonhosted.org/packages/79/29/46ad8061f57bd9f8b2ea0aa82bf574e0f2aa040b0857a1582adba9957899/tiktoken-0.14.0-cp314-cp314t-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "5a7c3184d17b868456f17b60b1a75f5ec0405618a43aa753336df341d8f11781",
+     "md5": "5d0fdc86ef29e5588f45c9a8220fe822",
+     "sha256": "e2eca764c53490f8930dbce329e0769f11108d87d908282a80c5c130e26e7037"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "5d0fdc86ef29e5588f45c9a8220fe822",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1186719,
+    "upload_time": "2026-08-17T19:49:16",
+    "upload_time_iso_8601": "2026-08-17T19:49:16.840917Z",
+    "url": "https://files.pythonhosted.org/packages/5a/7c/3184d17b868456f17b60b1a75f5ec0405618a43aa753336df341d8f11781/tiktoken-0.14.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "0be846de4400d5bf859f640feee85bd7e32235f68ddf25db53c63be78e581e3a",
+     "md5": "261ab513a7a56fc0b364adb843ff07cc",
+     "sha256": "26cc4b4840fa0e9f4b72ed489883e12f57e00d1021ca794720e3c29a12f0edef"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "261ab513a7a56fc0b364adb843ff07cc",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1204660,
+    "upload_time": "2026-08-17T19:49:17",
+    "upload_time_iso_8601": "2026-08-17T19:49:17.987651Z",
+    "url": "https://files.pythonhosted.org/packages/0b/e8/46de4400d5bf859f640feee85bd7e32235f68ddf25db53c63be78e581e3a/tiktoken-0.14.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "29ceaf8964c38bc8226dd8950305b7a255fa33345d5572f78af7275a313d28e0",
+     "md5": "3a1050e56815f727492b64e7a9cc5e15",
+     "sha256": "2fc834fbe3f6a0736905c36ab709537e6840dbd63b982dc9e0216ae7d305ba1a"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "3a1050e56815f727492b64e7a9cc5e15",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1250932,
+    "upload_time": "2026-08-17T19:49:19",
+    "upload_time_iso_8601": "2026-08-17T19:49:19.280899Z",
+    "url": "https://files.pythonhosted.org/packages/29/ce/af8964c38bc8226dd8950305b7a255fa33345d5572f78af7275a313d28e0/tiktoken-0.14.0-cp314-cp314t-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "1d4b323631116fc986d9cc5bbeb2b8223c7c85e61a8bb94ea5ab4951023b149b",
+     "md5": "c3d23b3cbfc31813ee676e271c85ed0b",
+     "sha256": "ca4db6ff5c5bf600f9b7761a0070ed44dfe5797a76bd432fb978bc480ef40c58"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "c3d23b3cbfc31813ee676e271c85ed0b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 1315190,
+    "upload_time": "2026-08-17T19:49:20",
+    "upload_time_iso_8601": "2026-08-17T19:49:20.467985Z",
+    "url": "https://files.pythonhosted.org/packages/1d/4b/323631116fc986d9cc5bbeb2b8223c7c85e61a8bb94ea5ab4951023b149b/tiktoken-0.14.0-cp314-cp314t-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "188bba48a73729c9270989b36f37ab2ed5525e52690d715097c9fa791aaa5d05",
+     "md5": "78bdb33616376e0ffe27aa891c99ce24",
+     "sha256": "7aab286a020660a039097912a088236b985d18a3090d73f136c4413d29d37ca0"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "78bdb33616376e0ffe27aa891c99ce24",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 987717,
+    "upload_time": "2026-08-17T19:49:21",
+    "upload_time_iso_8601": "2026-08-17T19:49:21.704641Z",
+    "url": "https://files.pythonhosted.org/packages/18/8b/ba48a73729c9270989b36f37ab2ed5525e52690d715097c9fa791aaa5d05/tiktoken-0.14.0-cp314-cp314t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "fcecf5fa35ec13f07279fdcaf3cc9c04bbb154ea591d23978651f2b672593e8a",
+     "md5": "75fc7966fef5f77e98d016ed0871e7dd",
+     "sha256": "eceeff0c62419bc78d4b6e70a4762a4d25df3ae8f2d5946e3853ce93e7a57098"
+    },
+    "filename": "tiktoken-0.14.0-cp314-cp314-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "75fc7966fef5f77e98d016ed0871e7dd",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.9",
+    "size": 988046,
+    "upload_time": "2026-08-17T19:49:13",
+    "upload_time_iso_8601": "2026-08-17T19:49:13.282969Z",
+    "url": "https://files.pythonhosted.org/packages/fc/ec/f5fa35ec13f07279fdcaf3cc9c04bbb154ea591d23978651f2b672593e8a/tiktoken-0.14.0-cp314-cp314-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "1d10b73b7e319179e0f60b32475f783b044f9cece872c53b6662664e9084b0d0",
+     "md5": "82e9b9df6a1939fad90a2b7a6930b0c8",
+     "sha256": "14b47e3674f2624803a8acc8fb367b7e24fc53055f9df3296482fe9a3a34a232"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "82e9b9df6a1939fad90a2b7a6930b0c8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1096280,
+    "upload_time": "2026-08-17T19:49:22",
+    "upload_time_iso_8601": "2026-08-17T19:49:22.779857Z",
+    "url": "https://files.pythonhosted.org/packages/1d/10/b73b7e319179e0f60b32475f783b044f9cece872c53b6662664e9084b0d0/tiktoken-0.14.0-cp315-cp315-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "c26b09999a9bf1d559670d1680e8f8e419ac0e2c5f6aac82e9bfdf70f260b30a",
+     "md5": "7a0ca5be8880eaa1dd844c4d3eba126f",
+     "sha256": "19d643d701fdaa70e5b9c7f8f96abcaffe77ca5e482a3a1a7dde46feb4284695"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "7a0ca5be8880eaa1dd844c4d3eba126f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1040433,
+    "upload_time": "2026-08-17T19:49:23",
+    "upload_time_iso_8601": "2026-08-17T19:49:23.998933Z",
+    "url": "https://files.pythonhosted.org/packages/c2/6b/09999a9bf1d559670d1680e8f8e419ac0e2c5f6aac82e9bfdf70f260b30a/tiktoken-0.14.0-cp315-cp315-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "cd7b8537be0836f3df99b2a636b44399bfa43cd757f2b8b4097dacb794cf24a7",
+     "md5": "8fd2ab85add384d8eac3e6a3a455a9e6",
+     "sha256": "e4ddf863b59347deaa92302dcd90e5eb003cdc9be06ec2b692c38d1bdd9efd49"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "8fd2ab85add384d8eac3e6a3a455a9e6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1186989,
+    "upload_time": "2026-08-17T19:49:25",
+    "upload_time_iso_8601": "2026-08-17T19:49:25.021267Z",
+    "url": "https://files.pythonhosted.org/packages/cd/7b/8537be0836f3df99b2a636b44399bfa43cd757f2b8b4097dacb794cf24a7/tiktoken-0.14.0-cp315-cp315-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "7c9df9c56d7a943a4468abf9ef37661bb9b8e0cd3aa8aa87368c7146cc3f3222",
+     "md5": "5dee00b573811c43e83301604615e4b8",
+     "sha256": "60c47ca69ddda0dea8256fffd12e1b86f4b59734a20e4a70c61f63cc5f021df4"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "5dee00b573811c43e83301604615e4b8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1204615,
+    "upload_time": "2026-08-17T19:49:26",
+    "upload_time_iso_8601": "2026-08-17T19:49:26.370817Z",
+    "url": "https://files.pythonhosted.org/packages/7c/9d/f9c56d7a943a4468abf9ef37661bb9b8e0cd3aa8aa87368c7146cc3f3222/tiktoken-0.14.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "4bd298a38579db25c4a8a84e31dd95d9072ec5f21f7e70de591da0412e29b25b",
+     "md5": "ada11bf50e2a36db9165a1b14b9e53fb",
+     "sha256": "728303a072163130c5b477b1f20d6211895569c1d5302c24ffc93a3009160871"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "ada11bf50e2a36db9165a1b14b9e53fb",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1251828,
+    "upload_time": "2026-08-17T19:49:27",
+    "upload_time_iso_8601": "2026-08-17T19:49:27.423366Z",
+    "url": "https://files.pythonhosted.org/packages/4b/d2/98a38579db25c4a8a84e31dd95d9072ec5f21f7e70de591da0412e29b25b/tiktoken-0.14.0-cp315-cp315-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "0c83467be424746c039c5493c0f4102feab16b9b48eb6f5c089b2a2438e3cde2",
+     "md5": "4fa9e73cadc38416b453a71e7348e742",
+     "sha256": "3c5349c9f916283bba32bec8af69b763e4faa304dc004d0eaaea66a3cf004c1f"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "4fa9e73cadc38416b453a71e7348e742",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1316260,
+    "upload_time": "2026-08-17T19:49:29",
+    "upload_time_iso_8601": "2026-08-17T19:49:29.101861Z",
+    "url": "https://files.pythonhosted.org/packages/0c/83/467be424746c039c5493c0f4102feab16b9b48eb6f5c089b2a2438e3cde2/tiktoken-0.14.0-cp315-cp315-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "2a005162e90c851a28da18ed382d34898b79a8022548e5619a64e14c03ce7c3d",
+     "md5": "2c38e0049e07f8942381baa286c4190e",
+     "sha256": "11d8211b290855d2721334ff17dd9b3a17bfb26872be01f25d73612ef7ece890"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-macosx_10_15_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "2c38e0049e07f8942381baa286c4190e",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1096186,
+    "upload_time": "2026-08-17T19:49:31",
+    "upload_time_iso_8601": "2026-08-17T19:49:31.656546Z",
+    "url": "https://files.pythonhosted.org/packages/2a/00/5162e90c851a28da18ed382d34898b79a8022548e5619a64e14c03ce7c3d/tiktoken-0.14.0-cp315-cp315t-macosx_10_15_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "6597a5a7bfccf25b1bb65e82bae8edff11ac3c9c041c374b7b4a823d60c38133",
+     "md5": "b13f7eb78021287a5ed24af5a76ff5ae",
+     "sha256": "d0781223705199b289faa59601bb9c2441712d4c600dd13c43d8fd6a33d22cd5"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "b13f7eb78021287a5ed24af5a76ff5ae",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1039947,
+    "upload_time": "2026-08-17T19:49:32",
+    "upload_time_iso_8601": "2026-08-17T19:49:32.848298Z",
+    "url": "https://files.pythonhosted.org/packages/65/97/a5a7bfccf25b1bb65e82bae8edff11ac3c9c041c374b7b4a823d60c38133/tiktoken-0.14.0-cp315-cp315t-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "fbbaef427fc638f1439181c5e12dd26b70e881861f89c007aa7e5b36300f8342",
+     "md5": "46d47916c88d46a8f97d47f070194708",
+     "sha256": "2ea70afba6b9eddbf22c165142e5f0a2ad7aa36a452873c48b57bb2aeb8492ae"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "46d47916c88d46a8f97d47f070194708",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1186997,
+    "upload_time": "2026-08-17T19:49:34",
+    "upload_time_iso_8601": "2026-08-17T19:49:34.121435Z",
+    "url": "https://files.pythonhosted.org/packages/fb/ba/ef427fc638f1439181c5e12dd26b70e881861f89c007aa7e5b36300f8342/tiktoken-0.14.0-cp315-cp315t-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "3e882f3f85a968cdc514152129af0a060ebcccb067005a2f29b0d5ef3c838514",
+     "md5": "049b5b56d882345a5c4d3195306c335a",
+     "sha256": "78571efc311c30b73f31eb949a921d6dac39a5d9dc42d1cfa8f8db157b3447b1"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "049b5b56d882345a5c4d3195306c335a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1205211,
+    "upload_time": "2026-08-17T19:49:35",
+    "upload_time_iso_8601": "2026-08-17T19:49:35.284834Z",
+    "url": "https://files.pythonhosted.org/packages/3e/88/2f3f85a968cdc514152129af0a060ebcccb067005a2f29b0d5ef3c838514/tiktoken-0.14.0-cp315-cp315t-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "4ef680760e98a08e6649d2d68afb6035af713121dfb615acce8c4f73810ec438",
+     "md5": "a55577c4dcf64176daa65d47688292bd",
+     "sha256": "86f66c85e796f5d05d5c4a60ec1d40cbfebc47a32464053528c797163fa9ab89"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "a55577c4dcf64176daa65d47688292bd",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1251479,
+    "upload_time": "2026-08-17T19:49:36",
+    "upload_time_iso_8601": "2026-08-17T19:49:36.419765Z",
+    "url": "https://files.pythonhosted.org/packages/4e/f6/80760e98a08e6649d2d68afb6035af713121dfb615acce8c4f73810ec438/tiktoken-0.14.0-cp315-cp315t-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "c58450966fb6918a0fb9b32721277e5342bf729a2d74350074d662fbedf9772e",
+     "md5": "2e2bb06a5b4fd655499c5a089129c547",
+     "sha256": "149d97453c4c98c04b081d64a85e635921269b532710d6faf81e9e82b790e7d3"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "2e2bb06a5b4fd655499c5a089129c547",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 1316673,
+    "upload_time": "2026-08-17T19:49:37",
+    "upload_time_iso_8601": "2026-08-17T19:49:37.756873Z",
+    "url": "https://files.pythonhosted.org/packages/c5/84/50966fb6918a0fb9b32721277e5342bf729a2d74350074d662fbedf9772e/tiktoken-0.14.0-cp315-cp315t-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "355e9b01afd037bfa22a0033963fa091e0f75b6fb15cd85bffb42ff86e697323",
+     "md5": "faa1d0cea2380c199486c621bf9d9499",
+     "sha256": "561e7580f84a79859af1ef6f676968e9030fcc3fe195700b15235bca64f009c9"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "faa1d0cea2380c199486c621bf9d9499",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 987929,
+    "upload_time": "2026-08-17T19:49:38",
+    "upload_time_iso_8601": "2026-08-17T19:49:38.947056Z",
+    "url": "https://files.pythonhosted.org/packages/35/5e/9b01afd037bfa22a0033963fa091e0f75b6fb15cd85bffb42ff86e697323/tiktoken-0.14.0-cp315-cp315t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "02eeddf46ca78e371f5890e96b6e7d089a85b3536432be219851eb0481786ca8",
+     "md5": "6ce25d789f63ce81ff9ceccee16f847b",
+     "sha256": "1b6e4adcfd285c44502aed51df98aaaca4f0fea028165dbf8a9e857b9f98d8ea"
+    },
+    "filename": "tiktoken-0.14.0-cp315-cp315-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "6ce25d789f63ce81ff9ceccee16f847b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.9",
+    "size": 988230,
+    "upload_time": "2026-08-17T19:49:30",
+    "upload_time_iso_8601": "2026-08-17T19:49:30.246144Z",
+    "url": "https://files.pythonhosted.org/packages/02/ee/ddf46ca78e371f5890e96b6e7d089a85b3536432be219851eb0481786ca8/tiktoken-0.14.0-cp315-cp315-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "a142e14724608c13f9bc3e14b86e64e8443c67f1c5914613828516b9a164b49f",
+     "md5": "1ce16334835e7887041d5ae9c36492a3",
+     "sha256": "2ec16eb585332c55d022d86354e209ddf27326b1ea3477585ab248e7776d3b1f"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "1ce16334835e7887041d5ae9c36492a3",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1099342,
+    "upload_time": "2026-08-17T19:49:40",
+    "upload_time_iso_8601": "2026-08-17T19:49:40.229751Z",
+    "url": "https://files.pythonhosted.org/packages/a1/42/e14724608c13f9bc3e14b86e64e8443c67f1c5914613828516b9a164b49f/tiktoken-0.14.0-cp39-cp39-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "ffb29a49f8a9923167adfb25429415a66b46b6c22a9ff357a3393c1e334408b4",
+     "md5": "77ca4d75d6b425501a96a2550799d9cc",
+     "sha256": "aa428a559d5fd02ae619aacaace86c7474a1f2702d2c01fc828908dd60f20f7a"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "77ca4d75d6b425501a96a2550799d9cc",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1045814,
+    "upload_time": "2026-08-17T19:49:41",
+    "upload_time_iso_8601": "2026-08-17T19:49:41.873835Z",
+    "url": "https://files.pythonhosted.org/packages/ff/b2/9a49f8a9923167adfb25429415a66b46b6c22a9ff357a3393c1e334408b4/tiktoken-0.14.0-cp39-cp39-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "78934087a33560aee72f1a10fbea462d95d83ceda00fcf1aeafd01eadda5760f",
+     "md5": "04cd881cd75ce91043166403aa7f481d",
+     "sha256": "7b7acbb7a4b8383707bce22ad3c162006478c27b56368acd3e1fcb1658a80425"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "04cd881cd75ce91043166403aa7f481d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1193627,
+    "upload_time": "2026-08-17T19:49:43",
+    "upload_time_iso_8601": "2026-08-17T19:49:43.168204Z",
+    "url": "https://files.pythonhosted.org/packages/78/93/4087a33560aee72f1a10fbea462d95d83ceda00fcf1aeafd01eadda5760f/tiktoken-0.14.0-cp39-cp39-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "172258703e89f1cd34cb680377a6ad7abc5a5862edf70cac423139dae7caeb69",
+     "md5": "e3a579a83f3bcb31f7c11b614a595c46",
+     "sha256": "c3093001ddce822b4587e6e94bf6de36a5f97b3f31de1c9fc8d4fda144c59ff4"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "e3a579a83f3bcb31f7c11b614a595c46",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1210657,
+    "upload_time": "2026-08-17T19:49:44",
+    "upload_time_iso_8601": "2026-08-17T19:49:44.462942Z",
+    "url": "https://files.pythonhosted.org/packages/17/22/58703e89f1cd34cb680377a6ad7abc5a5862edf70cac423139dae7caeb69/tiktoken-0.14.0-cp39-cp39-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "4180b5bfee8bb8030c82da273fba084fcbc2737f64eea8ac9bf70cba79102168",
+     "md5": "82fe22eea581fa53b9a5857cb0cf2c2c",
+     "sha256": "a140e83317fef02faeeb78d9a8efac623887f2feaf0055c55dcdb2b17f0226ad"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "82fe22eea581fa53b9a5857cb0cf2c2c",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1258828,
+    "upload_time": "2026-08-17T19:49:45",
+    "upload_time_iso_8601": "2026-08-17T19:49:45.744097Z",
+    "url": "https://files.pythonhosted.org/packages/41/80/b5bfee8bb8030c82da273fba084fcbc2737f64eea8ac9bf70cba79102168/tiktoken-0.14.0-cp39-cp39-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "30086725221223f7a19463e71c0e9f79fe7aba9125b36632c00bf50a23fa968a"
+    },
+    "digests": {
+     "blake2b_256": "9e38006ef3d779cc5ff1be8ada77bb776a6998b1c46b58dde69ff4457a91e7b4",
+     "md5": "2d83f139623c3d89e3320e16d05949f0",
+     "sha256": "50a7e5646cbac2a8f7c3e8c0934ffda1a4357ee9c44b652434b23c3ed54d0900"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "2d83f139623c3d89e3320e16d05949f0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 1323551,
+    "upload_time": "2026-08-17T19:49:47",
+    "upload_time_iso_8601": "2026-08-17T19:49:47.011494Z",
+    "url": "https://files.pythonhosted.org/packages/9e/38/006ef3d779cc5ff1be8ada77bb776a6998b1c46b58dde69ff4457a91e7b4/tiktoken-0.14.0-cp39-cp39-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "2dab7998e235496a58598d467770c56b9efe9b17273a2eb10899ff15108a0a19"
+    },
+    "digests": {
+     "blake2b_256": "6e2550d65c808b4ddc276e4a250ee9e7570ddbcc9bd9b000cbf0508fd5227e10",
+     "md5": "1bac9e756c03e6fe646a415ceaf5777d",
+     "sha256": "447ada49af4898b5e992f0b5799d2f3af385921102c211947ce3fe960dd919da"
+    },
+    "filename": "tiktoken-0.14.0-cp39-cp39-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "1bac9e756c03e6fe646a415ceaf5777d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp39",
+    "requires_python": ">=3.9",
+    "size": 946496,
+    "upload_time": "2026-08-17T19:49:48",
+    "upload_time_iso_8601": "2026-08-17T19:49:48.333130Z",
+    "url": "https://files.pythonhosted.org/packages/6e/25/50d65c808b4ddc276e4a250ee9e7570ddbcc9bd9b000cbf0508fd5227e10/tiktoken-0.14.0-cp39-cp39-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "6662167a842aa0429d45f5e797354fd4343a96f6043d67d0513c675c7b8d36e6",
+     "md5": "9aedbd9239fa1afaa27d571e49a958cb",
+     "sha256": "231dec90efcdccf1b565a1416107736f1e09b1a08fe736ef9d6363e626d03874"
+    },
+    "filename": "tiktoken-0.14.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "9aedbd9239fa1afaa27d571e49a958cb",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.9",
+    "size": 38898,
+    "upload_time": "2026-08-17T19:49:49",
+    "upload_time_iso_8601": "2026-08-17T19:49:49.514147Z",
+    "url": "https://files.pythonhosted.org/packages/66/62/167a842aa0429d45f5e797354fd4343a96f6043d67d0513c675c7b8d36e6/tiktoken-0.14.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/tiktoken/0.14.0/json"
+}

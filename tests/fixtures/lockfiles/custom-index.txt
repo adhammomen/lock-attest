@@ -1,0 +1,4 @@
+# The last --index-url wins, as in pip; here the last one is not PyPI.
+--index-url https://pypi.org/simple
+sampleproject==4.0.0 --hash=sha256:c23e447ea90d796d1e645c35c4b2de125040add12a845825546f91c93f391b6b
+-ihttps://pypi.internal.example.invalid/simple

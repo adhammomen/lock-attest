@@ -1,0 +1,504 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Nicolas Patry <patry.nicolas@protonmail.com>, Luc Georges <luc@huggingface.co>, Dani\u00ebl De Kok <daniel.dekok@huggingface.co>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown; charset=UTF-8; variant=GFM",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "safetensors",
+   "package_url": "https://pypi.org/project/safetensors/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/safetensors/",
+   "project_urls": {
+    "Homepage": "https://github.com/huggingface/safetensors",
+    "Source": "https://github.com/huggingface/safetensors"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/safetensors/0.8.0/",
+   "requires_dist": [
+    "safetensors[torch]; extra == \"all\"",
+    "safetensors[numpy]; extra == \"all\"",
+    "safetensors[jax]; extra == \"all\"",
+    "safetensors[paddlepaddle]; extra == \"all\"",
+    "safetensors[convert]; extra == \"all\"",
+    "safetensors[quality]; extra == \"all\"",
+    "safetensors[testing]; extra == \"all\"",
+    "safetensors[torch]; extra == \"convert\"",
+    "huggingface-hub>=1.4; extra == \"convert\"",
+    "safetensors[all]; extra == \"dev\"",
+    "safetensors[pinned-tf]; extra == \"dev\"",
+    "safetensors[numpy]; extra == \"jax\"",
+    "flax>=0.6.3; extra == \"jax\"",
+    "jax>=0.3.25; extra == \"jax\"",
+    "jaxlib>=0.3.25; extra == \"jax\"",
+    "mlx>=0.0.9; extra == \"mlx\"",
+    "numpy>=1.24.6; extra == \"numpy\"",
+    "safetensors[numpy]; extra == \"paddlepaddle\"",
+    "paddlepaddle>=2.4.1; extra == \"paddlepaddle\"",
+    "safetensors[numpy]; extra == \"pinned-tf\"",
+    "tensorflow==2.18.0; extra == \"pinned-tf\"",
+    "ruff; extra == \"quality\"",
+    "safetensors[numpy]; extra == \"tensorflow\"",
+    "tensorflow>=2.11.0; extra == \"tensorflow\"",
+    "safetensors[numpy]; extra == \"testing\"",
+    "h5py>=3.7.0; extra == \"testing\"",
+    "setuptools-rust>=1.12.0; extra == \"testing\"",
+    "pytest>=9.0; extra == \"testing\"",
+    "pytest-benchmark>=5.2; extra == \"testing\"",
+    "hypothesis>=6.70.2; extra == \"testing\"",
+    "fsspec>=2024.6.0; extra == \"testing\"",
+    "s3fs>=2024.6.0; extra == \"testing\"",
+    "safetensors[numpy]; extra == \"tf-nightly\"",
+    "tf-nightly; extra == \"tf-nightly\"",
+    "safetensors[numpy]; extra == \"torch\"",
+    "torch>=2.4; extra == \"torch\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": null,
+   "version": "0.8.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 41419513,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "McPotato"
+    },
+    {
+     "role": "Owner",
+     "user": "danieldk"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "39a0f718cda65b05407d228f97602cf60dca269c979867aa5beb25410de26cd3",
+     "md5": "55e0560f15eb6acd1faf140a01314895",
+     "sha256": "c554f85858e05226d3c2828e32395e677434685d6d94594a41643361c5e837f0"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "55e0560f15eb6acd1faf140a01314895",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 473568,
+    "upload_time": "2026-06-09T07:52:18",
+    "upload_time_iso_8601": "2026-06-09T07:52:18.829558Z",
+    "url": "https://files.pythonhosted.org/packages/39/a0/f718cda65b05407d228f97602cf60dca269c979867aa5beb25410de26cd3/safetensors-0.8.0-cp310-abi3-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "f5b1fa7c600e7dceae12e9606c7578cbc9ff1e1ed55844883ee5c92205e86226",
+     "md5": "d95f9865349c5bdf68f869bc86db1ecf",
+     "sha256": "c80201d22cbf405b80647a60ada77bba06c8fba2da2743ba1e89cdcc39a81f25"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "d95f9865349c5bdf68f869bc86db1ecf",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 484562,
+    "upload_time": "2026-06-09T07:52:17",
+    "upload_time_iso_8601": "2026-06-09T07:52:17.518936Z",
+    "url": "https://files.pythonhosted.org/packages/f5/b1/fa7c600e7dceae12e9606c7578cbc9ff1e1ed55844883ee5c92205e86226/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "097d65a7de0af421317bb36a067241e4235fff194eed60b961ed6d3f59a3fc60",
+     "md5": "303490b122979f9dae0ec1d368ccdf90",
+     "sha256": "7a46e5ff292c356d6991e60942ba7f79817682d3a2cef0702136448cb9c4d235"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "303490b122979f9dae0ec1d368ccdf90",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 502844,
+    "upload_time": "2026-06-09T07:52:07",
+    "upload_time_iso_8601": "2026-06-09T07:52:07.624876Z",
+    "url": "https://files.pythonhosted.org/packages/09/7d/65a7de0af421317bb36a067241e4235fff194eed60b961ed6d3f59a3fc60/safetensors-0.8.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "914f3175c9d75634e0e0dda0082794193521035edd7c70a6f212bf33ca06ddf4",
+     "md5": "a2e3cdc651772ca34658a8c39d7678da",
+     "sha256": "4124502b78f03534117c848f87a39b8f31e577b15eff423bf8bfb95f2a8c30d0"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+    "has_sig": false,
+    "md5_digest": "a2e3cdc651772ca34658a8c39d7678da",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 511823,
+    "upload_time": "2026-06-09T07:52:09",
+    "upload_time_iso_8601": "2026-06-09T07:52:09.565409Z",
+    "url": "https://files.pythonhosted.org/packages/91/4f/3175c9d75634e0e0dda0082794193521035edd7c70a6f212bf33ca06ddf4/safetensors-0.8.0-cp310-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "2087846c289e7aa2299eff406335717cf43ce8777194ece8aad75772e0411615",
+     "md5": "47a4402e977c93ecdb97559637e1bd6d",
+     "sha256": "7bc0a787ba8a35be368ee3574edfa2b1ad389eebd0a72e482ae275490e3f6c98"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "has_sig": false,
+    "md5_digest": "47a4402e977c93ecdb97559637e1bd6d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 633461,
+    "upload_time": "2026-06-09T07:52:11",
+    "upload_time_iso_8601": "2026-06-09T07:52:11.128459Z",
+    "url": "https://files.pythonhosted.org/packages/20/87/846c289e7aa2299eff406335717cf43ce8777194ece8aad75772e0411615/safetensors-0.8.0-cp310-abi3-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "76228d64d9df2c45d5ded401df889d0ad90882804ca172d79ec4f0df8f727fe0",
+     "md5": "eca3a68921cd5c0a3c1563eb1d55ec1d",
+     "sha256": "040070828e36dc8e122178bbbd5830ff9e97920affb84cbe0f46442497bed358"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+    "has_sig": false,
+    "md5_digest": "eca3a68921cd5c0a3c1563eb1d55ec1d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 545148,
+    "upload_time": "2026-06-09T07:52:13",
+    "upload_time_iso_8601": "2026-06-09T07:52:13.603359Z",
+    "url": "https://files.pythonhosted.org/packages/76/22/8d64d9df2c45d5ded401df889d0ad90882804ca172d79ec4f0df8f727fe0/safetensors-0.8.0-cp310-abi3-manylinux_2_17_s390x.manylinux2014_s390x.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "2850f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365",
+     "md5": "1fb94956b4ea5c0a2c5f79543471f946",
+     "sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "1fb94956b4ea5c0a2c5f79543471f946",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 516040,
+    "upload_time": "2026-06-09T07:52:16",
+    "upload_time_iso_8601": "2026-06-09T07:52:16.290212Z",
+    "url": "https://files.pythonhosted.org/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "46fbcdaed17ceb2948784fd9c36b6fd3e951b608547cea81a48e8ee6f8cfdfcb",
+     "md5": "e572a7ecc52bf2d0b5e6c6d187e5af59",
+     "sha256": "fcdd41ec4628fee5799f807c73c353629130fbd942aa23d83c623dd6c9d52d78"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_31_riscv64.whl",
+    "has_sig": false,
+    "md5_digest": "e572a7ecc52bf2d0b5e6c6d187e5af59",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 513832,
+    "upload_time": "2026-06-09T07:52:12",
+    "upload_time_iso_8601": "2026-06-09T07:52:12.370252Z",
+    "url": "https://files.pythonhosted.org/packages/46/fb/cdaed17ceb2948784fd9c36b6fd3e951b608547cea81a48e8ee6f8cfdfcb/safetensors-0.8.0-cp310-abi3-manylinux_2_31_riscv64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "0d491e15de264dcc3b77943d2d0c56a95809956883b1c2d6d585c792523f180b",
+     "md5": "b2fffa71ab2826320ba23c28de8da0c6",
+     "sha256": "8e9f537aa183a38ace122d27303dcd986b26bd2a7591f9181d7f0c396f4677ca"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_5_i686.manylinux1_i686.whl",
+    "has_sig": false,
+    "md5_digest": "b2fffa71ab2826320ba23c28de8da0c6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 559930,
+    "upload_time": "2026-06-09T07:52:14",
+    "upload_time_iso_8601": "2026-06-09T07:52:14.743705Z",
+    "url": "https://files.pythonhosted.org/packages/0d/49/1e15de264dcc3b77943d2d0c56a95809956883b1c2d6d585c792523f180b/safetensors-0.8.0-cp310-abi3-manylinux_2_5_i686.manylinux1_i686.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "2a43bf38443278eab4b1be1fce2931e2b012ad9cb7df52ada751d0aab8f7659a",
+     "md5": "6d39bebce5b7dcf45112c0e29dfed070",
+     "sha256": "87eec7ffed2b809f05a398a8becb7d013f19f7837cd15d9748580d6cf30dbaf4"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "6d39bebce5b7dcf45112c0e29dfed070",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 678670,
+    "upload_time": "2026-06-09T07:52:20",
+    "upload_time_iso_8601": "2026-06-09T07:52:20.032423Z",
+    "url": "https://files.pythonhosted.org/packages/2a/43/bf38443278eab4b1be1fce2931e2b012ad9cb7df52ada751d0aab8f7659a/safetensors-0.8.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "72e368cd3fa5b48488e84add63e04cb12f3bc28ae4638c06d4508c6e88823d0e",
+     "md5": "c949e87758ce7e6ed7ff01f7751565e8",
+     "sha256": "4a95ae2b05d7726d751da4ebf626a2ca782b706e101bd894c95bc2450b1cffcc"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_armv7l.whl",
+    "has_sig": false,
+    "md5_digest": "c949e87758ce7e6ed7ff01f7751565e8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 786679,
+    "upload_time": "2026-06-09T07:52:21",
+    "upload_time_iso_8601": "2026-06-09T07:52:21.322054Z",
+    "url": "https://files.pythonhosted.org/packages/72/e3/68cd3fa5b48488e84add63e04cb12f3bc28ae4638c06d4508c6e88823d0e/safetensors-0.8.0-cp310-abi3-musllinux_1_2_armv7l.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "294b1c19c509d56e01f4fbb3d0a2e597450f6cc04d1d56cf52defb0a62dfd715",
+     "md5": "a755bb39c3854c212624e094b4e5ae7a",
+     "sha256": "3ae091f16662658bdc019a4ff6cb4c085bb7d725eb5978b183ffd265863b6d2d"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_i686.whl",
+    "has_sig": false,
+    "md5_digest": "a755bb39c3854c212624e094b4e5ae7a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 765683,
+    "upload_time": "2026-06-09T07:52:22",
+    "upload_time_iso_8601": "2026-06-09T07:52:22.594582Z",
+    "url": "https://files.pythonhosted.org/packages/29/4b/1c19c509d56e01f4fbb3d0a2e597450f6cc04d1d56cf52defb0a62dfd715/safetensors-0.8.0-cp310-abi3-musllinux_1_2_i686.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345"
+    },
+    "digests": {
+     "blake2b_256": "274341c1621732edd934d868a00d1b891584c892a7b62a9aab82ea5a0a5623ee",
+     "md5": "e6efc6d2b2361122e3281081ea46de41",
+     "sha256": "8e080062fcde23be189565e1c3305d16751a218ecf9412c8601e64204eb6f846"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "e6efc6d2b2361122e3281081ea46de41",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 722361,
+    "upload_time": "2026-06-09T07:52:23",
+    "upload_time_iso_8601": "2026-06-09T07:52:23.924954Z",
+    "url": "https://files.pythonhosted.org/packages/27/43/41c1621732edd934d868a00d1b891584c892a7b62a9aab82ea5a0a5623ee/safetensors-0.8.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "597731d1baf7a94219753fa0a74abd1a8a18562d50d98b2e25d91e11e3224d36"
+    },
+    "digests": {
+     "blake2b_256": "8e3f73ccf82579412b4a71c4ca673f10b5f1f888d7cf5af7fe24f27d30307be4",
+     "md5": "dfaaa71e091f6d2be02c1273ada155e9",
+     "sha256": "2ddf52eac562eda224f99acfa7889d02968c1fd59a5b011ae7d8137c37e9c02d"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-win32.whl",
+    "has_sig": false,
+    "md5_digest": "dfaaa71e091f6d2be02c1273ada155e9",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 342401,
+    "upload_time": "2026-06-09T07:52:28",
+    "upload_time_iso_8601": "2026-06-09T07:52:28.895289Z",
+    "url": "https://files.pythonhosted.org/packages/8e/3f/73ccf82579412b4a71c4ca673f10b5f1f888d7cf5af7fe24f27d30307be4/safetensors-0.8.0-cp310-abi3-win32.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "597731d1baf7a94219753fa0a74abd1a8a18562d50d98b2e25d91e11e3224d36"
+    },
+    "digests": {
+     "blake2b_256": "1b6d3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2",
+     "md5": "a9238f5429310b7f93b8c4294c485d13",
+     "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "a9238f5429310b7f93b8c4294c485d13",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 355540,
+    "upload_time": "2026-06-09T07:52:27",
+    "upload_time_iso_8601": "2026-06-09T07:52:27.832806Z",
+    "url": "https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "597731d1baf7a94219753fa0a74abd1a8a18562d50d98b2e25d91e11e3224d36"
+    },
+    "digests": {
+     "blake2b_256": "8dfc7eedc3510d97878876e32774eebbeb61c43f148a96e915c84229a3e967aa",
+     "md5": "35a2ceb9e4bf5831edb94439fa47b567",
+     "sha256": "f7838e5135a406ad3e02efdcb8cf2e5397d368b0154537c4fec682dbc544d452"
+    },
+    "filename": "safetensors-0.8.0-cp310-abi3-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "35a2ceb9e4bf5831edb94439fa47b567",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 340500,
+    "upload_time": "2026-06-09T07:52:26",
+    "upload_time_iso_8601": "2026-06-09T07:52:26.745386Z",
+    "url": "https://files.pythonhosted.org/packages/8d/fc/7eedc3510d97878876e32774eebbeb61c43f148a96e915c84229a3e967aa/safetensors-0.8.0-cp310-abi3-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "4506f955dbbb1859e3bd23c8ac6141af5106e7ad5fedec4a3a6e3d60f94b7001",
+     "md5": "cc3153ba68ab58ecaeed111b22e772c4",
+     "sha256": "fabaf3e0f18a6618d9b36560682562157f77c2b71fcffc7b432be2baed9d753d"
+    },
+    "filename": "safetensors-0.8.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "cc3153ba68ab58ecaeed111b22e772c4",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 325846,
+    "upload_time": "2026-06-09T07:52:25",
+    "upload_time_iso_8601": "2026-06-09T07:52:25.563398Z",
+    "url": "https://files.pythonhosted.org/packages/45/06/f955dbbb1859e3bd23c8ac6141af5106e7ad5fedec4a3a6e3d60f94b7001/safetensors-0.8.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-09-27",
+ "status": 200,
+ "url": "https://pypi.org/pypi/safetensors/0.8.0/json"
+}

@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lock-attest"
+version = "0.1.0"
+description = "Check every file pinned in a Python lockfile against its PEP 740 attestation and the Trusted Publisher the project claims, failing closed."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Adham Momen" }]
+# pypi-attestations (and through it sigstore) does the cryptographic verification of a single
+# attestation. Both are pinned exactly: the Sigstore trust root is the copy inside this sigstore
+# release, and verify.py relies on how this pypi-attestations release builds its verifier.
+# pydantic validates bundles; packaging parses requirement lines. Everything above that is this
+# package.
+dependencies = [
+  "pypi-attestations==0.0.30",
+  "sigstore==4.5.0",
+  "pydantic>=2.0,<3",
+  "packaging>=24.0",
+]
+
+[project.scripts]
+lock-attest = "lock_attest.cli:entry_point"
+
+[project.optional-dependencies]
+# requirements-dev.txt pins these (and hatchling, so the package installs without a build step
+# fetching anything unhashed) with hashes; CI installs from it with --require-hashes.
+dev = [
+  "hatchling>=1.25",
+  "pytest>=8.0",
+  "ruff>=0.6",
+  "mypy>=1.10",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lock_attest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src", "tests", "eval"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "eval"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "PTH", "N"]
+# Exception names mirror the exit-code names (BadInput → BAD_INPUT), so no "Error" suffix.
+ignore = ["N818"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "eval", "scripts"]
+mypy_path = "src:tests:eval"
+explicit_package_bases = true
