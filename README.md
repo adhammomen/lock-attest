@@ -100,7 +100,7 @@ and `https://pypi.org/integrity/{name}/{version}/{filename}/provenance`. It need
 nothing and follows no redirects. There is no default: you pass exactly one of `--responses` or
 `--live`, so which evidence a verdict rests on is always your explicit choice. Signature
 verification always uses the Sigstore trusted root shipped inside the installed `sigstore`
-package (pinned to 4.5.0). It never fetches one, and never reads or writes sigstore's cache under
+package (pinned to 4.6.0). It never fetches one, and never reads or writes sigstore's cache under
 `~/.cache`, which `pypi-attestations` would otherwise trust unverified. A trust-root rotation
 therefore makes verification fail closed until `sigstore` is upgraded.
 
@@ -254,7 +254,7 @@ python scripts/mutants.py    # slower: runs the suite once per mutant
 ```
 
 `requirements-dev.txt` pins every dependency, including the build backend, with hashes. CI
-installs from it and runs the same checks on Python 3.11 to 3.13, with both actions pinned by
+installs from it and runs the same checks on Python 3.11 to 3.14, with both actions pinned by
 commit. `mypy` is strict over `src`, `tests` and `eval`. A socket guard in `tests/conftest.py`
 fails any test that opens a connection.
 

@@ -295,7 +295,7 @@ never runs on evidence an earlier step rejected.
 
    Verification always runs with `offline=True`, in `--live` mode too, and the trusted root is
    read from the `sigstore` package's own files (`sigstore/_store/…/trusted_root.json`).
-   `sigstore` is pinned exactly (4.5.0). Left alone, `pypi-attestations` would build its verifier
+   `sigstore` is pinned exactly (4.6.0). Left alone, `pypi-attestations` would build its verifier
    with `Verifier.production(offline=True)`, which reads `trusted_root.json` unverified from the
    user cache directory (`~/.cache/sigstore-python/…` on Linux) and writes it there on first use.
    A trust anchor any process of the user can replace cannot back an `attested` verdict, so for

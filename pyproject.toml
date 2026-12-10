@@ -16,8 +16,8 @@ authors = [{ name = "Adham Momen" }]
 # pydantic validates bundles; packaging parses requirement lines. Everything above that is this
 # package.
 dependencies = [
-  "pypi-attestations==0.0.30",
-  "sigstore==4.5.0",
+  "pypi-attestations==0.0.32",
+  "sigstore==4.6.0",
   "pydantic>=2.0,<3",
   "packaging>=24.0",
 ]
