@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for accelerate-1.15.0.tar.gz"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/accelerate/1.15.0/accelerate-1.15.0.tar.gz/provenance"
-}

@@ -1,0 +1,278 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "\"Pinecone Systems, Inc.\" <support@pinecone.io>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: System Administrators",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Database",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown; charset=UTF-8; variant=GFM",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": "Pinecone, vector, database, cloud, RAG, AI",
+   "license": null,
+   "license_expression": "Apache-2.0",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "pinecone",
+   "package_url": "https://pypi.org/project/pinecone/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/pinecone/",
+   "project_urls": {
+    "Changelog": "https://sdk.pinecone.io/python/migration/v10-migration.html",
+    "Documentation": "https://sdk.pinecone.io/python/",
+    "Homepage": "https://www.pinecone.io",
+    "Issues": "https://github.com/pinecone-io/python-sdk/issues",
+    "Source": "https://github.com/pinecone-io/python-sdk"
+   },
+   "provides_extra": [
+    "docs"
+   ],
+   "release_url": "https://pypi.org/project/pinecone/10.3.0/",
+   "requires_dist": [
+    "httpx[http2]<1.0,>=0.27",
+    "msgspec<0.23,>=0.19",
+    "orjson<4,>=3.11",
+    "anyio>=4.0",
+    "sphinx>=8.0; extra == \"docs\"",
+    "furo; extra == \"docs\"",
+    "myst-parser>=4.0; extra == \"docs\"",
+    "sphinx-copybutton; extra == \"docs\"",
+    "sphinx-tabs; extra == \"docs\"",
+    "sphinx-reredirects>=0.1.6; extra == \"docs\"",
+    "sphinx-sitemap>=2.9.0; extra == \"docs\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "Pinecone Python SDK",
+   "version": "10.3.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 43115096,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "pinecone"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "1b00baed4b82ee90016eb61026fed782de8ef6df953c6c16ed374c6eeef7d84a",
+     "md5": "58160e63cc82f8beb296b23dfd91e0be",
+     "sha256": "2739dd946442266a42f2deb48219d2eb5d73335a0bb1cb379e86316d5982ee83"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-macosx_10_12_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "58160e63cc82f8beb296b23dfd91e0be",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3089885,
+    "upload_time": "2026-11-03T00:12:05",
+    "upload_time_iso_8601": "2026-11-03T00:12:05.026724Z",
+    "url": "https://files.pythonhosted.org/packages/1b/00/baed4b82ee90016eb61026fed782de8ef6df953c6c16ed374c6eeef7d84a/pinecone-10.3.0-cp310-abi3-macosx_10_12_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "ae496b8f406bb885c79de57c528f2330c48b84d2907bc601bf54b4209b88a74a",
+     "md5": "bfbdb4875110a56fc2bc89aabe4d8817",
+     "sha256": "938f600778372e74e815efc91fc54a1e886150aea9edde11287f4e3061f30629"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "bfbdb4875110a56fc2bc89aabe4d8817",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3075091,
+    "upload_time": "2026-11-03T00:12:07",
+    "upload_time_iso_8601": "2026-11-03T00:12:07.097862Z",
+    "url": "https://files.pythonhosted.org/packages/ae/49/6b8f406bb885c79de57c528f2330c48b84d2907bc601bf54b4209b88a74a/pinecone-10.3.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "ab5ebad4914e82d9eefeaca3752b4ed87b951cd57a46fce2976fe33623038a77",
+     "md5": "e4236bf4cb8633f99f7f79643a3b17bb",
+     "sha256": "a5dbcda8e8a30cf045a9500921adccad26ba93250552fd3663f108fa735890d0"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "e4236bf4cb8633f99f7f79643a3b17bb",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3387566,
+    "upload_time": "2026-11-03T00:12:09",
+    "upload_time_iso_8601": "2026-11-03T00:12:09.475247Z",
+    "url": "https://files.pythonhosted.org/packages/ab/5e/bad4914e82d9eefeaca3752b4ed87b951cd57a46fce2976fe33623038a77/pinecone-10.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "979a817f9de28528bf4d1a0042b0cf7f0e6d504dccdee9c0dd7842ae2d6da164",
+     "md5": "bc2370589887df1b4bc348ef9ce2045c",
+     "sha256": "50838bdb516eb6c096746ff69cd503b1b0685b5ed436b7c507654a6265b19d99"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "bc2370589887df1b4bc348ef9ce2045c",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3326766,
+    "upload_time": "2026-11-03T00:12:11",
+    "upload_time_iso_8601": "2026-11-03T00:12:11.400404Z",
+    "url": "https://files.pythonhosted.org/packages/97/9a/817f9de28528bf4d1a0042b0cf7f0e6d504dccdee9c0dd7842ae2d6da164/pinecone-10.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "036a8fadf6d15b309eac92b2bed9656f3decf58e227ef5d5e31a6686eac23105",
+     "md5": "a0f5bc51a2e2266858fab125ef646d39",
+     "sha256": "dc38ee7941a7b7ef58bc95e2dd4cd21baf25c53ed4c7c4074205e4ccebadf7e2"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "a0f5bc51a2e2266858fab125ef646d39",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3565034,
+    "upload_time": "2026-11-03T00:12:13",
+    "upload_time_iso_8601": "2026-11-03T00:12:13.277935Z",
+    "url": "https://files.pythonhosted.org/packages/03/6a/8fadf6d15b309eac92b2bed9656f3decf58e227ef5d5e31a6686eac23105/pinecone-10.3.0-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a3f7006442555a583bb4b0700409ac355a5cb50912d435e7e8b201b428236b8e"
+    },
+    "digests": {
+     "blake2b_256": "249807e4d1d36c484fe2a1fee8e132eab9b4ebe2c52447bd74cf60e185bc7beb",
+     "md5": "3fd0d38bd75379c7c3aa262d6aa3d100",
+     "sha256": "618a3d0d7f7e66efc81e6a9ef0a144e6b9a4a4e7ddc026bceab360c61e332a48"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "3fd0d38bd75379c7c3aa262d6aa3d100",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 3606329,
+    "upload_time": "2026-11-03T00:12:15",
+    "upload_time_iso_8601": "2026-11-03T00:12:15.198406Z",
+    "url": "https://files.pythonhosted.org/packages/24/98/07e4d1d36c484fe2a1fee8e132eab9b4ebe2c52447bd74cf60e185bc7beb/pinecone-10.3.0-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "128246aef1ab9742b955393efbc138de79b188085b63b56e33c33af4ffd774fd"
+    },
+    "digests": {
+     "blake2b_256": "d6125be66cf49125140e5f7d8db8fcef2277b9101eae5ebaff8ff3ee5cc1e57e",
+     "md5": "b591945e389451a21e0d92a72b172de6",
+     "sha256": "725b7f5fe52e8d90fe62f93321bbaa0f6c5b2bb68130d9638e5a5ba21baf4902"
+    },
+    "filename": "pinecone-10.3.0-cp310-abi3-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "b591945e389451a21e0d92a72b172de6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 2965476,
+    "upload_time": "2026-11-03T00:12:17",
+    "upload_time_iso_8601": "2026-11-03T00:12:17.520156Z",
+    "url": "https://files.pythonhosted.org/packages/d6/12/5be66cf49125140e5f7d8db8fcef2277b9101eae5ebaff8ff3ee5cc1e57e/pinecone-10.3.0-cp310-abi3-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "f3e7f4e71ee0bd4ce48cec272eb0faa877e7e3c4fa4564e78133a7cc4027c9c3",
+     "md5": "736cf452fad487b07ff355c161532502",
+     "sha256": "46887083d9c42f2208c8e0c61ee1a4f212788d5d452b9f67aa60e2e0b32be60d"
+    },
+    "filename": "pinecone-10.3.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "736cf452fad487b07ff355c161532502",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 556786,
+    "upload_time": "2026-11-03T00:12:19",
+    "upload_time_iso_8601": "2026-11-03T00:12:19.325595Z",
+    "url": "https://files.pythonhosted.org/packages/f3/e7/f4e71ee0bd4ce48cec272eb0faa877e7e3c4fa4564e78133a7cc4027c9c3/pinecone-10.3.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/pinecone/10.3.0/json"
+}

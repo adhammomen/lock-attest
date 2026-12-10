@@ -1,0 +1,435 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "Meta AI Research",
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": "search, nearest-neighbors, clustering, vectors, similarity",
+   "license": null,
+   "license_expression": "MIT",
+   "license_files": [
+    "LICENSE",
+    "THIRD_PARTY_NOTICES"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "faiss-cpu",
+   "package_url": "https://pypi.org/project/faiss-cpu/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/faiss-cpu/",
+   "project_urls": {
+    "Documentation": "https://github.com/facebookresearch/faiss/wiki",
+    "Homepage": "https://github.com/facebookresearch/faiss",
+    "Issues": "https://github.com/facebookresearch/faiss/issues",
+    "Repository": "https://github.com/facebookresearch/faiss"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/faiss-cpu/1.16.1/",
+   "requires_dist": [
+    "numpy>=1.25",
+    "packaging"
+   ],
+   "requires_python": ">=3.10",
+   "summary": "A library for efficient similarity search and clustering of dense vectors.",
+   "version": "1.16.1",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 44610722,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "alibeklfc"
+    },
+    {
+     "role": "Owner",
+     "user": "facebook"
+    },
+    {
+     "role": "Owner",
+     "user": "mnorris11"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "c80a0b27a7fb2352d0b31568f640f2dabd7d81b01e1427a66348ce213710f698",
+     "md5": "7965641499bf458417126c12cc161a94",
+     "sha256": "e4c26bdd7ae15316f6e2a4c5e3d0cb3e2c21d80a037d5a5f92522e052b64b11a"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-macosx_15_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "7965641499bf458417126c12cc161a94",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 5700688,
+    "upload_time": "2026-12-04T23:13:36",
+    "upload_time_iso_8601": "2026-12-04T23:13:36.180182Z",
+    "url": "https://files.pythonhosted.org/packages/c8/0a/0b27a7fb2352d0b31568f640f2dabd7d81b01e1427a66348ce213710f698/faiss_cpu-1.16.1-cp310-abi3-macosx_15_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "42c98d11a88292b3997d4f9ed8719dcf6ad2e38775935feec9640d62ef5c9518",
+     "md5": "073a57ba416a0669edddc0579c61da68",
+     "sha256": "049e98fb5f4c97c2fbce587dbe6d895d572b26e3da4bfaa52a3f525b0c7343b6"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-macosx_15_0_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "073a57ba416a0669edddc0579c61da68",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 8543829,
+    "upload_time": "2026-12-04T23:13:37",
+    "upload_time_iso_8601": "2026-12-04T23:13:37.606038Z",
+    "url": "https://files.pythonhosted.org/packages/42/c9/8d11a88292b3997d4f9ed8719dcf6ad2e38775935feec9640d62ef5c9518/faiss_cpu-1.16.1-cp310-abi3-macosx_15_0_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "b944bbfa0224a6c48ed5ed212c1c4e9e625bb854fa2c3394c7b2b6dda7570764",
+     "md5": "c67ab53ee79636ce2ecfee273694b652",
+     "sha256": "c655569de413112ca9207a943e8d6941fddae56352ed590586755e17a6bbde36"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "c67ab53ee79636ce2ecfee273694b652",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 11359249,
+    "upload_time": "2026-12-04T23:13:39",
+    "upload_time_iso_8601": "2026-12-04T23:13:39.273192Z",
+    "url": "https://files.pythonhosted.org/packages/b9/44/bbfa0224a6c48ed5ed212c1c4e9e625bb854fa2c3394c7b2b6dda7570764/faiss_cpu-1.16.1-cp310-abi3-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "09508575f870e9cda29e17a5a85bc7452d7541dff874c56e13c25eb07150e9cd",
+     "md5": "030fe5d49043182463b6e2914342dff8",
+     "sha256": "244e8e0a49a947387df07315d94be3d476f643daa00edcde723815ec8abec8a3"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "030fe5d49043182463b6e2914342dff8",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 20154857,
+    "upload_time": "2026-12-04T23:13:41",
+    "upload_time_iso_8601": "2026-12-04T23:13:41.388132Z",
+    "url": "https://files.pythonhosted.org/packages/09/50/8575f870e9cda29e17a5a85bc7452d7541dff874c56e13c25eb07150e9cd/faiss_cpu-1.16.1-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "9b40dc6c6c969c43d4e2f5ecdc32922bf19a5873a8a5ea82abd8bf6994077025",
+     "md5": "a0cc720a50e9775414c167228b366447",
+     "sha256": "567a814d15731f124af63a8c0df258016cac0a7536b7129b855d7798267a8589"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "a0cc720a50e9775414c167228b366447",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 12980077,
+    "upload_time": "2026-12-04T23:13:43",
+    "upload_time_iso_8601": "2026-12-04T23:13:43.629392Z",
+    "url": "https://files.pythonhosted.org/packages/9b/40/dc6c6c969c43d4e2f5ecdc32922bf19a5873a8a5ea82abd8bf6994077025/faiss_cpu-1.16.1-cp310-abi3-musllinux_1_2_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "ba7ef6140736973774759405a7a17b82a5d9304dd1717ac0fe4da6bf6e10d277",
+     "md5": "f433d68b569e5d2d0dd3d2cc977d4b5b",
+     "sha256": "00238c9adeda231f46e7614aed94bfe5e5a95ac3bfea83ecb7dadc53b66ad94e"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "f433d68b569e5d2d0dd3d2cc977d4b5b",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 20933324,
+    "upload_time": "2026-12-04T23:13:46",
+    "upload_time_iso_8601": "2026-12-04T23:13:46.006719Z",
+    "url": "https://files.pythonhosted.org/packages/ba/7e/f6140736973774759405a7a17b82a5d9304dd1717ac0fe4da6bf6e10d277/faiss_cpu-1.16.1-cp310-abi3-musllinux_1_2_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "b3877dc0eef5075c67535810d80fd994ba063e03842343912fa5cb89ac0a8f17",
+     "md5": "b21e0223d85c3a50bdbac0731d504e86",
+     "sha256": "9fa0afe89959c78d3923974fa9c3f3e72526fc25150bcee043a03e7fbc691b74"
+    },
+    "filename": "faiss_cpu-1.16.1-cp310-cp310-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "b21e0223d85c3a50bdbac0731d504e86",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp310",
+    "requires_python": ">=3.10",
+    "size": 17060746,
+    "upload_time": "2026-12-04T23:13:48",
+    "upload_time_iso_8601": "2026-12-04T23:13:48.868552Z",
+    "url": "https://files.pythonhosted.org/packages/b3/87/7dc0eef5075c67535810d80fd994ba063e03842343912fa5cb89ac0a8f17/faiss_cpu-1.16.1-cp310-cp310-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "a18c1f37f844edb5f4a52f2c3b0ddbad9b0b2349a7b40e6a85e10bffb9888273",
+     "md5": "260f5347241fedbf29a25d4c1f86fba0",
+     "sha256": "2a0c830f6dcb2183c90ea9fec457a6cf62613dc334959072eeaec0ab1b888e3c"
+    },
+    "filename": "faiss_cpu-1.16.1-cp311-cp311-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "260f5347241fedbf29a25d4c1f86fba0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.10",
+    "size": 17060450,
+    "upload_time": "2026-12-04T23:13:51",
+    "upload_time_iso_8601": "2026-12-04T23:13:51.307316Z",
+    "url": "https://files.pythonhosted.org/packages/a1/8c/1f37f844edb5f4a52f2c3b0ddbad9b0b2349a7b40e6a85e10bffb9888273/faiss_cpu-1.16.1-cp311-cp311-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "356135c9ad3bb6cffb43f954e1a35394349046189617702d26e8c5ffb8236d53",
+     "md5": "3ffcafd2e0f6ed0a2ba93cea5a76c96d",
+     "sha256": "371beb22be25b3c51bda362a3d47f0b6fdff69c03b9671eaff7ea332146220f4"
+    },
+    "filename": "faiss_cpu-1.16.1-cp311-cp311-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "3ffcafd2e0f6ed0a2ba93cea5a76c96d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.10",
+    "size": 9951377,
+    "upload_time": "2026-12-04T23:13:53",
+    "upload_time_iso_8601": "2026-12-04T23:13:53.597968Z",
+    "url": "https://files.pythonhosted.org/packages/35/61/35c9ad3bb6cffb43f954e1a35394349046189617702d26e8c5ffb8236d53/faiss_cpu-1.16.1-cp311-cp311-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "660b88143f6dc1754b572cadf850444240011040e823a15e57e023c7b0ab4728",
+     "md5": "22e277e1569332bc89cea3a25fc409e1",
+     "sha256": "80a9956fd5831193a68f055b05dca70dd9ef0340827d68dc2e19f73530c64722"
+    },
+    "filename": "faiss_cpu-1.16.1-cp312-cp312-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "22e277e1569332bc89cea3a25fc409e1",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.10",
+    "size": 17064831,
+    "upload_time": "2026-12-04T23:13:55",
+    "upload_time_iso_8601": "2026-12-04T23:13:55.863333Z",
+    "url": "https://files.pythonhosted.org/packages/66/0b/88143f6dc1754b572cadf850444240011040e823a15e57e023c7b0ab4728/faiss_cpu-1.16.1-cp312-cp312-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "fc2194b9c59f42724b12476830647ea4b5a34fa1a3502d36cad74a1698dd338c",
+     "md5": "6a3bed81eb429a061803470dd41d7538",
+     "sha256": "4ca0d4e1f5fe700c0f98d29ba7bb760cb8e20c7e45485ab9094407e3fd7d3530"
+    },
+    "filename": "faiss_cpu-1.16.1-cp312-cp312-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "6a3bed81eb429a061803470dd41d7538",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.10",
+    "size": 9957778,
+    "upload_time": "2026-12-04T23:13:57",
+    "upload_time_iso_8601": "2026-12-04T23:13:57.945726Z",
+    "url": "https://files.pythonhosted.org/packages/fc/21/94b9c59f42724b12476830647ea4b5a34fa1a3502d36cad74a1698dd338c/faiss_cpu-1.16.1-cp312-cp312-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "5410c53b9466a95eefd94a625abf72ef7bd679ef168df4355c3a35fb1c32370f",
+     "md5": "119abb97a1841a777047e4ad8b5a22cb",
+     "sha256": "fdf0789840c18eb628cd403b16568c517d8dbd942f2b41cc7eadbc8cf03135e8"
+    },
+    "filename": "faiss_cpu-1.16.1-cp313-cp313-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "119abb97a1841a777047e4ad8b5a22cb",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.10",
+    "size": 17065904,
+    "upload_time": "2026-12-04T23:14:00",
+    "upload_time_iso_8601": "2026-12-04T23:14:00.413007Z",
+    "url": "https://files.pythonhosted.org/packages/54/10/c53b9466a95eefd94a625abf72ef7bd679ef168df4355c3a35fb1c32370f/faiss_cpu-1.16.1-cp313-cp313-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "999aa458c1d965c4507ea1ee755cd3aaf5afd06ce6ebaf820d00213b4a63fef0",
+     "md5": "476e7cda1bfde9bf5a13e3a390aa5a5d",
+     "sha256": "32ba7c3f709e1f6408a8102df4ef4bd4149b0f2f6d4fa6216ba713565239d37b"
+    },
+    "filename": "faiss_cpu-1.16.1-cp313-cp313-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "476e7cda1bfde9bf5a13e3a390aa5a5d",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.10",
+    "size": 9958077,
+    "upload_time": "2026-12-04T23:14:02",
+    "upload_time_iso_8601": "2026-12-04T23:14:02.789324Z",
+    "url": "https://files.pythonhosted.org/packages/99/9a/a458c1d965c4507ea1ee755cd3aaf5afd06ce6ebaf820d00213b4a63fef0/faiss_cpu-1.16.1-cp313-cp313-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "e85a11470d19d251ba2d2a0baf43f2dfef89554b1518c80f4a2ffb8c60e59179",
+     "md5": "39d9d5db25c34ba4061365bfc73e4b31",
+     "sha256": "b3af9ec36712efd25a092ba210b48de055bf4963f702c0ca351d7f748059c087"
+    },
+    "filename": "faiss_cpu-1.16.1-cp314-cp314-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "39d9d5db25c34ba4061365bfc73e4b31",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.10",
+    "size": 17354545,
+    "upload_time": "2026-12-04T23:14:04",
+    "upload_time_iso_8601": "2026-12-04T23:14:04.746611Z",
+    "url": "https://files.pythonhosted.org/packages/e8/5a/11470d19d251ba2d2a0baf43f2dfef89554b1518c80f4a2ffb8c60e59179/faiss_cpu-1.16.1-cp314-cp314-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "cbec3b632a3b6722a883dbb1c692f377f283d6da29a62bbf80e1cc3f09fd8d34"
+    },
+    "digests": {
+     "blake2b_256": "3b79c345431094702eef107be25037809b1c57b66e610ec58a92373ef072055f",
+     "md5": "ad99f3a406a74cc597319b7acc739f42",
+     "sha256": "d3695f08d7583fb16f4bfeabae4e7904ab8f20114fbe0af02791497d79cf4b87"
+    },
+    "filename": "faiss_cpu-1.16.1-cp314-cp314-win_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "ad99f3a406a74cc597319b7acc739f42",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.10",
+    "size": 10288769,
+    "upload_time": "2026-12-04T23:14:07",
+    "upload_time_iso_8601": "2026-12-04T23:14:07.399119Z",
+    "url": "https://files.pythonhosted.org/packages/3b/79/c345431094702eef107be25037809b1c57b66e610ec58a92373ef072055f/faiss_cpu-1.16.1-cp314-cp314-win_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/faiss-cpu/1.16.1/json"
+}

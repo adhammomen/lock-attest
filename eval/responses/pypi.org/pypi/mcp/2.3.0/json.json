@@ -1,0 +1,152 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "Model Context Protocol a Series of LF Projects, LLC.",
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": "automation, llm, mcp",
+   "license": "MIT",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": "David Soria Parra <davidsp@anthropic.com>, Marcelo Trylesinski <marcelotryle@gmail.com>, Max Isbey <maxisbey@anthropic.com>, Felix Weinberger <fweinberger@anthropic.com>",
+   "name": "mcp",
+   "package_url": "https://pypi.org/project/mcp/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/mcp/",
+   "project_urls": {
+    "Documentation": "https://py.sdk.modelcontextprotocol.io/",
+    "Homepage": "https://modelcontextprotocol.io",
+    "Issues": "https://github.com/modelcontextprotocol/python-sdk/issues",
+    "Repository": "https://github.com/modelcontextprotocol/python-sdk"
+   },
+   "provides_extra": [
+    "cli",
+    "rich"
+   ],
+   "release_url": "https://pypi.org/project/mcp/2.3.0/",
+   "requires_dist": [
+    "anyio>=4.10; python_version >= \"3.14\"",
+    "anyio>=4.9; python_version < \"3.14\"",
+    "httpx2>=2.10.0",
+    "jsonschema>=4.20.0",
+    "mcp-types==2.3.0",
+    "opentelemetry-api>=1.28.0",
+    "pydantic>=2.12.0",
+    "pyjwt[crypto]>=2.10.1",
+    "python-multipart>=0.0.9",
+    "pywin32>=311; sys_platform == \"win32\"",
+    "sse-starlette>=3.0.0",
+    "starlette>=0.27; python_version < \"3.14\"",
+    "starlette>=0.48.0; python_version >= \"3.14\"",
+    "typing-extensions>=4.13.0",
+    "typing-inspection>=0.4.1",
+    "uvicorn>=0.31.1; sys_platform != \"emscripten\"",
+    "python-dotenv>=1.0.0; extra == \"cli\"",
+    "typer>=0.16.0; extra == \"cli\"",
+    "rich>=13.9.4; extra == \"rich\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "Model Context Protocol SDK",
+   "version": "2.3.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 41751579,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "dsp"
+    },
+    {
+     "role": "Owner",
+     "user": "jspahrsummers"
+    },
+    {
+     "role": "Owner",
+     "user": "maxisbey"
+    },
+    {
+     "role": "Maintainer",
+     "user": "Kludex"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a94577513a4fa0cb639c279c1ad6f4d49650872d45f2f4ab9bb2d9c2a505d457"
+    },
+    "digests": {
+     "blake2b_256": "20d74a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9",
+     "md5": "221a310cb352d8678b051da78b3ca52c",
+     "sha256": "dd0c44c089d16453e8ae31a3877a0054d7a2314caaa81f5e0541b9b1734b2377"
+    },
+    "filename": "mcp-2.3.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "221a310cb352d8678b051da78b3ca52c",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 368664,
+    "upload_time": "2026-10-02T22:06:52",
+    "upload_time_iso_8601": "2026-10-02T22:06:52.119073Z",
+    "url": "https://files.pythonhosted.org/packages/20/d7/4a2878f128df729db3ca04e71bfce26405cc2e0c9ebe19c592feeb4c61b9/mcp-2.3.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "9d8de0d339616f4810e9051d4aba6887afab289ab1f81875fe908b606cdfd0e3",
+     "md5": "aa30d59f171a66c4b1251f8390021eb3",
+     "sha256": "8b147a50441cf059dc88c684e0aeed3687f0aa0f39c6cde7b90330effd2b34d8"
+    },
+    "filename": "mcp-2.3.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "aa30d59f171a66c4b1251f8390021eb3",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 4171955,
+    "upload_time": "2026-10-02T22:06:56",
+    "upload_time_iso_8601": "2026-10-02T22:06:56.091381Z",
+    "url": "https://files.pythonhosted.org/packages/9d/8d/e0d339616f4810e9051d4aba6887afab289ab1f81875fe908b606cdfd0e3/mcp-2.3.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/mcp/2.3.0/json"
+}

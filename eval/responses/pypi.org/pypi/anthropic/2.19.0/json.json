@@ -1,0 +1,139 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Anthropic <support@anthropic.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: OS Independent",
+    "Operating System :: POSIX",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": "Apache-2.0",
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "anthropic",
+   "package_url": "https://pypi.org/project/anthropic/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/anthropic/",
+   "project_urls": {
+    "Homepage": "https://github.com/anthropics/anthropic-sdk-python",
+    "Repository": "https://github.com/anthropics/anthropic-sdk-python"
+   },
+   "provides_extra": [
+    "aiohttp",
+    "aws",
+    "bedrock",
+    "google-cloud",
+    "mcp",
+    "vertex",
+    "webhooks"
+   ],
+   "release_url": "https://pypi.org/project/anthropic/2.19.0/",
+   "requires_dist": [
+    "anyio<5,>=4.1.0",
+    "docstring-parser<1,>=0.15",
+    "httpx2<3,>=2.0.0",
+    "jiter<1,>=0.4.0",
+    "opentelemetry-api<2,>=1.1.0",
+    "pydantic<3,>=1.10.0",
+    "sniffio<2,>=1",
+    "typing-extensions<5,>=4.14",
+    "aiohttp<4,>=3.10.0; extra == \"aiohttp\"",
+    "boto3<2,>=1.28.57; extra == \"aws\"",
+    "botocore<2,>=1.31.57; extra == \"aws\"",
+    "boto3<2,>=1.28.57; extra == \"bedrock\"",
+    "botocore<2,>=1.31.57; extra == \"bedrock\"",
+    "google-auth[requests]<3,>=2; extra == \"google-cloud\"",
+    "mcp<3,>=1.0; python_version >= \"3.10\" and extra == \"mcp\"",
+    "google-auth[requests]<3,>=2; extra == \"vertex\"",
+    "standardwebhooks<2,>=1.0.1; extra == \"webhooks\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "The official Python library for the anthropic API",
+   "version": "2.19.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 44851152,
+  "ownership": {
+   "organization": "Anthropic",
+   "roles": []
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "b058b8076e13ec95f51dbbc784b7c258040c63dbf38421536bd29271032ef342"
+    },
+    "digests": {
+     "blake2b_256": "9b04f62f97d2bb546f2f8c7210aae7be041288515e9b438902f694d929dd36c8",
+     "md5": "9592a29a4254f1ddc6775c089fafdf93",
+     "sha256": "b17f45259afcfe1ae0332833c48769ad793487ace46404fb18718bb8ecd98014"
+    },
+    "filename": "anthropic-2.19.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "9592a29a4254f1ddc6775c089fafdf93",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 3035431,
+    "upload_time": "2026-12-09T18:49:56",
+    "upload_time_iso_8601": "2026-12-09T18:49:56.033196Z",
+    "url": "https://files.pythonhosted.org/packages/9b/04/f62f97d2bb546f2f8c7210aae7be041288515e9b438902f694d929dd36c8/anthropic-2.19.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "2a64c755df4625c539ca1b37755cecc5a1ad15c6ec65275d80fbf26aea3723e8",
+     "md5": "b12b36e62565f6a380f3f405b0c8de40",
+     "sha256": "05bdc16b62ba850d11b9ba94caa02b357e43a672fd7c035ea0c64e7209a299a1"
+    },
+    "filename": "anthropic-2.19.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "b12b36e62565f6a380f3f405b0c8de40",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 2320147,
+    "upload_time": "2026-12-09T18:49:58",
+    "upload_time_iso_8601": "2026-12-09T18:49:58.138792Z",
+    "url": "https://files.pythonhosted.org/packages/2a/64/c755df4625c539ca1b37755cecc5a1ad15c6ec65275d80fbf26aea3723e8/anthropic-2.19.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/anthropic/2.19.0/json"
+}

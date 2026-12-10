@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for langchain_openai-1.8.8-py3-none-any.whl"
+ },
+ "retrieved": "2026-12-10",
+ "status": 404,
+ "url": "https://pypi.org/integrity/langchain-openai/1.8.8/langchain_openai-1.8.8-py3-none-any.whl/provenance"
+}

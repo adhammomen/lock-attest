@@ -115,7 +115,7 @@
    "yanked": false,
    "yanked_reason": null
   },
-  "last_serial": 41440723,
+  "last_serial": 44871301,
   "ownership": {
    "organization": "LiteLLM",
    "roles": []
@@ -167,7 +167,7 @@
    }
   ]
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 200,
  "url": "https://pypi.org/pypi/litellm/1.83.0/json"
 }

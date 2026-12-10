@@ -1,0 +1,165 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": "MIT",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "langchain",
+   "package_url": "https://pypi.org/project/langchain/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/langchain/",
+   "project_urls": {
+    "Changelog": "https://github.com/langchain-ai/langchain/releases?q=tag%3A%22langchain%3D%3D1%22",
+    "Documentation": "https://reference.langchain.com/python/langchain/langchain/",
+    "Homepage": "https://docs.langchain.com/",
+    "Issues": "https://github.com/langchain-ai/langchain/issues",
+    "Reddit": "https://www.reddit.com/r/LangChain/",
+    "Repository": "https://github.com/langchain-ai/langchain",
+    "Slack": "https://www.langchain.com/join-community",
+    "Twitter": "https://x.com/langchain_oss"
+   },
+   "provides_extra": [
+    "anthropic",
+    "aws",
+    "azure-ai",
+    "baseten",
+    "community",
+    "deepseek",
+    "fireworks",
+    "google-genai",
+    "google-vertexai",
+    "groq",
+    "huggingface",
+    "mcp",
+    "meta",
+    "mistralai",
+    "ollama",
+    "openai",
+    "perplexity",
+    "together",
+    "xai"
+   ],
+   "release_url": "https://pypi.org/project/langchain/1.5.3/",
+   "requires_dist": [
+    "langchain-core<2.0.0,>=1.8.0",
+    "langgraph<1.4.0,>=1.2.16",
+    "pydantic>=2.7.4",
+    "langchain-anthropic; extra == \"anthropic\"",
+    "langchain-aws; extra == \"aws\"",
+    "langchain-azure-ai; extra == \"azure-ai\"",
+    "langchain-baseten>=0.2.0; extra == \"baseten\"",
+    "langchain-community; extra == \"community\"",
+    "langchain-deepseek; extra == \"deepseek\"",
+    "langchain-fireworks; extra == \"fireworks\"",
+    "langchain-google-genai; extra == \"google-genai\"",
+    "langchain-google-vertexai; extra == \"google-vertexai\"",
+    "langchain-groq; extra == \"groq\"",
+    "langchain-huggingface; extra == \"huggingface\"",
+    "fastmcp>=4.0.11; extra == \"mcp\"",
+    "langchain-meta; extra == \"meta\"",
+    "langchain-mistralai; extra == \"mistralai\"",
+    "langchain-ollama; extra == \"ollama\"",
+    "langchain-openai; extra == \"openai\"",
+    "langchain-perplexity; extra == \"perplexity\"",
+    "langchain-together; extra == \"together\"",
+    "langchain-xai; extra == \"xai\""
+   ],
+   "requires_python": "<4.0.0,>=3.11.0",
+   "summary": "Building applications with LLMs through composability",
+   "version": "1.5.3",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 44811410,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "langchain"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d6024f480c6c0050835de6b6c1e44d513b824b3bd4e218729f7deaf263eb65d3"
+    },
+    "digests": {
+     "blake2b_256": "089d61bb12a4232422069128f3406f6c9900c597c7f77f0215a0686750e0a312",
+     "md5": "25656647fffa30994524111148bb0f20",
+     "sha256": "1667761cabba66ec08550bf18bf748c06a06bbe0a99dea4aeb056a784a0495ab"
+    },
+    "filename": "langchain-1.5.3-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "25656647fffa30994524111148bb0f20",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": "<4.0.0,>=3.11.0",
+    "size": 177520,
+    "upload_time": "2026-12-09T02:15:38",
+    "upload_time_iso_8601": "2026-12-09T02:15:38.255317Z",
+    "url": "https://files.pythonhosted.org/packages/08/9d/61bb12a4232422069128f3406f6c9900c597c7f77f0215a0686750e0a312/langchain-1.5.3-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "8056ef1446b1dc88115a6153110826fd83d93c2c3d80eeaba626c089308426dc",
+     "md5": "afd15a7fb83e3b615d5758df9b0711cd",
+     "sha256": "2d72f59277c82b83a679bf4f3f9929e9e20600cfd7362fd81eea3d644f134077"
+    },
+    "filename": "langchain-1.5.3.tar.gz",
+    "has_sig": false,
+    "md5_digest": "afd15a7fb83e3b615d5758df9b0711cd",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": "<4.0.0,>=3.11.0",
+    "size": 725656,
+    "upload_time": "2026-12-09T02:15:39",
+    "upload_time_iso_8601": "2026-12-09T02:15:39.981369Z",
+    "url": "https://files.pythonhosted.org/packages/80/56/ef1446b1dc88115a6153110826fd83d93c2c3d80eeaba626c089308426dc/langchain-1.5.3.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/langchain/1.5.3/json"
+}

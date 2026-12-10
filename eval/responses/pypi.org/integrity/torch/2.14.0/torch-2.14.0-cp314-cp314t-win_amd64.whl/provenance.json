@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for torch-2.14.0-cp314-cp314t-win_amd64.whl"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/torch/2.14.0/torch-2.14.0-cp314-cp314t-win_amd64.whl/provenance"
-}

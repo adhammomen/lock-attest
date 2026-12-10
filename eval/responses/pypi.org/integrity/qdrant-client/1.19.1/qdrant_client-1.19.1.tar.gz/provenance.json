@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for qdrant_client-1.19.1.tar.gz"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/qdrant-client/1.19.1/qdrant_client-1.19.1.tar.gz/provenance"
-}

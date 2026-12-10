@@ -1,0 +1,153 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Google LLC <googleapis-packages@google.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Internet",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": [
+    "License-File"
+   ],
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "Apache-2.0",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "google-genai",
+   "package_url": "https://pypi.org/project/google-genai/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/google-genai/",
+   "project_urls": {
+    "Homepage": "https://github.com/googleapis/python-genai"
+   },
+   "provides_extra": [
+    "aiohttp",
+    "httpx",
+    "httpx2",
+    "local-tokenizer",
+    "local-tokenizer-transformers",
+    "pillow",
+    "pyopenssl"
+   ],
+   "release_url": "https://pypi.org/project/google-genai/3.9.0/",
+   "requires_dist": [
+    "anyio<5.0.0,>=4.8.0",
+    "google-auth[requests]<3.0.0,>=2.56.0",
+    "httpx2<3.0.0,>=2.0.0",
+    "pydantic<3.0.0,>=2.12.5",
+    "requests<3.0.0,>=2.28.1",
+    "tenacity<9.2.0,>=8.2.3",
+    "websockets<18.0,>=13.0.0",
+    "typing-extensions<5.0.0,>=4.14.0",
+    "distro<2,>=1.7.0",
+    "sniffio",
+    "aiohttp<4.0.0,>=3.10.11; extra == \"aiohttp\"",
+    "httpx<1.0.0,>=0.28.1; extra == \"httpx\"",
+    "sentencepiece>=0.2.0; extra == \"local-tokenizer\"",
+    "protobuf; extra == \"local-tokenizer\"",
+    "sentencepiece>=0.2.0; extra == \"local-tokenizer-transformers\"",
+    "protobuf; extra == \"local-tokenizer-transformers\"",
+    "pillow; extra == \"local-tokenizer-transformers\"",
+    "torch; extra == \"local-tokenizer-transformers\"",
+    "torchvision; extra == \"local-tokenizer-transformers\"",
+    "transformers; extra == \"local-tokenizer-transformers\"",
+    "pillow; extra == \"pillow\"",
+    "pyopenssl; extra == \"pyopenssl\""
+   ],
+   "requires_python": ">=3.11",
+   "summary": "GenAI Python SDK",
+   "version": "3.9.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 44864343,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "vertex_ai"
+    },
+    {
+     "role": "Maintainer",
+     "user": "gcloudpypi"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "a87a6bc882aadc6d622d4ee987eca3ecb572fb48c6079b186688adc4a749e05f"
+    },
+    "digests": {
+     "blake2b_256": "3dd293b4b34172ac771aa2dc3908f2f752fc9ca4a33828ad376964120ece275e",
+     "md5": "722385bc6e3d5af691c5891e17285008",
+     "sha256": "d5366ff26f7849b3c3eaa65b3f2bc9ae8c0c81fee23ed4c1d1dc9e3e5cb9fae9"
+    },
+    "filename": "google_genai-3.9.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "722385bc6e3d5af691c5891e17285008",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.11",
+    "size": 1538904,
+    "upload_time": "2026-12-10T00:04:04",
+    "upload_time_iso_8601": "2026-12-10T00:04:04.419021Z",
+    "url": "https://files.pythonhosted.org/packages/3d/d2/93b4b34172ac771aa2dc3908f2f752fc9ca4a33828ad376964120ece275e/google_genai-3.9.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "5e9c812fd7b95ce5d8f9ce30cb1bb0e53d5fb3a9d0dca9f5a88123054a026f3c",
+     "md5": "2e345a3b3fcfb39669ef1cf05c82937f",
+     "sha256": "959cf5e51d1efd1546d689b764a59a01149ce64264bbfc08289de05035e48b44"
+    },
+    "filename": "google_genai-3.9.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "2e345a3b3fcfb39669ef1cf05c82937f",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.11",
+    "size": 925263,
+    "upload_time": "2026-12-10T00:04:06",
+    "upload_time_iso_8601": "2026-12-10T00:04:06.397093Z",
+    "url": "https://files.pythonhosted.org/packages/5e/9c/812fd7b95ce5d8f9ce30cb1bb0e53d5fb3a9d0dca9f5a88123054a026f3c/google_genai-3.9.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/google-genai/3.9.0/json"
+}

@@ -1,0 +1,188 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "The HuggingFace team",
+   "author_email": "benjamin@huggingface.co",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": [
+    "Author",
+    "Author-Email",
+    "Classifier",
+    "Description",
+    "Description-Content-Type",
+    "Home-Page",
+    "Keywords",
+    "License",
+    "Provides-Extra",
+    "Requires-Dist",
+    "Requires-Python",
+    "Summary"
+   ],
+   "home_page": "https://github.com/huggingface/peft",
+   "keywords": "deep learning",
+   "license": "Apache",
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "peft",
+   "package_url": "https://pypi.org/project/peft/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/peft/",
+   "project_urls": {
+    "Homepage": "https://github.com/huggingface/peft"
+   },
+   "provides_extra": [
+    "quality",
+    "docs-specific",
+    "dev",
+    "test"
+   ],
+   "release_url": "https://pypi.org/project/peft/0.22.0/",
+   "requires_dist": [
+    "numpy>=1.17",
+    "packaging>=20.0",
+    "psutil",
+    "pyyaml",
+    "torch>=1.13.0",
+    "transformers",
+    "tqdm",
+    "accelerate>=0.21.0",
+    "safetensors",
+    "huggingface_hub>=0.25.0",
+    "black; extra == \"quality\"",
+    "hf-doc-builder; extra == \"quality\"",
+    "ruff==0.16.4; extra == \"quality\"",
+    "griffe; extra == \"quality\"",
+    "black; extra == \"docs-specific\"",
+    "requests; extra == \"docs-specific\"",
+    "hf-doc-builder; extra == \"docs-specific\"",
+    "black; extra == \"dev\"",
+    "hf-doc-builder; extra == \"dev\"",
+    "ruff==0.16.4; extra == \"dev\"",
+    "griffe; extra == \"dev\"",
+    "black; extra == \"dev\"",
+    "requests; extra == \"dev\"",
+    "hf-doc-builder; extra == \"dev\"",
+    "black; extra == \"test\"",
+    "hf-doc-builder; extra == \"test\"",
+    "ruff==0.16.4; extra == \"test\"",
+    "griffe; extra == \"test\"",
+    "black; extra == \"test\"",
+    "requests; extra == \"test\"",
+    "hf-doc-builder; extra == \"test\"",
+    "pytest; extra == \"test\"",
+    "pytest-cov; extra == \"test\"",
+    "pytest-xdist; extra == \"test\"",
+    "parameterized; extra == \"test\"",
+    "datasets; extra == \"test\"",
+    "diffusers; extra == \"test\"",
+    "scipy; extra == \"test\"",
+    "scikit-learn; extra == \"test\"",
+    "protobuf; extra == \"test\"",
+    "sentencepiece; extra == \"test\"",
+    "torchvision; extra == \"test\""
+   ],
+   "requires_python": ">=3.11.0",
+   "summary": "Parameter-Efficient Fine-Tuning (PEFT)",
+   "version": "0.22.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 43887614,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "benjaminbossan"
+    },
+    {
+     "role": "Owner",
+     "user": "lysandre"
+    },
+    {
+     "role": "Owner",
+     "user": "pypinemo"
+    },
+    {
+     "role": "Maintainer",
+     "user": "spsayakpaul"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "91bdb53e3ba97a54065d82afd56914367e1b12ea9550a5ab693ac6ffea3fb2d7"
+    },
+    "digests": {
+     "blake2b_256": "60f2107e752b64f5636ff92aed4010bad2448d9dd15d9fcf6c1c01b1075dfd76",
+     "md5": "5d6bb9d355c89fb1cb708b422b4035c1",
+     "sha256": "397f09710e3e1b6ad730211468839aa271732b51a50e99d4f44f2a6e8d9a9f0b"
+    },
+    "filename": "peft-0.22.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "5d6bb9d355c89fb1cb708b422b4035c1",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.11.0",
+    "size": 886740,
+    "upload_time": "2026-11-19T14:55:39",
+    "upload_time_iso_8601": "2026-11-19T14:55:39.080205Z",
+    "url": "https://files.pythonhosted.org/packages/60/f2/107e752b64f5636ff92aed4010bad2448d9dd15d9fcf6c1c01b1075dfd76/peft-0.22.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "1447277ac750804eb771f8b7d3126870c01bb1270121b63e5b0a12e6e19b8fe4",
+     "md5": "e1335d5ea400bbdc8b438d3aa5616c33",
+     "sha256": "e7fca396b98e6c1b0b02538e45efd84875c4d0d074c29c837e372cd7c845647a"
+    },
+    "filename": "peft-0.22.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "e1335d5ea400bbdc8b438d3aa5616c33",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.11.0",
+    "size": 1108661,
+    "upload_time": "2026-11-19T14:55:41",
+    "upload_time_iso_8601": "2026-11-19T14:55:41.595181Z",
+    "url": "https://files.pythonhosted.org/packages/14/47/277ac750804eb771f8b7d3126870c01bb1270121b63e5b0a12e6e19b8fe4/peft-0.22.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/peft/0.22.0/json"
+}

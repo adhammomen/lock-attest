@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for cohere-7.3.2.tar.gz"
+ },
+ "retrieved": "2026-12-10",
+ "status": 404,
+ "url": "https://pypi.org/integrity/cohere/7.3.2/cohere-7.3.2.tar.gz/provenance"
+}

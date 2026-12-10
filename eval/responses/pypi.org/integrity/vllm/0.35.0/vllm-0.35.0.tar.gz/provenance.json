@@ -1,0 +1,9 @@
+{
+ "accept": "application/vnd.pypi.integrity.v1+json",
+ "json": {
+  "message": "No provenance available for vllm-0.35.0.tar.gz"
+ },
+ "retrieved": "2026-12-10",
+ "status": 404,
+ "url": "https://pypi.org/integrity/vllm/0.35.0/vllm-0.35.0.tar.gz/provenance"
+}

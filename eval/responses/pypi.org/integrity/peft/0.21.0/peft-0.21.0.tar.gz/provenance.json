@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for peft-0.21.0.tar.gz"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/peft/0.21.0/peft-0.21.0.tar.gz/provenance"
-}

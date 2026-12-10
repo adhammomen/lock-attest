@@ -3,7 +3,7 @@
  "json": {
   "message": "No provenance available for safetensors-0.8.0-cp310-abi3-win_amd64.whl"
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 404,
  "url": "https://pypi.org/integrity/safetensors/0.8.0/safetensors-0.8.0-cp310-abi3-win_amd64.whl/provenance"
 }

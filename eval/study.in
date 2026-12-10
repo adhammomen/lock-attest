@@ -1,57 +1,57 @@
 # The packages the study checks. Chosen by hand, by category, before anything was recorded:
 # the direct dependencies a Python LLM application most often names. It is a named list, not a
 # sample, so its coverage numbers describe these releases and nothing wider.
-# Version: the release PyPI reported as current (info.version) when this list was written,
-# 2026-09-26. That lookup is not among the recordings, so `study.py --check` does not re-verify it.
+# Version: the release PyPI reported as current (info.version) when this list was last refreshed,
+# 2026-12-10. That lookup is not among the recordings, so `study.py --check` does not re-verify it.
 # `## <category>` lines group the table in results/coverage.md.
 
 ## Model provider SDKs
-openai==3.19.2
-anthropic==1.8.0
-google-genai==2.25.0
-mistralai==2.10.1
-cohere==7.1.1
+openai==3.66.0
+anthropic==2.19.0
+google-genai==3.9.0
+mistralai==3.11.0
+cohere==7.3.2
 groq==1.7.0
-ollama==0.6.2
+ollama==0.6.5
 
 ## Orchestration and agent frameworks
-langchain==1.4.2
-langchain-core==1.6.5
-langchain-openai==1.6.6
-langgraph==1.2.12
-llama-index-core==0.14.25
-litellm==1.102.1
-dspy==3.4.0
-instructor==1.17.0
-pydantic-ai==2.51.0
-crewai==1.15.22
-mcp==2.2.0
-openai-agents==0.22.3
+langchain==1.5.3
+langchain-core==1.9.3
+langchain-openai==1.8.8
+langgraph==1.3.1
+llama-index-core==0.14.26
+litellm==1.113.1
+dspy==3.5.0
+instructor==1.18.0
+pydantic-ai==2.80.0
+crewai==1.15.51
+mcp==2.3.0
+openai-agents==0.27.0
 
 ## Hugging Face stack
-transformers==5.17.0
-huggingface-hub==2.0.0
-tokenizers==0.23.2
+transformers==5.27.0
+huggingface-hub==2.7.0
+tokenizers==0.23.3
 safetensors==0.8.0
-accelerate==1.15.0
-datasets==5.0.1
-sentence-transformers==6.1.0
-peft==0.21.0
-diffusers==0.40.0
+accelerate==1.16.0
+datasets==5.2.0
+sentence-transformers==6.3.0
+peft==0.22.0
+diffusers==0.43.0
 
 ## Numerical and ML core
-numpy==2.5.3
+numpy==2.5.5
 scipy==1.18.1
-scikit-learn==1.9.1
-pandas==3.0.6
-torch==2.14.0
+scikit-learn==1.10.0
+pandas==3.1.2
+torch==2.15.0
 tiktoken==0.14.0
-pydantic==2.13.5
+pydantic==2.14.4
 
 ## Serving and retrieval
-vllm==0.30.0
-fastapi==0.141.1
+vllm==0.35.0
+fastapi==0.166.0
 chromadb==1.5.9
-qdrant-client==1.19.1
-pinecone==10.0.0
-faiss-cpu==1.15.1
+qdrant-client==1.20.0
+pinecone==10.3.0
+faiss-cpu==1.16.1

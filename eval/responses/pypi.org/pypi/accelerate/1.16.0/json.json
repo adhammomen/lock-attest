@@ -1,0 +1,221 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": "The Hugging Face team",
+   "author_email": "transformers@huggingface.co",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": [
+    "Author",
+    "Author-Email",
+    "Classifier",
+    "Description",
+    "Description-Content-Type",
+    "Home-Page",
+    "Keywords",
+    "License",
+    "License-File",
+    "Provides-Extra",
+    "Requires-Dist",
+    "Requires-Python",
+    "Summary"
+   ],
+   "home_page": "https://github.com/huggingface/accelerate",
+   "keywords": "deep learning",
+   "license": "Apache",
+   "license_expression": null,
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "accelerate",
+   "package_url": "https://pypi.org/project/accelerate/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/accelerate/",
+   "project_urls": {
+    "Homepage": "https://github.com/huggingface/accelerate"
+   },
+   "provides_extra": [
+    "quality",
+    "docs",
+    "test-prod",
+    "test-dev",
+    "testing",
+    "deepspeed",
+    "rich",
+    "test-fp8",
+    "test-trackers",
+    "dev",
+    "sagemaker"
+   ],
+   "release_url": "https://pypi.org/project/accelerate/1.16.0/",
+   "requires_dist": [
+    "numpy>=1.17",
+    "packaging>=20.0",
+    "psutil",
+    "pyyaml",
+    "torch>=2.6.0",
+    "huggingface_hub>=0.21.0",
+    "safetensors>=0.4.3",
+    "ruff==0.13.1; extra == \"quality\"",
+    "pytest>=7.2.0; extra == \"test-prod\"",
+    "pytest-xdist; extra == \"test-prod\"",
+    "pytest-subtests; extra == \"test-prod\"",
+    "parameterized; extra == \"test-prod\"",
+    "pytest-order; extra == \"test-prod\"",
+    "datasets; extra == \"test-dev\"",
+    "diffusers; extra == \"test-dev\"",
+    "evaluate; extra == \"test-dev\"",
+    "peft; extra == \"test-dev\"",
+    "torchdata>=0.8.0; extra == \"test-dev\"",
+    "transformers; extra == \"test-dev\"",
+    "scipy; extra == \"test-dev\"",
+    "scikit-learn; extra == \"test-dev\"",
+    "tqdm; extra == \"test-dev\"",
+    "bitsandbytes; extra == \"test-dev\"",
+    "timm; extra == \"test-dev\"",
+    "pytest>=7.2.0; extra == \"testing\"",
+    "pytest-xdist; extra == \"testing\"",
+    "pytest-subtests; extra == \"testing\"",
+    "parameterized; extra == \"testing\"",
+    "pytest-order; extra == \"testing\"",
+    "datasets; extra == \"testing\"",
+    "diffusers; extra == \"testing\"",
+    "evaluate; extra == \"testing\"",
+    "peft; extra == \"testing\"",
+    "torchdata>=0.8.0; extra == \"testing\"",
+    "transformers; extra == \"testing\"",
+    "scipy; extra == \"testing\"",
+    "scikit-learn; extra == \"testing\"",
+    "tqdm; extra == \"testing\"",
+    "bitsandbytes; extra == \"testing\"",
+    "timm; extra == \"testing\"",
+    "deepspeed; extra == \"deepspeed\"",
+    "rich; extra == \"rich\"",
+    "torchao; extra == \"test-fp8\"",
+    "wandb; extra == \"test-trackers\"",
+    "tensorboard; extra == \"test-trackers\"",
+    "dvclive; extra == \"test-trackers\"",
+    "matplotlib; extra == \"test-trackers\"",
+    "swanlab[dashboard]; extra == \"test-trackers\"",
+    "trackio; extra == \"test-trackers\"",
+    "ruff==0.13.1; extra == \"dev\"",
+    "pytest>=7.2.0; extra == \"dev\"",
+    "pytest-xdist; extra == \"dev\"",
+    "pytest-subtests; extra == \"dev\"",
+    "parameterized; extra == \"dev\"",
+    "pytest-order; extra == \"dev\"",
+    "datasets; extra == \"dev\"",
+    "diffusers; extra == \"dev\"",
+    "evaluate; extra == \"dev\"",
+    "peft; extra == \"dev\"",
+    "torchdata>=0.8.0; extra == \"dev\"",
+    "transformers; extra == \"dev\"",
+    "scipy; extra == \"dev\"",
+    "scikit-learn; extra == \"dev\"",
+    "tqdm; extra == \"dev\"",
+    "bitsandbytes; extra == \"dev\"",
+    "timm; extra == \"dev\"",
+    "rich; extra == \"dev\"",
+    "sagemaker; extra == \"sagemaker\""
+   ],
+   "requires_python": ">=3.11.0",
+   "summary": "Accelerate",
+   "version": "1.16.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 43752052,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "Thomwolf"
+    },
+    {
+     "role": "Owner",
+     "user": "lysandre"
+    },
+    {
+     "role": "Maintainer",
+     "user": "muellerzr"
+    },
+    {
+     "role": "Maintainer",
+     "user": "sunmarc"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "101afd7390757aeb7dbd8fdf487dbf5da755fe2ab7ce41dc9f245b55d42a8d82"
+    },
+    "digests": {
+     "blake2b_256": "298ed77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7",
+     "md5": "bb5bcb41cb219b0f790d70e8fae31398",
+     "sha256": "180885b6d7b05a19dc2dd6f722c5ce930f615e81e9e5f79d3ca910ddb9e6859e"
+    },
+    "filename": "accelerate-1.16.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "bb5bcb41cb219b0f790d70e8fae31398",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.11.0",
+    "size": 389390,
+    "upload_time": "2026-11-16T21:00:36",
+    "upload_time_iso_8601": "2026-11-16T21:00:36.979651Z",
+    "url": "https://files.pythonhosted.org/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "62dd14c28a3918ae4d3e40d87e2edcb8737731e52c57f28f0980bb780f50dad6",
+     "md5": "983bd5b4c7b90e3c09be53b84c7f0e6e",
+     "sha256": "43c446b9affb145220946a63fe32e14e968fcfca645d25b5f1f3fdbc375657ae"
+    },
+    "filename": "accelerate-1.16.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "983bd5b4c7b90e3c09be53b84c7f0e6e",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.11.0",
+    "size": 424969,
+    "upload_time": "2026-11-16T21:00:38",
+    "upload_time_iso_8601": "2026-11-16T21:00:38.494879Z",
+    "url": "https://files.pythonhosted.org/packages/62/dd/14c28a3918ae4d3e40d87e2edcb8737731e52c57f28f0980bb780f50dad6/accelerate-1.16.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/accelerate/1.16.0/json"
+}

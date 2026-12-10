@@ -35,14 +35,14 @@ def test_readme_table_is_the_page_table() -> None:
 def test_every_number_is_regenerated(tmp_path: Path, capsys: Any) -> None:
     # Change one count on a copy of the page: --check must fail and show the line.
     page = PAGE.read_text(encoding="utf-8")
-    edited = page.replace("| `attested` | 12 (29.3%)", "| `attested` | 13 (31.7%)", 1)
+    edited = page.replace("| `attested` | 13 (31.7%)", "| `attested` | 14 (34.1%)", 1)
     assert edited != page
     out = tmp_path / "coverage.md"
     out.write_text(edited, encoding="utf-8")
     assert study.main(["--check", "--output", str(out)]) == 1
     printed = capsys.readouterr().out
-    assert "-| `attested` | 13 (31.7%)" in printed
-    assert "+| `attested` | 12 (29.3%)" in printed
+    assert "-| `attested` | 14 (34.1%)" in printed
+    assert "+| `attested` | 13 (31.7%)" in printed
 
 
 @pytest.fixture
@@ -70,7 +70,7 @@ def test_a_missing_recording_is_unverifiable_and_fails_the_check(
     out = tmp_path / "coverage.md"
     assert study.main(["--responses", str(responses), "--output", str(out)]) == 0
     page = out.read_text(encoding="utf-8")
-    assert "| pandas | 3.0.6 | 58 | mixed: 57 attested, 1 unverifiable | `mixed` |" in page
-    assert "| `unattested` | 25 (61.0%) | 188 (42.2%) |" in page
+    assert "| pandas | 3.1.2 | 58 | mixed: 57 attested, 1 unverifiable | `mixed` |" in page
+    assert "| `unattested` | 23 (56.1%) | 167 (37.0%) |" in page
     capsys.readouterr()
     assert study.main(["--check", "--responses", str(responses)]) == 1

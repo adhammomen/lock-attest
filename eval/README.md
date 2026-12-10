@@ -5,11 +5,11 @@ the repository their metadata names? The answer is in [`results/coverage.md`](re
 
 - `study.in`: the package list, the rule used to choose it, and the pinned versions.
 - `locks/study.txt`: the hashed lock of those releases, made with
-  `uv pip compile --generate-hashes --no-deps --universal --python-version 3.12 --exclude-newer 2026-09-26T00:00:00Z` (uv 0.12.19).
+  `uv pip compile --generate-hashes --no-deps --universal --python-version 3.12 --exclude-newer 2026-12-11T00:00:00Z` (uv 0.13.14).
   It pins every file of each release, not only one platform's.
 - `locks/litellm-*.txt`: one lock per litellm release around the March 2026 incident. A
   requirements file cannot pin two versions of one package, so each release has its own lock.
-- `responses/`: PyPI's answers, recorded on 2026-09-27. They are snapshots: each file holds the
+- `responses/`: PyPI's answers, recorded on 2026-12-10. They are snapshots: each file holds the
   request URL, the `Accept` header, the status, the retrieval date and the body. The recorder
   leaves out the release fields nothing reads (`info.description`, the download counts,
   `vulnerabilities`) and lists them under `dropped`.

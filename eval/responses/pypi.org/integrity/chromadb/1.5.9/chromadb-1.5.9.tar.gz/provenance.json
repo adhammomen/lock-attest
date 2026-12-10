@@ -3,7 +3,7 @@
  "json": {
   "message": "No provenance available for chromadb-1.5.9.tar.gz"
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 404,
  "url": "https://pypi.org/integrity/chromadb/1.5.9/chromadb-1.5.9.tar.gz/provenance"
 }

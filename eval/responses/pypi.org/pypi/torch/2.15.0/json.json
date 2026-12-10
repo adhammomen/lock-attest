@@ -1,0 +1,820 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "PyTorch Team <packages@pytorch.org>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": "pytorch, machine learning",
+   "license": null,
+   "license_expression": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib",
+   "license_files": [
+    "LICENSE",
+    "third_party/aiter/3rdparty/composable_kernel/LICENSE",
+    "third_party/aiter/LICENSE",
+    "third_party/composable_kernel/LICENSE",
+    "third_party/concurrentqueue/moodycamel/LICENSE.md",
+    "third_party/cpp-httplib/LICENSE",
+    "third_party/cpuinfo/deps/clog/LICENSE",
+    "third_party/cpuinfo/LICENSE",
+    "third_party/cudnn_frontend/LICENSE-MIT.txt",
+    "third_party/cudnn_frontend/LICENSE.txt",
+    "third_party/cudnn_frontend/python/cudnn/moe_ep/_megamoe_backend/cutedsl_src/LICENSE.Apache-2.0",
+    "third_party/cutlass/LICENSE.txt",
+    "third_party/fbgemm/external/asmjit/LICENSE.md",
+    "third_party/fbgemm/external/composable_kernel/LICENSE",
+    "third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE",
+    "third_party/fbgemm/external/cpuinfo/LICENSE",
+    "third_party/fbgemm/external/cutlass/LICENSE.txt",
+    "third_party/fbgemm/LICENSE",
+    "third_party/flash-attention/csrc/composable_kernel/LICENSE",
+    "third_party/flash-attention/csrc/cutlass/LICENSE.txt",
+    "third_party/flash-attention/flash_attn/cute/LICENSE",
+    "third_party/flash-attention/LICENSE",
+    "third_party/flash-attention/third_party/aiter/3rdparty/composable_kernel/LICENSE",
+    "third_party/flash-attention/third_party/aiter/LICENSE",
+    "third_party/flatbuffers/LICENSE",
+    "third_party/fmt/LICENSE",
+    "third_party/FP16/LICENSE",
+    "third_party/FXdiv/LICENSE",
+    "third_party/gemmlowp/gemmlowp/LICENSE",
+    "third_party/gloo/gloo/transport/uv/LICENSE.uvw",
+    "third_party/gloo/LICENSE",
+    "third_party/ideep/LICENSE",
+    "third_party/ideep/mkl-dnn/LICENSE",
+    "third_party/ideep/mkl-dnn/third_party/ittnotify/LICENSE.BSD",
+    "third_party/ideep/mkl-dnn/third_party/opencl/LICENSE",
+    "third_party/kineto/libkineto/third_party/dynolog_headers/LICENSE",
+    "third_party/kineto/LICENSE",
+    "third_party/llvm-openmp/LICENSE.txt",
+    "third_party/mimalloc/LICENSE",
+    "third_party/miniz-3.0.2/LICENSE",
+    "third_party/mslk/external/composable_kernel/LICENSE",
+    "third_party/mslk/external/cutlass/LICENSE.txt",
+    "third_party/mslk/LICENSE",
+    "third_party/mslk/mslk/attention/flash_attn/LICENSE",
+    "third_party/nlohmann/LICENSE.MIT",
+    "third_party/NNPACK/LICENSE",
+    "third_party/NVTX/LICENSE.txt",
+    "third_party/onnx/LICENSE",
+    "third_party/perfetto/LICENSE",
+    "third_party/pocketfft/LICENSE.md",
+    "third_party/protobuf/LICENSE",
+    "third_party/psimd/LICENSE",
+    "third_party/pthreadpool/LICENSE",
+    "third_party/pybind11/LICENSE",
+    "third_party/sleef/LICENSE.txt",
+    "third_party/tensorpipe/LICENSE.txt",
+    "third_party/tensorpipe/third_party/libnop/LICENSE",
+    "third_party/tensorpipe/third_party/libuv/LICENSE",
+    "third_party/tensorpipe/third_party/libuv/LICENSE-extra",
+    "third_party/VulkanMemoryAllocator/LICENSE.txt",
+    "third_party/XNNPACK/LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "torch",
+   "package_url": "https://pypi.org/project/torch/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/torch/",
+   "project_urls": {
+    "Documentation": "https://pytorch.org/docs",
+    "Forum": "https://discuss.pytorch.org",
+    "Homepage": "https://pytorch.org",
+    "Issue Tracker": "https://github.com/pytorch/pytorch/issues",
+    "Repository": "https://github.com/pytorch/pytorch"
+   },
+   "provides_extra": [
+    "optree",
+    "opt-einsum",
+    "pyyaml"
+   ],
+   "release_url": "https://pypi.org/project/torch/2.15.0/",
+   "requires_dist": [
+    "filelock",
+    "typing-extensions>=4.13.0",
+    "setuptools>=77.0.3",
+    "sympy>=1.13.3",
+    "networkx>=2.5.1",
+    "jinja2",
+    "fsspec>=0.8.5",
+    "cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == \"Linux\"",
+    "cuda-bindings<14,>=13.0.3; platform_system == \"Linux\" and python_version < \"3.15\"",
+    "nvidia-cudnn-cu13==9.26.0.51; platform_system == \"Linux\"",
+    "nvidia-cusparselt-cu13==0.8.1; platform_system == \"Linux\"",
+    "nvidia-nccl-cu13==2.30.7; platform_system == \"Linux\"",
+    "nvidia-nvshmem-cu13==3.7.2; platform_system == \"Linux\"",
+    "triton~=3.9.0; platform_system == \"Linux\" and python_version < \"3.16\"",
+    "optree>=0.13.0; extra == \"optree\"",
+    "opt-einsum>=3.3; extra == \"opt-einsum\"",
+    "pyyaml; extra == \"pyyaml\""
+   ],
+   "requires_python": ">=3.11",
+   "summary": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+   "version": "2.15.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 42872345,
+  "ownership": {
+   "organization": "meta-platforms",
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "atalman"
+    },
+    {
+     "role": "Owner",
+     "user": "malfet"
+    },
+    {
+     "role": "Owner",
+     "user": "seemethere"
+    },
+    {
+     "role": "Owner",
+     "user": "soumith"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "2da5fa947e2bbb072933f8c0ad5e02bd11126bcfc2b624fe234ac29a7b63600c",
+     "md5": "7ac4b39bc2f16a6bc6509c6d6394b6ec",
+     "sha256": "e808b63d616a43b326e1a5677d45a2e5babe7a8ce27edb03ddb48e7dd9b6d663"
+    },
+    "filename": "torch-2.15.0-cp311-cp311-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "7ac4b39bc2f16a6bc6509c6d6394b6ec",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 138527954,
+    "upload_time": "2026-10-28T15:16:30",
+    "upload_time_iso_8601": "2026-10-28T15:16:30.290742Z",
+    "url": "https://files.pythonhosted.org/packages/2d/a5/fa947e2bbb072933f8c0ad5e02bd11126bcfc2b624fe234ac29a7b63600c/torch-2.15.0-cp311-cp311-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "8c06439e6434bef959507463fa3fd21c580304f3798ea06ab3e932ef908cff1d",
+     "md5": "47b119edea4f5f9f6d9774e2de6a8ea0",
+     "sha256": "58ce2ebfb3430941353109a85be63ee8e941da22f13daa2c43344eeb51c81e06"
+    },
+    "filename": "torch-2.15.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "47b119edea4f5f9f6d9774e2de6a8ea0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 483605887,
+    "upload_time": "2026-10-28T15:16:55",
+    "upload_time_iso_8601": "2026-10-28T15:16:55.208419Z",
+    "url": "https://files.pythonhosted.org/packages/8c/06/439e6434bef959507463fa3fd21c580304f3798ea06ab3e932ef908cff1d/torch-2.15.0-cp311-cp311-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "067d57b7f46934e1148b436889e385693bfcb94ae047b3fe0b6015922e3b66f7",
+     "md5": "c2b2b5ac2ed13a023582ef8d027674ce",
+     "sha256": "48c2d861134c0b5697c7602cb5ffa68f62a2989fdcd1717e593356f67996ca1e"
+    },
+    "filename": "torch-2.15.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "c2b2b5ac2ed13a023582ef8d027674ce",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 539136850,
+    "upload_time": "2026-10-28T15:17:10",
+    "upload_time_iso_8601": "2026-10-28T15:17:10.346720Z",
+    "url": "https://files.pythonhosted.org/packages/06/7d/57b7f46934e1148b436889e385693bfcb94ae047b3fe0b6015922e3b66f7/torch-2.15.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "d17e7f1252812e8048bc24f203fc0757a251f26af797b4ff986e19046e2b5f73",
+     "md5": "51ac91952c3904b5372a1f5ebdaa10f1",
+     "sha256": "d2c5938f593a47cf6d151a16d130a3cc3f0c105df1b905a571efc00b01e38c1f"
+    },
+    "filename": "torch-2.15.0-cp311-cp311-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "51ac91952c3904b5372a1f5ebdaa10f1",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.11",
+    "size": 126720349,
+    "upload_time": "2026-10-28T15:16:25",
+    "upload_time_iso_8601": "2026-10-28T15:16:25.498612Z",
+    "url": "https://files.pythonhosted.org/packages/d1/7e/7f1252812e8048bc24f203fc0757a251f26af797b4ff986e19046e2b5f73/torch-2.15.0-cp311-cp311-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "20fdd4802b81039a3480ee5b85e791ab34dce123e780f5c8aebd19a963aafb14"
+    },
+    "digests": {
+     "blake2b_256": "17247b9b755e8c4dd2395c6a94bab6a4ed8aded1735ff2538bc63cbba8abeddd",
+     "md5": "b16ca71ab132ce607219d2a27d6464f0",
+     "sha256": "593e5fd0c204284890d1c3dff643be34e549e1d24523e13402510f960d4da438"
+    },
+    "filename": "torch-2.15.0-cp312-cp312-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "b16ca71ab132ce607219d2a27d6464f0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 138558517,
+    "upload_time": "2026-10-28T15:16:35",
+    "upload_time_iso_8601": "2026-10-28T15:16:35.918148Z",
+    "url": "https://files.pythonhosted.org/packages/17/24/7b9b755e8c4dd2395c6a94bab6a4ed8aded1735ff2538bc63cbba8abeddd/torch-2.15.0-cp312-cp312-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "56c9ac253c63f13212393483bfa6c180b684c8e5437960c06ec9292797e09357",
+     "md5": "0dc1f5b3c9406c1b27908218c30496c1",
+     "sha256": "9e51cf9460c5441dcd2a4f31ece207e35ea7c3d2535be0f929cca4944e2eeb18"
+    },
+    "filename": "torch-2.15.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "0dc1f5b3c9406c1b27908218c30496c1",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 483664949,
+    "upload_time": "2026-10-28T15:17:27",
+    "upload_time_iso_8601": "2026-10-28T15:17:27.418198Z",
+    "url": "https://files.pythonhosted.org/packages/56/c9/ac253c63f13212393483bfa6c180b684c8e5437960c06ec9292797e09357/torch-2.15.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "4243612036bf387d34afff1ec77d3aabe0d16776f1727b00b8bc4540fe5472b1",
+     "md5": "44ed243eda0920dd17f1407320ebfc5f",
+     "sha256": "6d8c86f4e33a9f12a58149bd9b0d64351632b8eb44479be8ff85e5389932dd79"
+    },
+    "filename": "torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "44ed243eda0920dd17f1407320ebfc5f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 539172785,
+    "upload_time": "2026-10-28T15:17:47",
+    "upload_time_iso_8601": "2026-10-28T15:17:47.950453Z",
+    "url": "https://files.pythonhosted.org/packages/42/43/612036bf387d34afff1ec77d3aabe0d16776f1727b00b8bc4540fe5472b1/torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "740ba57c0b58a64b7a197dc40fc464bb96c0de867f95a2b1cbb3ec9e54414fde",
+     "md5": "c4a00c0a71f8471098d93c60359478ff",
+     "sha256": "f2bd0a3709a7493a6ef2ac5a654111242a854439f7558f910b6b653b56f7504d"
+    },
+    "filename": "torch-2.15.0-cp312-cp312-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "c4a00c0a71f8471098d93c60359478ff",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 126738207,
+    "upload_time": "2026-10-28T15:16:40",
+    "upload_time_iso_8601": "2026-10-28T15:16:40.586810Z",
+    "url": "https://files.pythonhosted.org/packages/74/0b/a57c0b58a64b7a197dc40fc464bb96c0de867f95a2b1cbb3ec9e54414fde/torch-2.15.0-cp312-cp312-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "641b9b9aa42f77640052b06006e60edd275a0649d6094157b81386d49e15bebd"
+    },
+    "digests": {
+     "blake2b_256": "87faefeb85d3ba1d8ef497664db5358ac72a7d1d0f1d8a8ad487cba89753f279",
+     "md5": "93f9fdc4d41ff048420ea695128ad752",
+     "sha256": "fbefd73b521d3c75c5a1d7c77056b2c6339b81468d14d4e33c55f525418a5855"
+    },
+    "filename": "torch-2.15.0-cp313-cp313-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "93f9fdc4d41ff048420ea695128ad752",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 138556890,
+    "upload_time": "2026-10-28T15:16:45",
+    "upload_time_iso_8601": "2026-10-28T15:16:45.195799Z",
+    "url": "https://files.pythonhosted.org/packages/87/fa/efeb85d3ba1d8ef497664db5358ac72a7d1d0f1d8a8ad487cba89753f279/torch-2.15.0-cp313-cp313-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "16e74d67a9c8aef527423510e21ecf6f6a6ce45946b0891c54b04bc5edc5a9e2",
+     "md5": "88b0332e0c2bbb742fa1c7c72af0170a",
+     "sha256": "a46cf67c6b574311ecdc24364a5c3a694c60dd3619043f594cfebb8f0b283ea4"
+    },
+    "filename": "torch-2.15.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "88b0332e0c2bbb742fa1c7c72af0170a",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 483665057,
+    "upload_time": "2026-10-28T15:18:13",
+    "upload_time_iso_8601": "2026-10-28T15:18:13.892707Z",
+    "url": "https://files.pythonhosted.org/packages/16/e7/4d67a9c8aef527423510e21ecf6f6a6ce45946b0891c54b04bc5edc5a9e2/torch-2.15.0-cp313-cp313-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "5a2370a1ae507f5ff94505c2c85bf20111020f7a19ecc6f5b36f6275c51b97d8",
+     "md5": "06f254b24e380827feb9afc0950e71e0",
+     "sha256": "241fea2bac4ed8351307cd13eca5020fbe231f990891be299cf683897caebfbc"
+    },
+    "filename": "torch-2.15.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "06f254b24e380827feb9afc0950e71e0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 539167086,
+    "upload_time": "2026-10-28T15:18:30",
+    "upload_time_iso_8601": "2026-10-28T15:18:30.056120Z",
+    "url": "https://files.pythonhosted.org/packages/5a/23/70a1ae507f5ff94505c2c85bf20111020f7a19ecc6f5b36f6275c51b97d8/torch-2.15.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "3d6cf26ed528d197859cf8a634bbfafc3bc136f5590b6620df179d1858a34fdc",
+     "md5": "aeeb064807dfe811495d96483f8416e3",
+     "sha256": "e079089d36401261ebe145504309d0114fb9a00529eac4b33048221d2376a15c"
+    },
+    "filename": "torch-2.15.0-cp313-cp313-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "aeeb064807dfe811495d96483f8416e3",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp313",
+    "requires_python": ">=3.11",
+    "size": 126736947,
+    "upload_time": "2026-10-28T15:17:36",
+    "upload_time_iso_8601": "2026-10-28T15:17:36.768371Z",
+    "url": "https://files.pythonhosted.org/packages/3d/6c/f26ed528d197859cf8a634bbfafc3bc136f5590b6620df179d1858a34fdc/torch-2.15.0-cp313-cp313-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "07244ff00d84badfbdfb62eb897f2575301455688f5a302ead84543d399af0e6"
+    },
+    "digests": {
+     "blake2b_256": "8a04ff26bb464e61f83e0176deca01e72fffa779190bbb476011e89c45791589",
+     "md5": "9424355fdc8597b7175b6db88994f7a5",
+     "sha256": "0d2b2d9674fa0b9b3f50e83231aa6545a0b19e437a52f0af939a224faaa45515"
+    },
+    "filename": "torch-2.15.0-cp314-cp314-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "9424355fdc8597b7175b6db88994f7a5",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 138575002,
+    "upload_time": "2026-10-28T15:17:58",
+    "upload_time_iso_8601": "2026-10-28T15:17:58.526156Z",
+    "url": "https://files.pythonhosted.org/packages/8a/04/ff26bb464e61f83e0176deca01e72fffa779190bbb476011e89c45791589/torch-2.15.0-cp314-cp314-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "2bce81dd3a77ea2ff436b3401b8237ff6b960f0a7bec4075cfb09948b3a41880",
+     "md5": "af7822624f27604a84539b5b567a0574",
+     "sha256": "59c3a521000ab76a11785276b3d56752e03ca2751658798a94c8f1032f93cf41"
+    },
+    "filename": "torch-2.15.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "af7822624f27604a84539b5b567a0574",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 483678906,
+    "upload_time": "2026-10-28T15:18:51",
+    "upload_time_iso_8601": "2026-10-28T15:18:51.273344Z",
+    "url": "https://files.pythonhosted.org/packages/2b/ce/81dd3a77ea2ff436b3401b8237ff6b960f0a7bec4075cfb09948b3a41880/torch-2.15.0-cp314-cp314-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "599be8e2f15272cf45fe00dd8a077a74ded59606a424f8ce754906b3fce04126",
+     "md5": "374c08110c7a72a08bd74114576f97b0",
+     "sha256": "1412c79b0338ea61fa31e74a59d74e412c56307e226d3c6e61ccd6d4613ffc3f"
+    },
+    "filename": "torch-2.15.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "374c08110c7a72a08bd74114576f97b0",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 539172352,
+    "upload_time": "2026-10-28T15:19:10",
+    "upload_time_iso_8601": "2026-10-28T15:19:10.949409Z",
+    "url": "https://files.pythonhosted.org/packages/59/9b/e8e2f15272cf45fe00dd8a077a74ded59606a424f8ce754906b3fce04126/torch-2.15.0-cp314-cp314-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "9199a9697af4354798a50f6474b26459b065857f300fcc3264b4f2b8ae0103dd"
+    },
+    "digests": {
+     "blake2b_256": "6698cad8d73df09e1517beeebd6090f00a0d1bdf762285a8082cf0f22a432e62",
+     "md5": "91d07b337971ee3220efbf67842b5f51",
+     "sha256": "628f54cb55a2363a5f14471a80c1b6efb63724449d2611ad2772fb5d4c42d19d"
+    },
+    "filename": "torch-2.15.0-cp314-cp314t-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "91d07b337971ee3220efbf67842b5f51",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 138900111,
+    "upload_time": "2026-10-28T15:18:40",
+    "upload_time_iso_8601": "2026-10-28T15:18:40.575625Z",
+    "url": "https://files.pythonhosted.org/packages/66/98/cad8d73df09e1517beeebd6090f00a0d1bdf762285a8082cf0f22a432e62/torch-2.15.0-cp314-cp314t-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "11ff6e4a6cb34ed2b112c7d3818a9249d99ca732e0de79ebff8a46d7ed762633",
+     "md5": "b3e68be226aeebdbc9483d1bf7164a89",
+     "sha256": "2167ed5782ab62f41fb766b822ebea638c2ffcb72e8c3abdd3efc429bbe60a19"
+    },
+    "filename": "torch-2.15.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "b3e68be226aeebdbc9483d1bf7164a89",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 483646483,
+    "upload_time": "2026-10-28T15:19:31",
+    "upload_time_iso_8601": "2026-10-28T15:19:31.982979Z",
+    "url": "https://files.pythonhosted.org/packages/11/ff/6e4a6cb34ed2b112c7d3818a9249d99ca732e0de79ebff8a46d7ed762633/torch-2.15.0-cp314-cp314t-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "6ba79f76446e61b1306d2281d24aa5907b8ebdc3e1bfc8d9252f0ebe67aad2e6",
+     "md5": "9ac2d2d98e0434c5c378afd861f2a639",
+     "sha256": "d0862b725d86a2795ff331f519fd332451ff75f2e7cff561673d61c44cef7155"
+    },
+    "filename": "torch-2.15.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "9ac2d2d98e0434c5c378afd861f2a639",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 539145346,
+    "upload_time": "2026-10-28T15:19:57",
+    "upload_time_iso_8601": "2026-10-28T15:19:57.293383Z",
+    "url": "https://files.pythonhosted.org/packages/6b/a7/9f76446e61b1306d2281d24aa5907b8ebdc3e1bfc8d9252f0ebe67aad2e6/torch-2.15.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "4f7031911a8f46608a6c4fdc7744050a69168312984bed5ab7c8e18f4c9ad9d0",
+     "md5": "31f96afa7f92980ebed7600aa02e1cd6",
+     "sha256": "4a906d0fa6dc9aa9a9b5f3b96437c8dfe661f855645b3f838c12fc5cf5cce562"
+    },
+    "filename": "torch-2.15.0-cp314-cp314t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "31f96afa7f92980ebed7600aa02e1cd6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 127025368,
+    "upload_time": "2026-10-28T15:19:00",
+    "upload_time_iso_8601": "2026-10-28T15:19:00.808805Z",
+    "url": "https://files.pythonhosted.org/packages/4f/70/31911a8f46608a6c4fdc7744050a69168312984bed5ab7c8e18f4c9ad9d0/torch-2.15.0-cp314-cp314t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "404ee31abad54b00c940b33f8c6de724c7b1240fa6ba86acee3cbbf65a17a0f8",
+     "md5": "b830560dbacf72ce5ce7de4d82a6dba3",
+     "sha256": "cf02d11e13819807389e172ecb8f400f6135969af860e2a9f677f67a011e6194"
+    },
+    "filename": "torch-2.15.0-cp314-cp314-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "b830560dbacf72ce5ce7de4d82a6dba3",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp314",
+    "requires_python": ">=3.11",
+    "size": 126735321,
+    "upload_time": "2026-10-28T15:18:03",
+    "upload_time_iso_8601": "2026-10-28T15:18:03.587908Z",
+    "url": "https://files.pythonhosted.org/packages/40/4e/e31abad54b00c940b33f8c6de724c7b1240fa6ba86acee3cbbf65a17a0f8/torch-2.15.0-cp314-cp314-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "f8d9255d4f69b09cb62b221ed1f3d535dcb40526d4239b8231a986845bc32631"
+    },
+    "digests": {
+     "blake2b_256": "9934c7ff06165cb09238e945aa2ae63b9186583a47a9880aacd349d37e521f08",
+     "md5": "70a6ff3a8bc9aefdebdca75fed205a34",
+     "sha256": "06a686eb717cd3d1662363082820be45497318887c596d691af0af0c7649c8f0"
+    },
+    "filename": "torch-2.15.0-cp315-cp315-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "70a6ff3a8bc9aefdebdca75fed205a34",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 138573101,
+    "upload_time": "2026-10-28T15:19:21",
+    "upload_time_iso_8601": "2026-10-28T15:19:21.942915Z",
+    "url": "https://files.pythonhosted.org/packages/99/34/c7ff06165cb09238e945aa2ae63b9186583a47a9880aacd349d37e521f08/torch-2.15.0-cp315-cp315-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "afe10bf3da42a8491c2917287da4b086480662c3c9affc856a5a992b38366339",
+     "md5": "5a742a1cb72e51b0d5b6ea588417ab64",
+     "sha256": "eba5772cdce0f92a81d0f5c577ac571a4ee35e052ba7533c2d6dd860f0c5659f"
+    },
+    "filename": "torch-2.15.0-cp315-cp315-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "5a742a1cb72e51b0d5b6ea588417ab64",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 483684218,
+    "upload_time": "2026-10-28T15:20:13",
+    "upload_time_iso_8601": "2026-10-28T15:20:13.353888Z",
+    "url": "https://files.pythonhosted.org/packages/af/e1/0bf3da42a8491c2917287da4b086480662c3c9affc856a5a992b38366339/torch-2.15.0-cp315-cp315-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "5a192cf22cae319810b3b488313c917ba7dd8566a4e849e0b8ed64599b414658",
+     "md5": "fe18f4b31e1a9eb5a62e7fa490dbdcf9",
+     "sha256": "fbf74b432a5c1cac0824af3d482ecc64a0a8187a3d58cc6733efe349697daac4"
+    },
+    "filename": "torch-2.15.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "fe18f4b31e1a9eb5a62e7fa490dbdcf9",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 539172220,
+    "upload_time": "2026-10-28T15:20:33",
+    "upload_time_iso_8601": "2026-10-28T15:20:33.793962Z",
+    "url": "https://files.pythonhosted.org/packages/5a/19/2cf22cae319810b3b488313c917ba7dd8566a4e849e0b8ed64599b414658/torch-2.15.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "8f3ac61f1f32d834ed2992a288e3516fcafa30f47b15669f8a5e2bb39c06d232"
+    },
+    "digests": {
+     "blake2b_256": "8be61df516e9d3c0a551e118d21a2a6cbc7c47cdb4a09b7cc363ad8e696c4744",
+     "md5": "e8ce3c5ebdd8b70ebec8035d90f2ede6",
+     "sha256": "02ac0b22211c1984e5dc002d2e57fdbc13d32116537ea6ae1a0c9d07cafce0c9"
+    },
+    "filename": "torch-2.15.0-cp315-cp315t-macosx_14_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "e8ce3c5ebdd8b70ebec8035d90f2ede6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 138897802,
+    "upload_time": "2026-10-28T15:19:46",
+    "upload_time_iso_8601": "2026-10-28T15:19:46.702185Z",
+    "url": "https://files.pythonhosted.org/packages/8b/e6/1df516e9d3c0a551e118d21a2a6cbc7c47cdb4a09b7cc363ad8e696c4744/torch-2.15.0-cp315-cp315t-macosx_14_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "226a6425a3e8e3c9b251c1a1994295eaa2fbbb7211255e2b55f26d3eebae31ae",
+     "md5": "7d4dab34969ea02fe7b4b96ff4bd6883",
+     "sha256": "ed708117f2f0162dbbd958dbd2654c16c99ad4c8ac14ccc4617dc76f029b8a8d"
+    },
+    "filename": "torch-2.15.0-cp315-cp315t-manylinux_2_28_aarch64.whl",
+    "has_sig": false,
+    "md5_digest": "7d4dab34969ea02fe7b4b96ff4bd6883",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 482878055,
+    "upload_time": "2026-10-28T15:20:49",
+    "upload_time_iso_8601": "2026-10-28T15:20:49.213492Z",
+    "url": "https://files.pythonhosted.org/packages/22/6a/6425a3e8e3c9b251c1a1994295eaa2fbbb7211255e2b55f26d3eebae31ae/torch-2.15.0-cp315-cp315t-manylinux_2_28_aarch64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e"
+    },
+    "digests": {
+     "blake2b_256": "7fa8dec4f9c0e4c1c9403294a62d5647fc5e46d23348bbd25f8ff143e57364cd",
+     "md5": "b8f7c4655b95ba0c8b34d09c5b50d7b5",
+     "sha256": "9024cbf347dce95759bcde1411ef59b7cdb9ef0a846f4f24f356a17f8cf16f7d"
+    },
+    "filename": "torch-2.15.0-cp315-cp315t-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "b8f7c4655b95ba0c8b34d09c5b50d7b5",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 538397035,
+    "upload_time": "2026-10-28T15:21:05",
+    "upload_time_iso_8601": "2026-10-28T15:21:05.110900Z",
+    "url": "https://files.pythonhosted.org/packages/7f/a8/dec4f9c0e4c1c9403294a62d5647fc5e46d23348bbd25f8ff143e57364cd/torch-2.15.0-cp315-cp315t-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "7b641ad0107cec15706e4d972fcbfaa6b3da26734959109861a60902c922b50c",
+     "md5": "5b6ba0319f4b8b96a64ada756554371c",
+     "sha256": "c521a00891e92aba2f34717671c268acd0bde26444623efcceaeaf51c87b3b36"
+    },
+    "filename": "torch-2.15.0-cp315-cp315t-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "5b6ba0319f4b8b96a64ada756554371c",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 127024483,
+    "upload_time": "2026-10-28T15:20:23",
+    "upload_time_iso_8601": "2026-10-28T15:20:23.183362Z",
+    "url": "https://files.pythonhosted.org/packages/7b/64/1ad0107cec15706e4d972fcbfaa6b3da26734959109861a60902c922b50c/torch-2.15.0-cp315-cp315t-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c"
+    },
+    "digests": {
+     "blake2b_256": "1437003c96b78f95a0dc25368c371452ed01ea9d9b63d59120b8e970c93381f6",
+     "md5": "0d3ffb40009c63406662f637549f9f08",
+     "sha256": "04597a77bbcc7a1a01e7b9efce78d258b18a7f31bcb190f4ee00360bff75e7f6"
+    },
+    "filename": "torch-2.15.0-cp315-cp315-win_amd64.whl",
+    "has_sig": false,
+    "md5_digest": "0d3ffb40009c63406662f637549f9f08",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp315",
+    "requires_python": ">=3.11",
+    "size": 126735953,
+    "upload_time": "2026-10-28T15:19:41",
+    "upload_time_iso_8601": "2026-10-28T15:19:41.917538Z",
+    "url": "https://files.pythonhosted.org/packages/14/37/003c96b78f95a0dc25368c371452ed01ea9d9b63d59120b8e970c93381f6/torch-2.15.0-cp315-cp315-win_amd64.whl",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/torch/2.15.0/json"
+}

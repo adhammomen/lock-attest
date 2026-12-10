@@ -1,0 +1,161 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "OpenAI <support@openai.com>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: OS Independent",
+    "Operating System :: POSIX",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "Apache-2.0",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "openai",
+   "package_url": "https://pypi.org/project/openai/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/openai/",
+   "project_urls": {
+    "Homepage": "https://github.com/openai/openai-python",
+    "Repository": "https://github.com/openai/openai-python"
+   },
+   "provides_extra": [
+    "aiohttp",
+    "bedrock",
+    "datalib",
+    "realtime",
+    "vertex",
+    "voice-helpers"
+   ],
+   "release_url": "https://pypi.org/project/openai/3.66.0/",
+   "requires_dist": [
+    "anyio<5,>=4.10.0",
+    "httpx2<3,>=2.12.0",
+    "jiter<1,>=0.16.0",
+    "pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13",
+    "sniffio",
+    "typing-extensions<5,>=4.14",
+    "aiohttp>=3.14.4; extra == \"aiohttp\"",
+    "multidict>=6.9.1; extra == \"aiohttp\"",
+    "yarl>=1.25.1; extra == \"aiohttp\"",
+    "botocore<2,>=1.40.0; extra == \"bedrock\"",
+    "urllib3<3,>=2.7.0; extra == \"bedrock\"",
+    "numpy>=1; extra == \"datalib\"",
+    "pandas>=1.2.3; extra == \"datalib\"",
+    "websockets<18,>=13; extra == \"realtime\"",
+    "google-auth[requests]<3,>=2.36; extra == \"vertex\"",
+    "numpy>=2.0.2; extra == \"voice-helpers\"",
+    "sounddevice>=0.5.1; extra == \"voice-helpers\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "The official Python library for the openai API",
+   "version": "3.66.0",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 44741802,
+  "ownership": {
+   "organization": "openai",
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "dschnurr-openai"
+    },
+    {
+     "role": "Owner",
+     "user": "gdb"
+    },
+    {
+     "role": "Maintainer",
+     "user": "ddeville"
+    },
+    {
+     "role": "Maintainer",
+     "user": "jhallard"
+    },
+    {
+     "role": "Maintainer",
+     "user": "tomerkOpenAI"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "ae08f90661fb4c16a11af9e2bb469bc67a2ae0f95e6da2aa10686318daa8a810"
+    },
+    "digests": {
+     "blake2b_256": "485b4e59853072e27be02f6b5f8f4b0a5e0cec5ef3505b385358f77e2137d243",
+     "md5": "fbed5a75103d49d09d23c10acc7da6a9",
+     "sha256": "8c7436cd737cc08dc33f6154f284065ebed17643ece9558982efa908fb76e794"
+    },
+    "filename": "openai-3.66.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "fbed5a75103d49d09d23c10acc7da6a9",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 2511728,
+    "upload_time": "2026-12-07T20:10:29",
+    "upload_time_iso_8601": "2026-12-07T20:10:29.642023Z",
+    "url": "https://files.pythonhosted.org/packages/48/5b/4e59853072e27be02f6b5f8f4b0a5e0cec5ef3505b385358f77e2137d243/openai-3.66.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "2abc3c0d9bae5d46d714a40b39477eb205e2fac3fef76945865d01994b4e4c63",
+     "md5": "34dd99ef5a1d1a8a823af5618b8c4c65",
+     "sha256": "2764e304af68a61827c3f27f9e6aaf613fbdcad7c37a34b098f5a51e5fe4c934"
+    },
+    "filename": "openai-3.66.0.tar.gz",
+    "has_sig": false,
+    "md5_digest": "34dd99ef5a1d1a8a823af5618b8c4c65",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 2444727,
+    "upload_time": "2026-12-07T20:10:32",
+    "upload_time_iso_8601": "2026-12-07T20:10:32.089442Z",
+    "url": "https://files.pythonhosted.org/packages/2a/bc/3c0d9bae5d46d714a40b39477eb205e2fac3fef76945865d01994b4e4c63/openai-3.66.0.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/openai/3.66.0/json"
+}

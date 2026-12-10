@@ -3,7 +3,7 @@
  "json": {
   "message": "No provenance available for tiktoken-0.14.0-cp312-cp312-musllinux_1_2_aarch64.whl"
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 404,
  "url": "https://pypi.org/integrity/tiktoken/0.14.0/tiktoken-0.14.0-cp312-cp312-musllinux_1_2_aarch64.whl/provenance"
 }

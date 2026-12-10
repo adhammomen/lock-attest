@@ -3,7 +3,7 @@
  "json": {
   "message": "No provenance available for litellm-1.82.5-py3-none-any.whl"
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 404,
  "url": "https://pypi.org/integrity/litellm/1.82.5/litellm-1.82.5-py3-none-any.whl/provenance"
 }

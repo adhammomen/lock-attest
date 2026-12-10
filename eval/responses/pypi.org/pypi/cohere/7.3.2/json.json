@@ -1,0 +1,144 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": null,
+   "bugtrack_url": null,
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: OS Independent",
+    "Operating System :: POSIX",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": "MIT",
+   "license_expression": null,
+   "license_files": null,
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "cohere",
+   "package_url": "https://pypi.org/project/cohere/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/cohere/",
+   "project_urls": {
+    "Repository": "https://github.com/cohere-ai/cohere-python"
+   },
+   "provides_extra": null,
+   "release_url": "https://pypi.org/project/cohere/7.3.2/",
+   "requires_dist": [
+    "aiohttp<4,>=3.14.1; python_version >= \"3.10\" and extra == \"aiohttp\"",
+    "fastavro<2.0.0,>=1.9.4",
+    "httpx>=0.25.0",
+    "httpx-aiohttp<0.2.0,>=0.1.8; python_version >= \"3.10\" and extra == \"aiohttp\"",
+    "oci<3.0.0,>=2.165.0; extra == \"oci\"",
+    "pydantic>=1.9.2",
+    "pydantic-core<3.0.0,>=2.18.2",
+    "requests<3.0.0,>=2.0.0",
+    "tokenizers<1,>=0.15",
+    "types-requests<3.0.0,>=2.0.0",
+    "typing_extensions>=4.0.0"
+   ],
+   "requires_python": "<4.0,>=3.10",
+   "summary": null,
+   "version": "7.3.2",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 43890501,
+  "ownership": {
+   "organization": null,
+   "roles": [
+    {
+     "role": "Owner",
+     "user": "1vn"
+    },
+    {
+     "role": "Owner",
+     "user": "billytrend-cohere"
+    },
+    {
+     "role": "Owner",
+     "user": "miguel-cohere"
+    },
+    {
+     "role": "Maintainer",
+     "user": "cohere-compass-sdk"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": "",
+    "core-metadata": {
+     "sha256": "c13da3ecbb3fe001b272cf85195a7b5363fd574c256b19db910876987a191dd0"
+    },
+    "digests": {
+     "blake2b_256": "908b3b60e8991765e02af8fb3e7c75cc6ec3c1b324891876d12036b4c2c3e935",
+     "md5": "52ef1d5835032f606f914d0f577ce821",
+     "sha256": "606efe69b318f6b0b841a20e947fd9615946b3e56c1152e7a9036b3146a0f32d"
+    },
+    "filename": "cohere-7.3.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "52ef1d5835032f606f914d0f577ce821",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": "<4.0,>=3.10",
+    "size": 376321,
+    "upload_time": "2026-11-19T15:31:58",
+    "upload_time_iso_8601": "2026-11-19T15:31:58.832624Z",
+    "url": "https://files.pythonhosted.org/packages/90/8b/3b60e8991765e02af8fb3e7c75cc6ec3c1b324891876d12036b4c2c3e935/cohere-7.3.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": "",
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "284b82434cb3c221b6be27c582cd636486b1be5c6f6fbc79a66eb6e366ead8ee",
+     "md5": "03c68a3bf24fe3a0fd0c3a85b37d5145",
+     "sha256": "b75e17dff0d5d65fe9af80e86292f2f7081018d00b1bdddf3d13aa046836fe64"
+    },
+    "filename": "cohere-7.3.2.tar.gz",
+    "has_sig": false,
+    "md5_digest": "03c68a3bf24fe3a0fd0c3a85b37d5145",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": "<4.0,>=3.10",
+    "size": 222617,
+    "upload_time": "2026-11-19T15:32:00",
+    "upload_time_iso_8601": "2026-11-19T15:32:00.477803Z",
+    "url": "https://files.pythonhosted.org/packages/28/4b/82434cb3c221b6be27c582cd636486b1be5c6f6fbc79a66eb6e366ead8ee/cohere-7.3.2.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/cohere/7.3.2/json"
+}

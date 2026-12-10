@@ -1,0 +1,144 @@
+{
+ "accept": "application/json",
+ "dropped": [
+  "info.description",
+  "info.downloads",
+  "urls[].downloads",
+  "vulnerabilities"
+ ],
+ "json": {
+  "info": {
+   "author": null,
+   "author_email": "Samuel Colvin <s@muelcolvin.com>, Eric Jolibois <em.jolibois@gmail.com>, Hasan Ramezani <hasan.r67@gmail.com>, Adrian Garcia Badaracco <1755071+adriangb@users.noreply.github.com>, Terrence Dorsey <terry@pydantic.dev>, David Montague <david@pydantic.dev>, Serge Matveenko <lig@countzero.co>, Marcelo Trylesinski <marcelotryle@gmail.com>, Sydney Runkle <sydneymarierunkle@gmail.com>, David Hewitt <mail@davidhewitt.dev>, Alex Hall <alex.mojaki@gmail.com>, Victorien Plot <contact@vctrn.dev>",
+   "bugtrack_url": null,
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: WebAssembly :: Emscripten",
+    "Framework :: Hypothesis",
+    "Framework :: Pydantic",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: GraalPy",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Internet",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "description_content_type": "text/markdown",
+   "docs_url": null,
+   "download_url": null,
+   "dynamic": null,
+   "home_page": null,
+   "keywords": null,
+   "license": null,
+   "license_expression": "MIT",
+   "license_files": [
+    "LICENSE"
+   ],
+   "maintainer": null,
+   "maintainer_email": null,
+   "name": "pydantic",
+   "package_url": "https://pypi.org/project/pydantic/",
+   "platform": null,
+   "project_url": "https://pypi.org/project/pydantic/",
+   "project_urls": {
+    "Changelog": "https://pydantic.dev/docs/validation/latest/get-started/changelog/",
+    "Documentation": "https://pydantic.dev/docs/validation/latest/get-started/",
+    "Funding": "https://github.com/sponsors/samuelcolvin",
+    "Homepage": "https://github.com/pydantic/pydantic",
+    "Source": "https://github.com/pydantic/pydantic"
+   },
+   "provides_extra": [
+    "email",
+    "timezone"
+   ],
+   "release_url": "https://pypi.org/project/pydantic/2.14.4/",
+   "requires_dist": [
+    "annotated-types>=0.6.0",
+    "pydantic-core==2.50.5",
+    "typing-extensions>=4.16.0",
+    "typing-inspection>=0.4.4",
+    "email-validator>=2.0.0; extra == \"email\"",
+    "tzdata; platform_system == \"Windows\" and extra == \"timezone\""
+   ],
+   "requires_python": ">=3.10",
+   "summary": "Data validation using Python type hints",
+   "version": "2.14.4",
+   "yanked": false,
+   "yanked_reason": null
+  },
+  "last_serial": 43882698,
+  "ownership": {
+   "organization": "pydantic",
+   "roles": [
+    {
+     "role": "Maintainer",
+     "user": "dmontagu"
+    },
+    {
+     "role": "Maintainer",
+     "user": "samuelcolvin"
+    }
+   ]
+  },
+  "urls": [
+   {
+    "comment_text": null,
+    "core-metadata": {
+     "sha256": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae"
+    },
+    "digests": {
+     "blake2b_256": "8a8c824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f",
+     "md5": "41fb58f69ce1178360f1b95fc9e4311e",
+     "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+    },
+    "filename": "pydantic-2.14.4-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "41fb58f69ce1178360f1b95fc9e4311e",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.10",
+    "size": 494865,
+    "upload_time": "2026-11-19T12:57:37",
+    "upload_time_iso_8601": "2026-11-19T12:57:37.688752Z",
+    "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   {
+    "comment_text": null,
+    "core-metadata": false,
+    "digests": {
+     "blake2b_256": "8e253ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6",
+     "md5": "2a932b1178f378bc4f9e0206ec8767ef",
+     "sha256": "7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba"
+    },
+    "filename": "pydantic-2.14.4.tar.gz",
+    "has_sig": false,
+    "md5_digest": "2a932b1178f378bc4f9e0206ec8767ef",
+    "packagetype": "sdist",
+    "python_version": "source",
+    "requires_python": ">=3.10",
+    "size": 927354,
+    "upload_time": "2026-11-19T12:57:39",
+    "upload_time_iso_8601": "2026-11-19T12:57:39.767682Z",
+    "url": "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  ]
+ },
+ "retrieved": "2026-12-10",
+ "status": 200,
+ "url": "https://pypi.org/pypi/pydantic/2.14.4/json"
+}

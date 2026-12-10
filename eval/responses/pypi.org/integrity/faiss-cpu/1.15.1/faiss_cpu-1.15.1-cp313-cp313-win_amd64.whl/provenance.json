@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for faiss_cpu-1.15.1-cp313-cp313-win_amd64.whl"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/faiss-cpu/1.15.1/faiss_cpu-1.15.1-cp313-cp313-win_amd64.whl/provenance"
-}

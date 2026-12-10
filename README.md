@@ -140,29 +140,34 @@ Every rule and every exception is in [DESIGN.md §3](DESIGN.md#3-the-identity-ru
 ## The coverage study
 
 41 AI/ML-stack releases, named by hand in five categories and each pinned at the version PyPI listed
-as current on 2026-09-26, locked with every file of each release and checked by this tool's own
+as current on 2026-12-10, locked with every file of each release and checked by this tool's own
 pipeline. Every number regenerates from the recorded responses in `eval/responses/`:
 `python eval/study.py --check` exits 1 on any drift. Full page, per-release table and method:
 [eval/results/coverage.md](eval/results/coverage.md).
 
-| State | Releases (of 41) | Files (of 446) |
+| State | Releases (of 41) | Files (of 451) |
 |---|---:|---:|
-| `attested` | 12 (29.3%) | 86 (19.3%) |
-| `identity-mismatch` | 3 (7.3%) | 170 (38.1%) |
-| `unattested` | 25 (61.0%) | 188 (42.2%) |
+| `attested` | 13 (31.7%) | 110 (24.4%) |
+| `identity-mismatch` | 4 (9.8%) | 172 (38.1%) |
+| `unattested` | 23 (56.1%) | 167 (37.0%) |
 | `unverifiable` | 1 (2.4%) | 2 (0.4%) |
 
 A named list, not a sample: the numbers describe only these releases. Two need reading carefully:
 
-- **The three mismatches are not attacks.** numpy, scipy and scikit-learn sign from a separate
-  release repository of the same owner (`numpy/numpy-release`, …), while their metadata names the
-  main repository. The rule does not exempt the same owner, because nothing in PyPI's metadata
-  says which of an owner's repositories may publish. The detail line names the pattern instead.
-  numpy and scipy build many wheels, so the file column over-weights them.
+- **The four mismatches are not attacks.** numpy, scipy, scikit-learn and litellm sign from a
+  separate release repository of the same owner (`numpy/numpy-release`,
+  `BerriAI/project-releaser`, …), while their metadata names the main repository. The rule does
+  not exempt the same owner, because nothing in PyPI's metadata says which of an owner's
+  repositories may publish. The detail line names the pattern instead. numpy and scipy build many
+  wheels, so the file column over-weights them.
 - **litellm, March 2026.** 1.82.7 and 1.82.8, the releases uploaded with a stolen token
   (BerriAI/litellm#24518), no longer exist on PyPI. Both APIs answer 404, so the study says
   CAN'T TELL for them. The releases just before them are unattested too, so provenance alone would
   not have singled them out.
+
+The first snapshot (2026-09-27) had 12 attested releases, 3 mismatches and 25 unattested. Between
+the two, tokenizers began attesting, and litellm went from a pinned release with no provenance
+(1.102.1) to one signed from `BerriAI/project-releaser` (1.113.1).
 
 ## The tamper suite
 
@@ -215,9 +220,10 @@ review of the tool found and the test that now holds each fix.
   repository and owner IDs the signing certificate also carries. So if a repository or owner is
   deleted and someone else registers the same name, releases signed there still match a claim
   that names it; only PyPI's own Trusted Publisher configuration stands in the way.
-- **Fixtures are snapshots,** taken on 2026-09-27 under `tests/fixtures/` and `eval/responses/`,
-  each with its request URL and retrieval date. The recorder leaves out release fields nothing
-  reads (long description, download counts, vulnerabilities). `--live` may disagree with them.
+- **Fixtures are snapshots,** taken on 2026-09-27 under `tests/fixtures/` and on 2026-12-10
+  under `eval/responses/`, each with its request URL and retrieval date. The recorder leaves out
+  release fields nothing reads (long description, download counts, vulnerabilities). `--live` may
+  disagree with them.
 - **Offline is enforced in-process.** The tests refuse sockets in Python (`socket.connect`,
   `create_connection`, `getaddrinfo`). This is not a network namespace.
 - **Only SHA-256 is checked.** PyPI publishes no SHA-384 or SHA-512 digest, so a lock that also

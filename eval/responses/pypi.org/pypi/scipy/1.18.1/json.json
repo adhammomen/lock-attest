@@ -107,7 +107,7 @@
    "yanked": false,
    "yanked_reason": null
   },
-  "last_serial": 40263022,
+  "last_serial": 42981724,
   "ownership": {
    "organization": "scipy",
    "roles": [
@@ -130,10 +130,6 @@
     {
      "role": "Maintainer",
      "user": "rkern"
-    },
-    {
-     "role": "Maintainer",
-     "user": "teoliphant"
     }
    ]
   },
@@ -1541,7 +1537,7 @@
    }
   ]
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 200,
  "url": "https://pypi.org/pypi/scipy/1.18.1/json"
 }

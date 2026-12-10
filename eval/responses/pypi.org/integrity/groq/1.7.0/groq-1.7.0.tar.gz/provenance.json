@@ -3,7 +3,7 @@
  "json": {
   "message": "No provenance available for groq-1.7.0.tar.gz"
  },
- "retrieved": "2026-09-27",
+ "retrieved": "2026-12-10",
  "status": 404,
  "url": "https://pypi.org/integrity/groq/1.7.0/groq-1.7.0.tar.gz/provenance"
 }

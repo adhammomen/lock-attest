@@ -1,9 +1,0 @@
-{
- "accept": "application/vnd.pypi.integrity.v1+json",
- "json": {
-  "message": "No provenance available for sentence_transformers-6.1.0-py3-none-any.whl"
- },
- "retrieved": "2026-09-27",
- "status": 404,
- "url": "https://pypi.org/integrity/sentence-transformers/6.1.0/sentence_transformers-6.1.0-py3-none-any.whl/provenance"
-}
